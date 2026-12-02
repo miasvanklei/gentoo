@@ -893,7 +893,7 @@ acct-user/znc 0-r3: User for net-irc/znc
 acct-user/zookeeper 0-r2: A user for sys-cluster/zookeeper-bin
 app-accessibility/accerciser 3.46.2 3.48.0: Interactive Python accessibility explorer
 app-accessibility/at-spi2-atk 2.46.0: Gtk module for bridging AT-SPI to Atk
-app-accessibility/at-spi2-core 2.58.8 2.60.6 2.60.7: D-Bus accessibility specifications and registration daemon
+app-accessibility/at-spi2-core 2.60.7 2.60.8: D-Bus accessibility specifications and registration daemon
 app-accessibility/brltty 6.7 6.8 6.9 6.9.1: Daemon that provides access to the Linux/Unix console for a blind person
 app-accessibility/caribou 0.4.21-r9: Input assistive technology intended for switch and pointer users
 app-accessibility/edbrowse 3.8.13 3.8.15 3.8.17 3.8.18: Combination editor, browser, and mail client that is 100% text based
@@ -908,7 +908,7 @@ app-accessibility/kontrast 26.08.3: Tool to check contrast for colors to verify 
 app-accessibility/mbrola 3.3-r1: Speech synthesizer based on the concatenation of diphones
 app-accessibility/mbrola-voices 0_pre20200331: mbrola speech synthesizer voices database
 app-accessibility/nfbtrans 7.74-r3: Braille translator from the National Federation of the Blind
-app-accessibility/orca 47.5 49.7 50.2 50.3: Extensible screen reader that provides access to the desktop
+app-accessibility/orca 47.5 50.3: Extensible screen reader that provides access to the desktop
 app-accessibility/sound-icons 0.1: Collection of Sound Icons for speech-dispatcher
 app-accessibility/speech-dispatcher 0.12.1: Speech synthesis interface
 app-accessibility/speech-tools 2.5.0-r2: Speech tools for Festival Text to Speech engine
@@ -3280,11 +3280,11 @@ app-text/dvisvgm 2.14-r1 3.0.4 3.1 3.1.2 3.2 3.3 3.4 3.6: Converts DVI files to 
 app-text/ebook-tools 0.2.2-r4: Tools for accessing and converting various ebook file formats
 app-text/ebook2cw 0.8.5: Convert ebooks to Morse MP3s/OGGs
 app-text/editorconfig-core-c 0.12.6 0.12.9 0.12.11 0.12.11-r1: EditorConfig core library written in C
-app-text/enchant 1.6.1-r2 2.6.1-r1 2.8.12 2.8.14 2.8.16: Spellchecker wrapping library
+app-text/enchant 1.6.1-r2 2.8.16 2.8.21: Spellchecker wrapping library
 app-text/enscript 1.6.6-r1 1.6.6-r2: Powerful text-to-postscript converter
 app-text/epspdf 0.6.5.1 0.6.5.2: GUI and command-line converter for [e]ps and pdf
 app-text/epstool 3.09: Creates or extracts preview images in EPS files, fixes bounding boxes
-app-text/evince 48.0-r2 48.1 48.1-r1 48.4: Simple document viewer for GNOME
+app-text/evince 48.4 48.5: Simple document viewer for GNOME
 app-text/expander 2.05-r3: Expander is a utility that acts as a filter for text editors
 app-text/extract_url 1.6.2: extracts URLs from correctly-encoded MIME email messages or plain text
 app-text/fblog 4.10.0-r1: Small command-line JSON Log viewer
@@ -3889,7 +3889,7 @@ dev-build/libtool 2.5.4 2.6.2 9999: A shared library tool for developers
 dev-build/mage 1.13.0 1.15.0: make/rake like tool using go
 dev-build/make 4.4.1-r100 4.4.1-r101 4.4.1-r102 9999: Standard tool to compile source trees
 dev-build/melange 0.18.3: Build APK packages from source code using declarative pipelines
-dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 9999: Open source build system
+dev-build/meson 1.9.2 1.10.2 1.11.1 1.11.2 1.12.0 1.12.1 1.13.0_rc2 9999: Open source build system
 dev-build/meson-format-array 0: Format shell expressions into a meson array
 dev-build/muon 0.2.0-r2 0.3.0 0.4.0 0.5.0 0.6.0 0.7.0: A meson-compatible build system
 dev-build/netsurf-buildsystem 1.10 9999: Build system used for netsurf and its libraries
@@ -13201,7 +13201,7 @@ media-gfx/gozer 0.7-r5: tool for rendering arbitrary text as graphics, using ttf
 media-gfx/gphoto2 2.5.28-r2 2.5.32: Free, redistributable digital camera software application
 media-gfx/gphotofs 0.5-r2 1.0: FUSE file system for interfacing with digital cameras using gphoto2
 media-gfx/gpicview 0.3.1: Lightweight image viewer
-media-gfx/graphicsmagick 1.3.48 1.3.49 9999: Collection of tools and libraries for many image formats
+media-gfx/graphicsmagick 1.3.48 1.3.49 1.3.50 9999: Collection of tools and libraries for many image formats
 media-gfx/graphite2 1.3.14_p20210810-r5: Library providing rendering capabilities for complex non-Roman writing systems
 media-gfx/graphviz 15.1.0 16.1.0: Open Source Graph Visualization Software
 media-gfx/gscan2pdf 2.13.5: Scan documents, perform OCR, produce PDFs and DjVus
@@ -15041,7 +15041,7 @@ net-irc/rhapsody 0.28b-r1: IRC client intended to be displayed on a text console
 net-irc/scrollz 2.3.1: Advanced IRC client based on ircII
 net-irc/senpai 0.4.1 0.5.0: Modern terminal IRC client. NOTICE me :senpai!
 net-irc/sic 1.3: An extremely simple IRC client
-net-irc/soju 0.9.0 0.10.1 0.11.1: soju is a user-friendly IRC bouncer
+net-irc/soju 0.10.1-r1 0.11.1-r1: soju is a user-friendly IRC bouncer
 net-irc/telepathy-idle 0.2.2: Full-featured IRC connection manager for Telepathy
 net-irc/unrealircd 6.2.7.1: An advanced Internet Relay Chat daemon
 net-irc/weechat 4.7.2-r1 4.9.3 4.9.4 4.10.0 9999: Portable and multi-interface IRC client
@@ -15337,7 +15337,7 @@ net-misc/axel 2.17.14: Light Unix download accelerator
 net-misc/babeld 1.13.1: a loop-free distance-vector routing protocol
 net-misc/balance 3.57-r1: TCP Load Balancing Port Forwarder
 net-misc/batctl 2022.2: BATMAN advanced control and management tool
-net-misc/bgpq4 1.15 1.16 1.17: Generate access-lists for various routers, maintained fork of bgpq3
+net-misc/bgpq4 1.17: Generate access-lists for various routers, maintained fork of bgpq3
 net-misc/bird 2.17.2 2.17.4 2.18.1 2.19.0 3.1.6 3.2.1 3.3.0: A routing daemon implementing OSPF, RIPv2 & BGP for IPv4 & IPv6
 net-misc/bopm 3.1.3-r7: Blitzed Open Proxy Monitor
 net-misc/bridge-utils 1.7.1-r1: Tools for configuring the Linux kernel 802.1d Ethernet Bridge
@@ -15741,7 +15741,7 @@ net-proxy/adzapper 20110915-r2: Redirector for squid to intercept advertising, p
 net-proxy/cntlm 0.93_beta5-r4: Cntlm is an NTLM/NTLMv2 authenticating HTTP proxy
 net-proxy/dante 1.4.1-r6 1.4.3 1.4.4: A free socks4,5 and msproxy implementation
 net-proxy/dnsproxy 1.17-r1: The dnsproxy daemon is a proxy for DNS queries
-net-proxy/haproxy 3.0.5 3.0.27 3.0.29 3.0.30 3.0.31 3.0.32 3.0.9999 3.2.23 3.2.25 3.2.26 3.2.27 3.2.28 3.2.9999 3.4.4 3.4.6 3.4.7 3.4.8 3.4.9 3.4.9999 9999: A TCP/HTTP reverse proxy for high availability environments
+net-proxy/haproxy 3.0.5 3.0.27 3.0.32 3.0.9999 3.2.23 3.2.28 3.2.9999 3.4.4 3.4.9 3.4.9999 3.5.0 3.5.9999 9999: A TCP/HTTP reverse proxy for high availability environments
 net-proxy/haproxy-dataplaneapi 3.0.3 3.1.5: haproxy dataplane api / sidecar
 net-proxy/hatop 0.8.2-r1: Ncurses client and real-time monitoring and displaying of HAProxy status
 net-proxy/havp 0.92a-r3: HTTP AntiVirus Proxy
@@ -15815,7 +15815,7 @@ net-vpn/riseup-vpn 0.24.5 0.24.8 0.24.10 0.25.8: Anonymous encrypted VPN client 
 net-vpn/strongswan 6.0.3 6.0.4 6.0.4-r1 6.0.6 6.0.7: IPsec-based VPN solution, supporting IKEv1/IKEv2 and MOBIKE
 net-vpn/tailscale 1.104.4 1.104.5 1.106.1: Tailscale vpn client
 net-vpn/tinc 1.0.36-r1 1.0.37 1.1_pre18-r2: tinc is an easy to configure VPN implementation
-net-vpn/tor 0.4.9.17 0.4.9.17-r3 9999: Anonymizing overlay network for TCP
+net-vpn/tor 0.4.9.17 0.4.9.17-r3 0.4.9.18 9999: Anonymizing overlay network for TCP
 net-vpn/vopono 1.0.1: Launch applications via VPN tunnels using temporary network namespaces
 net-vpn/vpnc 0.5.3_p20240129 9999: IPsec (Cisco/Juniper) VPN concentrator client
 net-vpn/vpnc-scripts 20220510 20250727 99999999: Connect scripts for use with vpnc and openconnect (and similar clients)
@@ -18475,7 +18475,7 @@ www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
 www-client/firefox 153.8.0 161.0: Firefox Web Browser
-www-client/firefox-bin 153.8.0 161.0: Firefox Web Browser
+www-client/firefox-bin 153.8.0 161.0 161.0.1: Firefox Web Browser
 www-client/firefox-l10n 153.8.0-r1 161.0-r1: Firefox Web Browser's translation files
 www-client/google-chrome 157.0.8103.50 158.0.8127.36 158.0.8127.88: The web browser from Google
 www-client/google-chrome-beta 158.0.8127.2 159.0.8154.6 159.0.8154.13: The web browser from Google
