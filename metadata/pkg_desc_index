@@ -3394,7 +3394,7 @@ app-text/pastebinit 1.7.0 1.8.0: Software that lets you send anything you want d
 app-text/pdf2html 1.4: Converts pdf files to html files
 app-text/pdfarranger 1.13.0 1.14.0: Merge or split pdfs; rearrange, rotate, crop pages
 app-text/pdfgrep 2.1.2 2.2.0: A tool similar to grep which searches text in PDFs
-app-text/pdfio 1.6.5 1.6.6 1.6.7 9999: Simple C library for reading and writing PDFs
+app-text/pdfio 1.6.7 9999: Simple C library for reading and writing PDFs
 app-text/pdfjam 3.12 4.1 4.3.1: Tool for manipulatiing PDF files
 app-text/pdfminer 20240706 20260107: Python tool for extracting information from PDF documents
 app-text/pdfpc 4.7.0-r2: Presenter console with multi-monitor support for PDF files
@@ -5256,7 +5256,7 @@ dev-java/osgi-service-subsystem 1.1.0: OSGi Companion Code for org.osgi.service.
 dev-java/owasp-java-encoder 1.4.1 1.6.0: OWASP Java Encoder
 dev-java/parboiled 1.4.1: Elegant parsing in Java and Scala - lightweight, easy-to-use, powerful
 dev-java/pdfbox 3.0.6: Java library and utilities for working with PDF documents
-dev-java/pebble 3.1.6: Templating engine for Java
+dev-java/pebble 3.1.6-r1 4.1.3: Templating engine for Java
 dev-java/picocli 4.6.3-r1: Java command line parser with both an annotations API and a programmatic API
 dev-java/plexus-classworlds 2.9.0: The class loader framework of the Plexus project
 dev-java/poi 5.5.1: Java API to access Mocrosoft format files
@@ -5304,7 +5304,7 @@ dev-java/treelayout 1.0.3-r1: Efficient and customizable TreeLayout Algorithm in
 dev-java/truth 1.4.5: Fluent assertions for Java and Android
 dev-java/txw2 2.3.8-r1: TXW is a library that allows you to write XML documents
 dev-java/typesafe-config 1.4.5: A library of arguably useful Java utilities
-dev-java/unbescape 1.1.6: Advanced yet easy-to-use escape/unescape library for Java
+dev-java/unbescape 1.1.6 1.1.8: Advanced yet easy-to-use escape/unescape library for Java
 dev-java/univocity-parsers 2.9.1: A collection of extremely fast and reliable parsers for Java
 dev-java/velocity 2.4.1: Apache Velocity is a general purpose template engine
 dev-java/waffle-jna 3.5.1: Enable drop-in Windows Single Sign On for popular Java web servers
@@ -8714,7 +8714,7 @@ dev-python/gentoo-common 1: Common files shared by Python implementations in Gen
 dev-python/genty 1.3.2-r3: Allows you to run a test with multiple data sets
 dev-python/geographiclib 2.1: Python implementation of the geodesic routines
 dev-python/gfloat 0.5.2-r2: Generic floating-point types in Python
-dev-python/gherkin-official 42.0.1 43.0.0: Gherkin parser/compiler for Python
+dev-python/gherkin-official 42.0.1 43.0.0 43.1.0: Gherkin parser/compiler for Python
 dev-python/git-review 2.5.0 9999: Tool to submit code to Gerrit
 dev-python/gitdb 4.0.12: GitDB is a pure-Python git object database
 dev-python/github3-py 4.0.1: A wrapper for the GitHub API written in python
@@ -12139,7 +12139,7 @@ gnome-base/libgnomecanvas 2.30.3-r1: The Gnome 2 Canvas library
 gnome-base/libgnomekbd 3.28.1: Gnome keyboard configuration library
 gnome-base/libgtop 2.40.0-r2 2.41.3: A library that provides top functionality to applications
 gnome-base/librsvg 2.40.21-r1 2.58.5-r1 2.62.3 2.62.4: Scalable Vector Graphics (SVG) rendering library
-gnome-base/nautilus 49.6-r2 50.3.1 50.4: Default file manager for the GNOME desktop
+gnome-base/nautilus 49.6-r2 50.3.1-r1 50.4-r1: Default file manager for the GNOME desktop
 gnome-extra/cinnamon 6.6.9: A fork of GNOME Shell with layout similar to GNOME 2
 gnome-extra/cinnamon-control-center 6.6.0: Cinnamons's main interface to configure various aspects of the desktop
 gnome-extra/cinnamon-desktop 6.6.2: A collection of libraries and utilites used by Cinnamon
@@ -15679,7 +15679,7 @@ net-p2p/dbhub 0.451-r3: Hub software for Direct Connect, fork of opendchub
 net-p2p/deluge 2.2.0-r4 9999: BitTorrent client with a client/server model
 net-p2p/ed2k_hash 0.4.0-r3: Tool for generating eDonkey2000 links
 net-p2p/energi3 3.1.0 9999: Official golang implementation of the Energi Core
-net-p2p/freenet 0.7.5_p1507: Freenet REference Daemon
+net-p2p/freenet 0.7.5_p1507-r1: Freenet REference Daemon
 net-p2p/go-ethereum 1.16.7: Official golang implementation of the Ethereum protocol
 net-p2p/gtk-gnutella 1.2.2-r1 1.2.3: GTK+ Gnutella client
 net-p2p/gtorrentviewer 0.2b-r1: A GTK2-based viewer and editor for BitTorrent meta files
@@ -17906,8 +17906,8 @@ sys-fs/cryptmount 6.4.0: A utility for management and user-mode mounting of encr
 sys-fs/cryptsetup 2.8.3-r1 2.8.4 2.8.6-r1 2.8.6-r2 2.8.7 2.8.8: Tool to setup encrypted devices with dm-crypt
 sys-fs/ctmg 1.2: Simple wrapper around cryptsetup for encrypted containers
 sys-fs/davl 1.2.4-r2: Visualizes the fragmentation status of ext2/3 filesystems
-sys-fs/dd-rescue 1.99.13-r1 1.99.17 1.99.20 1.99.21 1.99.22 9999: Similar to dd but can copy from source with errors
-sys-fs/ddrescue 1.29.1 1.30: Copy data from one file or block device to another with read-error recovery
+sys-fs/dd-rescue 1.99.22 1.99.26 9999: Similar to dd but can copy from source with errors
+sys-fs/ddrescue 1.30: Copy data from one file or block device to another with read-error recovery
 sys-fs/dfc 3.1.1: A simple CLI tool that display file system usage, with colors
 sys-fs/diskdev_cmds 332.14_p1-r4: HFS and HFS+ utils ported from OSX, supplies mkfs and fsck
 sys-fs/dislocker 0.7.3_p20250513: Dislocker is used to read BitLocker encrypted partitions
