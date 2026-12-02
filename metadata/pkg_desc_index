@@ -11051,7 +11051,7 @@ dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
 dev-util/glib-utils 2.88.2 2.88.3 2.88.4: Build utilities for GLib using projects
 dev-util/global 6.6.14 6.6.15: Tag system to find an object location in various sources
 dev-util/glslang 1.4.350.0 1.4.357.0 1.4.363.0 9999: Khronos reference front-end for GLSL and ESSL, and sample SPIR-V generator
-dev-util/gnome-builder 49.1 50.0: An IDE for writing GNOME-based software
+dev-util/gnome-builder 50.0: An IDE for writing GNOME-based software
 dev-util/gnome-devel-docs 40.3: Documentation for developing for the GNOME desktop environment
 dev-util/gob 2.0.20-r1: Preprocessor for making GTK+ objects with inline C code
 dev-util/godcc 1.0: Full-fledged command-line interface to Compiler Explorer instances
@@ -12162,7 +12162,7 @@ gnome-extra/gnome-color-manager 3.36.2-r1: GNOME color profile tools
 gnome-extra/gnome-commander 1.18.4 1.18.6 2.0.3: A graphical, full featured, twin-panel file manager
 gnome-extra/gnome-contacts 49.0-r2 50.0: GNOME contact management application
 gnome-extra/gnome-directory-thumbnailer 0.1.11-r1: Thumbnail generator for directories
-gnome-extra/gnome-firmware 47.0-r1 49.0: Install firmware on devices
+gnome-extra/gnome-firmware 49.0: Install firmware on devices
 gnome-extra/gnome-getting-started-docs 3.38.1: Help a new user get started in GNOME
 gnome-extra/gnome-logs 49.0 50.0: Log viewer for the systemd journal
 gnome-extra/gnome-network-displays 0.97.0-r1 0.98.0 0.99.0: Stream the desktop to Wi-Fi Display capable devices
@@ -13053,7 +13053,7 @@ media-fonts/mplus-fonts 2.2.4-r1: M+ Japanese bitmap fonts
 media-fonts/mplus-outline-fonts 0_pre063_p1: M+ Japanese outline fonts
 media-fonts/nanum 3.0: Korean fonts distributed by Naver
 media-fonts/nanumfont 2.5: Korean monospace font distributed by Naver
-media-fonts/noto 20260901 20261001 20261101: Google's font family that aims to support all the world's languages
+media-fonts/noto 20261101 20261201: Google's font family that aims to support all the world's languages
 media-fonts/noto-cjk 20190416: Google's CJK font family
 media-fonts/noto-emoji 20250912 20250912-r1 20260924: Google Noto Emoji fonts
 media-fonts/nunito 1.0-r1: Sans Serif font with rounded terminals
@@ -14557,7 +14557,7 @@ media-video/tivodecode 0.2_pre4: TiVo File Decoder
 media-video/totem 43.1 43.2 43.2-r1: Media player for GNOME
 media-video/tsmuxer 2.7.0: Utility to create and demux TS and M2TS files
 media-video/ttcut 0.19.6_p2-r1: Tool for cutting MPEG files especially for removing commercials
-media-video/untrunc 0_pre20260605 0_pre20260820: Restore truncated mp4/mov files
+media-video/untrunc 0_pre20260820 0_pre20261101: Restore truncated mp4/mov files
 media-video/ushare 2.1_p20250817: uShare is a UPnP (TM) A/V & DLNA Media Server
 media-video/v4l2loopback 0.13.1 0.15.0 0.15.1 0.15.3 0.15.4 9999: v4l2 loopback device whose output is its own input
 media-video/vamps 0.99.2-r2: Very fast requantisizing tool for backup DVDs
