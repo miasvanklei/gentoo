@@ -1235,7 +1235,7 @@ app-arch/wimlib 1.14.4-r1: The open source Windows Imaging (WIM) library
 app-arch/xar 1.8.0.0.498-r1: An easily extensible archive format
 app-arch/xarchiver 0.5.4.26 0.5.4.27: A GTK+ archive manager that can be used with Thunar
 app-arch/xdms 1.3.2-r2: xDMS - Amiga DMS disk image decompressor
-app-arch/xz-utils 5.8.3 5.8.4 9999: Utils for managing LZMA compressed files
+app-arch/xz-utils 5.8.3 5.8.4 5.8.5 9999: Utils for managing LZMA compressed files
 app-arch/zchunk 1.5.1 1.5.4 1.5.5 9999: File format designed for highly efficient deltas with good compression
 app-arch/zip 3.0-r7 3.0_p16: Info ZIP (encryption support)
 app-arch/zoo 2.10-r6: Manipulate archives of files in compressed form
@@ -5426,7 +5426,7 @@ dev-lang/php 8.2.36 8.3.37 8.4.28 8.5.13: The PHP language runtime engine
 dev-lang/pico8 0.2.7-r1: Fantasy console for making and playing tiny games and other computer programs
 dev-lang/picolisp 26.9: Open source Lisp dialect based on LLVM
 dev-lang/polyml 5.9.1 5.9.2-r1: Poly/ML is a full implementation of Standard ML
-dev-lang/pypy 2.7.8.0.1 3.11.8.0.1 3.12.8.0.1: A fast, compliant alternative implementation of the Python (3.12) language
+dev-lang/pypy 2.7.8.0.1 2.7.8.1.1 3.11.8.0.1 3.12.8.0.1: A fast, compliant alternative implementation of the Python (3.12) language
 dev-lang/pypy3-exe 3.11.8.0.1 3.12.8.0.1: PyPy3.12 executable (build from source)
 dev-lang/pypy3-exe-bin 3.11.8.0.1 3.12.8.0.1: PyPy3.12 executable (pre-built version)
 dev-lang/python 0.3.13.18 0.3.13.18_p1 0.3.13.9999 0.3.14.10 0.3.14.10_p1 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.9999 0.3.16.0_alpha2 0.3.16.9999 2.7.18_p16-r2 3.8.20_p7-r1 3.9.25 3.10.22 3.11.18 3.11.9999 3.12.16 3.12.9999 3.13.18 3.13.18_p1 3.13.9999 3.14.10 3.14.10_p1 3.14.9999 3.15.2 3.15.2_p1 3.15.9999 3.16.0_alpha1 3.16.0_alpha2 3.16.9999: An interpreted, interactive, object-oriented programming language
@@ -9292,8 +9292,8 @@ dev-python/pyproject-api 1.12.2 1.12.3 1.12.4 1.12.5 1.12.6: API to interact wit
 dev-python/pyproject-hooks 1.3.3: Wrappers to build Python packages using PEP 517 hooks
 dev-python/pyproject-metadata 0.12.1: PEP 621 metadata parsing
 dev-python/pypugjs 7.0.0: Pug (Jade) syntax adapter for Django, Jinja2 and Mako templates
-dev-python/pypy-exe 8.0.1: PyPy executable (build from source)
-dev-python/pypy-exe-bin 8.0.1: PyPy executable (pre-built version)
+dev-python/pypy-exe 8.0.1 8.1.1: PyPy executable (build from source)
+dev-python/pypy-exe-bin 8.0.1 8.1.1: PyPy executable (pre-built version)
 dev-python/pyqt-builder 1.21.0: The PEP 517 compliant PyQt build system
 dev-python/pyqt6 6.11.0-r1 6.12.1: Python bindings for the Qt framework
 dev-python/pyqt6-pdf 6.11.0 6.140.1: Python bindings for QtPdf
@@ -18000,7 +18000,7 @@ sys-kernel/rt-sources 4.14.336_p159 4.19.325_p140 5.4.293_p98 5.10.239_p133 5.15
 sys-kernel/rumpkernel 0_pre20250111_p6 9999: NetBSD's rumpkernel for the Hurd
 sys-kernel/scx 1.1.0 1.1.1 1.1.2 1.1.3 1.1.4 1.1.5: sched_ext schedulers and tools
 sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of sched-ext schedulers
-sys-kernel/udev-hid-bpf 2.2.0_p20251121: Automatic HID-BPF loader based on udev events for device workarounds
+sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.193 6.1.9999 6.6.163 6.6.9999 6.12.119 6.12.120 6.12.9999 6.18.65 6.18.66 6.18.9999 7.3.6 7.3.7: Linux kernel built from vanilla upstream sources
 sys-kernel/vanilla-sources 6.1.193 6.6.163 6.12.120 6.18.66 7.3.7: Full sources for the Linux kernel
