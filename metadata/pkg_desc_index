@@ -2065,7 +2065,7 @@ app-emacs/engrave-faces 0.3.1: Convert font-lock faces to other formats
 app-emacs/epc 0.1.1: RPC stack for Emacs Lisp
 app-emacs/epl 0.9-r2: A convenient high-level API for package.el
 app-emacs/erefactor 0.7.2: Emacs-Lisp refactoring utilities
-app-emacs/erlang-mode 28.3 29.1.1 9999: A major mode for editing Erlang
+app-emacs/erlang-mode 29.1.1 9999: A major mode for editing Erlang
 app-emacs/erobot 2.1.0-r1: Battle-bots for Emacs!
 app-emacs/ert-async 0.1.2_p20200105: Async support for ERT
 app-emacs/ert-runner 0.8.0-r1: Opinionated Emacs Ert testing workflow
@@ -3444,7 +3444,7 @@ app-text/teseq 1.1.1: A tool for analyzing files that contain control characters
 app-text/tessdata_best 4.0.0 4.1.0: Most accurate trained models for app-text/tesseract
 app-text/tessdata_fast 4.0.0 4.1.0: Fast integer versions of trained models for app-text/tesseract
 app-text/tessdata_legacy 4.0.0 4.1.0: Trained models for app-text/tesseract compatible with the legacy engine
-app-text/tesseract 5.5.3 5.5.4 9999: An OCR Engine, originally developed at HP, now open source
+app-text/tesseract 5.5.3 5.5.4 5.5.5 9999: An OCR Engine, originally developed at HP, now open source
 app-text/texi2html 5.0-r1: Perl script that converts Texinfo to HTML
 app-text/texlive 2023 2023-r1 2024 2026: A complete TeX distribution
 app-text/texlive-core 2023-r10 2023-r11 2024-r2 2024-r3 2026-r2: A complete TeX distribution
@@ -3467,7 +3467,7 @@ app-text/unrtf 0.21.10-r1: Converts RTF files to various formats
 app-text/uudeview 0.5.20-r4: uu, xx, base64, binhex decoder
 app-text/vgrep 2.8.0: A pager for grep, git-grep and similar grep implementations
 app-text/vilistextum 2.8.0.20200411: HTML to ASCII converter programmed to handle incorrect html
-app-text/wdiff 1.2.2-r2 1.2.3: Create a diff disregarding formatting
+app-text/wdiff 1.2.2-r2 1.2.3-r1: Create a diff disregarding formatting
 app-text/webgen 1.7.3: A template-based static website generator
 app-text/wgetpaste 2.33-r3 2.33-r5 2.34 2.34-r1: Command-line interface to various pastebins
 app-text/wiki2beamer 0.10.0-r4 0.10.0-r5: Tool to produce LaTeX Beamer code from wiki-like input
@@ -4112,7 +4112,7 @@ dev-db/sqlitebrowser 3.13.1_p20250502-r2 9999: Light GUI editor for SQLite datab
 dev-db/sqlitestudio 4.0.0_pre20251207: Powerful cross-platform SQLite database manager
 dev-db/sqlmap 1.10.6 1.10.8 1.10.9 9999: An automatic SQL injection and database takeover tool
 dev-db/textsearch_ja 9.0.0: Integrated Full-Text-Search for Japanese language using morphological analyze
-dev-db/timescaledb 2.30.2 2.31.0 2.32.1: Open-source time-series SQL database
+dev-db/timescaledb 2.30.2 2.31.0 2.32.2: Open-source time-series SQL database
 dev-db/tinycdb 0.81: A very fast and simple package for creating and reading constant data bases
 dev-db/tokyocabinet 1.4.48-r3: A library of routines for managing a database
 dev-db/unixODBC 2.3.12-r1 2.3.12-r2 2.3.14: Complete ODBC driver manager
@@ -4151,14 +4151,14 @@ dev-dotnet/coco 2014.12.25-r1: The compiler generator Coco/R for C#
 dev-dotnet/csharp-gentoodotnetinfo 2.0.0-r1 2.9999: .NET information tool for Gentoo
 dev-dotnet/csharp-language-server 0.28.0 0.29.0: Roslyn-based LSP language server for C#
 dev-dotnet/csharprepl 0.6.7: A command line C# REPL with syntax highlighting
-dev-dotnet/dotnet-outdated 4.7.1 4.8.1: Display and update outdated NuGet packages in a project
+dev-dotnet/dotnet-outdated 4.8.1: Display and update outdated NuGet packages in a project
 dev-dotnet/dotnet-runtime-nugets 6.0.25-r1 6.0.33 6.0.36 7.0.14-r1 7.0.20 8.0.8 8.0.21 8.0.22 8.0.26 8.0.30 8.0.32 8.0.34 9.0.10 9.0.11 9.0.15 9.0.19 9.0.21 9.0.23 10.0.11 10.0.13 10.0.15 11.0.0: .NET runtime nugets
 dev-dotnet/dotnet-script 2.0.0: Run C# scripts from the CLI
 dev-dotnet/dotnet-sdk 9.0.111-r1: .NET is a free, cross-platform, open-source developer platform
 dev-dotnet/dotnet-sdk-bin 6.0.417-r6 7.0.404-r6 8.0.108-r2 9.0.112-r1 9.0.308-r1 10.0.111-r1 10.0.113-r1 10.0.402-r1 11.0.100: .NET is a free, cross-platform, open-source developer platform
-dev-dotnet/fable 5.0.0-r2 5.20.0 5.27.0: F# to JavaScript, TypeScript, Python, Rust and Dart Compiler
+dev-dotnet/fable 5.20.0 5.27.0: F# to JavaScript, TypeScript, Python, Rust and Dart Compiler
 dev-dotnet/fantomas 7.0.3: FSharp source code formatter
-dev-dotnet/fsautocomplete 0.85.0 0.85.4: F# language server using the Language Server Protocol
+dev-dotnet/fsautocomplete 0.85.4: F# language server using the Language Server Protocol
 dev-dotnet/gentoo-dotnet-maintainer-tools 3.0.0 3.9999: Gentoo tools for .NET packages maintenance
 dev-dotnet/ilspy 11.1: Cross-platform .NET Decompiler
 dev-dotnet/libgdiplus 6.0.2-r4 6.2: C-based implementation of the GDI+ API
@@ -5240,7 +5240,7 @@ dev-java/objenesis 3.6: A library for instantiating Java objects
 dev-java/ognl 3.1.24: Object Graph Navigation Library
 dev-java/open-test-reporting-events 0.1.0_pre1 0.2.0_pre1: Language-agnostic test reporting format and tooling
 dev-java/open-test-reporting-schema 0.1.0_pre1: Language-agnostic test reporting format and tooling
-dev-java/openjdk 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_alpha26: Open source implementation of the Java programming language
+dev-java/openjdk 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_alpha26 29_alpha0: Open source implementation of the Java programming language
 dev-java/openjdk-bin 8.512_p09 8.514_p01 11.0.33_p10 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2 27.0.1.1_p4 28_alpha26: Prebuilt Java JDK binaries provided by Eclipse Temurin
 dev-java/openjdk-jre-bin 8.514_p01 11.0.33.1_p1 17.0.21.1_p2 21.0.13.1_p2 25.0.5.1_p2: Prebuilt Java JRE binaries provided by Eclipse Temurin
 dev-java/openjfx 11.0.11_p1-r5: Java OpenJFX client application platform
@@ -5252,7 +5252,7 @@ dev-java/osgi-core 8.0.0: OSGi Service Platform Core API (Companion Code)
 dev-java/osgi-service-log 1.3.0: OSGi Companion Code for org.osgi.service.log
 dev-java/osgi-service-subsystem 1.1.0: OSGi Companion Code for org.osgi.service.subsystem
 dev-java/owasp-java-encoder 1.4.1 1.6.0: OWASP Java Encoder
-dev-java/parboiled 1.4.1: Elegant parsing in Java and Scala - lightweight, easy-to-use, powerful
+dev-java/parboiled 1.4.1 1.4.1-r1: Elegant parsing in Java and Scala - lightweight, easy-to-use, powerful
 dev-java/pdfbox 3.0.6: Java library and utilities for working with PDF documents
 dev-java/pebble 3.1.6-r1 4.1.3: Templating engine for Java
 dev-java/picocli 4.6.3-r1: Java command line parser with both an annotations API and a programmatic API
@@ -5457,7 +5457,7 @@ dev-lang/tcl 8.6.16 8.6.17 9.0.3-r2: Tool Command Language
 dev-lang/teyjus 2.1-r2: Higher-order logic programming language Lambda Prolog
 dev-lang/tk 8.6.16 8.6.17 9.0.3-r2: Tk Widget Set
 dev-lang/typescript 6.0.3: Superset of JavaScript with optional static typing, classes and interfaces
-dev-lang/uasm 2.57: UASM is a free MASM-compatible assembler
+dev-lang/uasm 2.57 2.60: UASM is a free MASM-compatible assembler
 dev-lang/unison-lang-bin 1.3.0-r1 1.4.0: A friendly programming language from the future
 dev-lang/vala 0.56.18 0.56.19: Compiler for the GObject type system
 dev-lang/whitespace 0.4: Whitespace, an esoteric programming language
@@ -9902,7 +9902,7 @@ dev-python/yarl 1.25.1: Yet another URL library
 dev-python/yaspin 3.5.1: Yet Another Terminal Spinner
 dev-python/yattag 1.16.1: Python library to generate HTML or XML in a readable, concise and pythonic way
 dev-python/yaxmldiff 0.3.0: Yet Another XML Differ
-dev-python/youtube-search-python 1.6.6-r3: Get YouTube video information using link WITHOUT YouTube Data API v3
+dev-python/youtube-search-python 1.6.6-r4: Get YouTube video information using link WITHOUT YouTube Data API v3
 dev-python/yt-dlp-ejs 0.8.0: External JavaScript for yt-dlp supporting many runtimes
 dev-python/ytmusicapi 1.12.3 1.12.4: Unofficial API for YouTube Music
 dev-python/zc-lockfile 4.0 4.1: Basic inter-process locks
@@ -10886,6 +10886,7 @@ dev-util/bsdiff 4.3-r4: bsdiff: Binary Differencer using a suffix alg
 dev-util/btfdump 0.0.4: BTF introspection tool
 dev-util/btyacc 3.0-r4 3.0-r5: Backtracking YACC - modified from Berkeley YACC
 dev-util/bugbite-cli 0.0.15: A command line tool for bug, issue, and ticket mangling
+dev-util/buildbot-worker 4.3.0: BuildBot Worker Daemon
 dev-util/byacc 20241231 20260126: The best variant of the Yacc parser generator
 dev-util/cargo-audit 0.22.0 0.22.1 0.22.2: Audit Cargo.lock for crates with security vulnerabilities
 dev-util/cargo-c 0.10.16 0.10.26 0.10.28: Helper program to build and install c-like libraries
@@ -10908,7 +10909,7 @@ dev-util/chirurgien 2.2: Chirurgien helps to understand and manipulate file form
 dev-util/chroot-wrapper 0.9.9: Wrapper for chroot to set up some bind mounts, namespaces, and control groups
 dev-util/clair 4.4.4: Vulnerability Static Analysis for Containers
 dev-util/clang-extract 0_pre20251006 9999: Tool to extract code content from source files
-dev-util/claude-code 2.1.325: Claude Code - an agentic coding tool by Anthropic
+dev-util/claude-code 2.1.336: Claude Code - an agentic coding tool by Anthropic
 dev-util/clazy 1.17.1-r1: Compiler plugin which allows clang to understand Qt semantics
 dev-util/clinfo 3.1.26.09.26 9999: A tool to display info about the system's OpenCL capabilities
 dev-util/clion 2025.3.6.3 2026.2.4 2026.2.4.1-r1: A complete toolset for C and C++ development
@@ -11303,7 +11304,7 @@ dev-vcs/rcsi 0.5: A program to give information about RCS files
 dev-vcs/repo 2.53 2.54 2.61 2.65: Google tool for managing git, particularly multiple repos
 dev-vcs/reposurgeon 5.3: Tool for editing VCS repositories and translating among different systems
 dev-vcs/rsvndump 0.6.1-r1 0.6.2: Dump a remote Subversion repository
-dev-vcs/sourcegit 2026.05 2026.11 2026.17 2026.22: Open Source Git GUI client using .NET AvaloniaUI
+dev-vcs/sourcegit 2026.22 2026.25: Open Source Git GUI client using .NET AvaloniaUI
 dev-vcs/stagit 1.2: Generates static HTML pages for a Git repository
 dev-vcs/stgit 2.6.1 2.7.0: Stack-based patch management for Git
 dev-vcs/subversion 1.14.5-r3: Advanced version control system
@@ -12190,7 +12191,7 @@ gnustep-apps/pikopixel 1.0_beta10-r1 1.0_beta10-r3: a free application for drawi
 gnustep-apps/preview 0.9-r1: Simple image viewer
 gnustep-apps/price 1.3.0-r1: Precision Raster Image Convolution Engine
 gnustep-apps/projectcenter 0.7.0: An IDE for GNUstep
-gnustep-apps/simpleagenda 0.47 0.50-r1: Simple calendar and agenda application
+gnustep-apps/simpleagenda 0.47 0.50-r1 0.51: Simple calendar and agenda application
 gnustep-apps/sogo 5.12.7 5.12.8: Groupware server built around OpenGroupware.org and the SOPE application server
 gnustep-apps/systempreferences 1.2.1: System Preferences is a clone of Apple OS X' System Preferences
 gnustep-apps/talksoup 1.1: IRC client for GNUstep
@@ -14060,7 +14061,7 @@ media-sound/amsynth 1.13.4: Virtual analogue synthesizer
 media-sound/apetag 1.12-r3: Command-line ape 2.0 tagger
 media-sound/apulse 0.1.14: PulseAudio emulation for ALSA
 media-sound/aqualung 2.0-r1 2.1: Music player for a wide range of formats designed for gapless playback
-media-sound/ardour 9.8.0 9.10.0 9999: Digital Audio Workstation
+media-sound/ardour 9.8.0 9.10.0 9.11.0 9999: Digital Audio Workstation
 media-sound/ario 1.6-r2: GTK client for MPD inspired by Rhythmbox but much lighter and faster
 media-sound/aseqview 0.2.8-r3: ALSA sequencer event viewer/filter
 media-sound/asunder 3.0.1-r2: Graphical Audio CD ripper and encoder with support for many output formats
@@ -18210,10 +18211,10 @@ virtual/httpd-php 8.2 8.3 8.4 8.5: Virtual to provide PHP-enabled webservers
 virtual/imagemagick-tools 1: Virtual for imagemagick command line tools
 virtual/inetd 1: Virtual for the internet super-server daemon
 virtual/jack 2: Virtual for JACK Audio Connection Kit
-virtual/jdk 1.8.0-r9 11-r2 17 21 25-r1 27 28: Virtual for Java Development Kit (JDK)
+virtual/jdk 1.8.0-r9 11-r2 17 21 25-r1 27 28 29: Virtual for Java Development Kit (JDK)
 virtual/jpeg 100-r1: Virtual to select between libjpeg-turbo and IJG jpeg for source-based packages
 virtual/jpeg-compat 62: A virtual for the libjpeg.so.62 ABI for binary-only programs
-virtual/jre 1.8.0-r3 11-r2 17 21 25 27 28: Virtual for Java Runtime Environment (JRE)
+virtual/jre 1.8.0-r3 11-r2 17 21 25 27 28 29: Virtual for Java Runtime Environment (JRE)
 virtual/krb5 0-r1: Virtual for Kerberos V implementation
 virtual/lapack 3.10-r1: Virtual for Linear Algebra Package FORTRAN 77 (LAPACK) implementation
 virtual/lapacke 3.8-r2: Virtual for LAPACK C implementation
