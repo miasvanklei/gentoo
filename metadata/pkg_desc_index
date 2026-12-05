@@ -1536,9 +1536,9 @@ app-crypt/scdrand 0.3.5: Feed kernel entropy pool from smartcard's TRNG
 app-crypt/scrypt 1.3.3: A simple password-based encryption utility using scrypt key derivation function
 app-crypt/scute 1.7.0-r3: A PKCS #11 module for OpenPGP smartcards
 app-crypt/seahorse 47.0.1-r1 47.0.1-r2: Manage your passwords and encryption keys
-app-crypt/sequoia-chameleon-gnupg 0.13.1-r4: Sequoia's reimplementation of the GnuPG interface
+app-crypt/sequoia-chameleon-gnupg 0.13.1-r4 0.13.2: Sequoia's reimplementation of the GnuPG interface
 app-crypt/sequoia-sop 0.37.3 0.38.0: Implementation of the Stateless OpenPGP Command Line Interface using Sequoia
-app-crypt/sequoia-sq 1.3.1-r1 1.5.0: CLI of the Sequoia OpenPGP implementation
+app-crypt/sequoia-sq 1.3.1-r1 1.5.0 1.5.1: CLI of the Sequoia OpenPGP implementation
 app-crypt/sequoia-sqv 1.3.0-r1 1.5.0: A simple OpenPGP signature verification program
 app-crypt/shash 0.2.6-r4: Generate or check digests or MACs of files
 app-crypt/signify 31 33: Cryptographically sign and verify files
@@ -2463,7 +2463,7 @@ app-emulation/virtualbox-guest-additions 7.0.26 7.2.18 7.2.22: VirtualBox kernel
 app-emulation/virtualbox-guest-modules 7.0.26 7.0.26-r1 7.2.18 7.2.22: Kernel Modules for Virtualbox Guest Additions
 app-emulation/virtualbox-kvm 7.2.18_pre20260201 7.2.22_pre20261021: Family of powerful x86 virtualization products for enterprise and home use
 app-emulation/virtualbox-modules 7.0.26 7.0.26-r1 7.2.18 7.2.22: Kernel Modules for Virtualbox
-app-emulation/vkd3d-proton 2.14.1 3.0.1 3.1 9999: Fork of VKD3D, development branches for Proton's Direct3D 12 implementation
+app-emulation/vkd3d-proton 2.14.1 3.0.1 3.1 3.2 9999: Fork of VKD3D, development branches for Proton's Direct3D 12 implementation
 app-emulation/wine-desktop-common 20150204-r2: Various desktop menu items and icons for wine
 app-emulation/wine-gecko 2.47.3 2.47.4: Mozilla Gecko based version of Internet Explorer for Wine
 app-emulation/wine-mono 7.4.0 8.1.0 9.3.1 9.4.0 10.0.0 10.3.0 10.4.1 11.0.0 11.1.0 11.2.0 11.3.0: Replacement for the .NET runtime and class libraries in Wine
@@ -3905,7 +3905,7 @@ dev-build/tinycmmc 0.1.0 9999: Tiny CMake Module Collections
 dev-build/xfce4-dev-tools 4.20.0 4.21.2 4.21.3: A set of scripts and m4/autoconf macros that ease build system maintenance
 dev-cpp/ETL 1.4.1: Multi-platform class and template library
 dev-cpp/abseil-cpp 20250127.1 20250512.1 20250814.1 20260107.1: Abseil Common Libraries (C++), LTS Branch
-dev-cpp/ada 3.4.2 3.4.4 4.0.0: WHATWG-compliant and fast URL parser written in modern C++
+dev-cpp/ada 3.4.2 3.4.4 4.0.0 4.1.1: WHATWG-compliant and fast URL parser written in modern C++
 dev-cpp/aixlog 1.5.0-r1: Header-only C++ logging library
 dev-cpp/amqp-cpp 4.3.27: AMQP-CPP is a C++ library for communicating with a RabbitMQ message broker
 dev-cpp/antlr-cpp 2.7.7-r2 4.11.1 4.13.2-r1: The ANTLR 4 C++ Runtime
@@ -5637,7 +5637,7 @@ dev-libs/kdiagram 3.0.1: Powerful libraries (KChart, KGantt) for creating busine
 dev-libs/kdsingleapplication 1.2.1: KDAB's helper class for single-instance policy applications
 dev-libs/keybinder 0.3.2-r300: A library for registering global keyboard shortcuts
 dev-libs/keystone 0.9.2-r3 0.9.2-r4 9999: assembly/assembler framework + bindings
-dev-libs/kirigami-addons 1.16.1: Visual end user components for Kirigami-based applications
+dev-libs/kirigami-addons 1.16.1 1.16.2: Visual end user components for Kirigami-based applications
 dev-libs/kirigami-app-components 1.1.1: Kirigami addons and modules necessary to do a full featured KDE application
 dev-libs/kopeninghours 26.08.3: Library for parsing and evaluating OSM opening hours expressions
 dev-libs/kosmindoormap 26.08.3: Data Model and Extraction System for Travel Reservation information
@@ -5706,7 +5706,7 @@ dev-libs/libevent 2.1.12-r1 2.1.13 2.2.1-r3 2.2.1-r4 2.2.2 9999: Library to exec
 dev-libs/libezV24 0.1.1-r3: Library that provides an easy API to Linux serial ports
 dev-libs/libf2c 20240130: Library that converts FORTRAN to C source
 dev-libs/libfastjson 1.2304.0-r1 1.2609.0: Fork of the json-c library, which is optimized for liblognorm processing
-dev-libs/libffi 3.4.8-r3 3.5.1 3.5.2 3.6.0 3.7.0 3.7.1 3.8.0 3.8.1 3.8.2 9999: Portable, high level programming interface to various calling conventions
+dev-libs/libffi 3.4.8-r3 3.5.1 3.5.2 3.6.0 3.7.0 3.7.1 3.8.0 3.8.1 3.8.2 3.8.3 9999: Portable, high level programming interface to various calling conventions
 dev-libs/libffi-compat 3.2.1-r3 3.3-r2: a portable, high level programming interface to various calling conventions
 dev-libs/libfido2 1.17.0: Provides library functionality for FIDO 2.0
 dev-libs/libfilezilla 0.56.1 0.57.0: C++ library offering some basic functionality for platform-independent programs
@@ -5836,7 +5836,7 @@ dev-libs/libtpms 0.10.2: Library providing software emulation of a TPM
 dev-libs/libtracecmd 1.5.2 1.5.3 1.5.5: Linux kernel tracecmd library
 dev-libs/libtraceevent 1.8.3 1.8.4 1.8.6 1.8.7 1.9.0: Linux kernel trace event library
 dev-libs/libtracefs 1.8.1 1.8.2 1.8.3: Linux kernel trace file system library
-dev-libs/libtsm 4.3.0 4.4.3 4.5.0 4.6.0 4.7.0 4.7.1 4.8.0: Terminal Emulator State Machine
+dev-libs/libtsm 4.3.0 4.4.3 4.5.0 4.6.0 4.7.0 4.7.1 4.8.0 4.8.1: Terminal Emulator State Machine
 dev-libs/libucl 0.9.2 9999: Universal configuration library parser
 dev-libs/libudfread 1.2.0-r1 9999: Library for reading UDF from raw devices and image files
 dev-libs/libuev 2.4.1: Lightweight event loop library for Linux epoll() family APIs
@@ -10965,7 +10965,7 @@ dev-util/dialog 1.3.20250116-r1 1.3.20250817: Tool to display dialog boxes from 
 dev-util/diff-cover 9.6.0: Find diff lines that do not have test coverage
 dev-util/diffball 1.0.1-r2: Delta compression suite for using/generating binary patches
 dev-util/diffofdiffs 1.1.0: Compare two patches or Git commits side by side
-dev-util/diffoscope 325 327 329 332 339: Will try to get to the bottom of what makes files or directories different
+dev-util/diffoscope 325 327 329 332 339 341: Will try to get to the bottom of what makes files or directories different
 dev-util/diffstat 1.68 1.69: Display a histogram of diff changes
 dev-util/difftastic 0.68.0 0.69.0 0.71.0 0.72.0: A structural diff that understands syntax
 dev-util/diffuse 0.10.0 0.11.0: A graphical tool to compare and merge text files
@@ -10989,7 +10989,7 @@ dev-util/esbuild 0.25.1 0.25.2 0.25.5 0.27.3: A modern, extremely fast, JavaScri
 dev-util/fj-cli 0.6.0 0.7.0: CLI tool for Forgejo
 dev-util/flatpak-builder 1.4.8 1.4.10-r2 1.4.12: Tool to build flatpaks from source
 dev-util/flawfinder 2.0.20: Examines C/C++ source code for security flaws
-dev-util/fq 0.15.1 0.16.0 0.17.0: Tool for working with binary data (app-misc/jq for binary formats)
+dev-util/fq 0.17.0 0.18.0: Tool for working with binary data (app-misc/jq for binary formats)
 dev-util/ftjam 2.5.3_rc2-r3: A 100% compatible, enhanced implementation of the make alternative Jam
 dev-util/ftnchek 3.3.1-r2: Static analyzer a la 'lint' for Fortran 77
 dev-util/fuzz 0.6-r4: Stress-tests programs by giving them random input
@@ -11045,7 +11045,7 @@ dev-util/intel-graphics-compiler 2.41.9-r1 2.42.3 2.43.2: LLVM-based OpenCL comp
 dev-util/intel-graphics-compiler-bin 1.0.17791.9: LLVM-based OpenCL compiler for OpenCL targetting Intel Gen graphics hardware
 dev-util/intel-graphics-system-controller 1.3.2: Intel graphics system controller firmware update library
 dev-util/intel-ocl-sdk 18.1.0.015-r1: Intel's implementation of the OpenCL standard
-dev-util/intellij-idea 2026.3.0.1: A complete toolset for web, mobile and enterprise development
+dev-util/intellij-idea 2026.3.1: A complete toolset for web, mobile and enterprise development
 dev-util/intltool 0.51.0-r3: Internationalization Tool Collection
 dev-util/its4 1.1.1-r2: ITS4: Software Security Tool
 dev-util/itstool 2.0.7-r2 2.0.7_p20250326: Translation tool for XML documents that uses gettext files and ITS rules
@@ -11185,7 +11185,7 @@ dev-util/smem 1.5-r3: A tool that can give numerous reports on memory usage on L
 dev-util/snakeviz 2.2.2: A web-based viewer for Python profiler output
 dev-util/source-highlight 3.1.9-r2 9999: Generate highlighted source code as an (x)html document
 dev-util/spirv-headers 1.4.350.0 1.4.357.0 1.4.363.0 9999: Machine-readable files for the SPIR-V Registry
-dev-util/spirv-llvm-translator 20.1.17 20.1.19 21.1.11 21.1.13 22.1.6 22.1.8 23.1.3 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
+dev-util/spirv-llvm-translator 20.1.19 21.1.13 22.1.8 23.1.3 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
 dev-util/spirv-tools 1.4.350.0 1.4.357.0 1.4.363.0 9999: Provides an API and commands for processing SPIR-V modules
 dev-util/splint 3.1.2-r3: Check C programs for vulnerabilities and programming mistakes
 dev-util/squashdelta 0.1.2: Efficient (partially uncompressed) SquashFS binary delta tool
@@ -11314,7 +11314,7 @@ dev-vcs/svneverever 1.7.2-r1 1.7.2-r2 1.7.2-r3: Tool collecting path entries acr
 dev-vcs/tig 2.5.8 2.5.10 2.5.12 2.6.0 2.6.0-r1 2.6.1 9999: text mode interface for git
 dev-vcs/tkcvs 9.4.9: Tcl/Tk-based graphical interface to CVS with Subversion support
 dev-vcs/topgit 0.19.13 0.19.14: A different patch queue manager
-dev-vcs/tortoisehg 6.9-r1 7.0.1 7.0.1-r1 7.2.2 9999: Set of graphical tools for Mercurial
+dev-vcs/tortoisehg 6.9-r1 7.0.1 7.0.1-r1 7.2.2 7.2.6 9999: Set of graphical tools for Mercurial
 dev-vcs/vcsh 1.20190621.4 2.0.4 2.0.8: Manage config files in $HOME via fake bare git repositories
 games-action/0verkill 0.16-r4: A bloody 2D action deathmatch-like game in ASCII-ART
 games-action/a-story-about-my-uncle 5188: First person platforming adventure about a boy who searches for his lost uncle
@@ -13409,7 +13409,7 @@ media-libs/icclib 2.14-r1 3.2.0: Library for reading and writing ICC color profi
 media-libs/id3lib 3.8.3-r10 3.8.3-r12: Id3 library for C/C++
 media-libs/iir1 1.10.0-r1 1.11.1: DSP IIR realtime filter library written in C++
 media-libs/imlib 1.9.15-r9: Image loading and rendering library
-media-libs/imlib2 1.11.0 1.12.6 1.12.7: Version 2 of an advanced replacement library for libraries like libXpm
+media-libs/imlib2 1.11.0 1.12.6 1.12.7 1.13.0: Version 2 of an advanced replacement library for libraries like libXpm
 media-libs/intel-hybrid-codec-driver 2.0.0: Libva support for older hardware accelerated encode/decode on Haswell and newer
 media-libs/intel-mediasdk 23.2.2: Intel Media SDK
 media-libs/jasper 4.2.2 4.2.4 9999: Implementation of the codec specified in the JPEG-2000 Part-1 standard
@@ -13843,7 +13843,7 @@ media-plugins/gst-plugins-ximagesrc 1.26.11: X11 video capture stream plugin for
 media-plugins/gst-plugins-zbar 1.24.13 1.26.11: Bar codes detection in video streams for GStreamer
 media-plugins/hdx-realtime-media-engine 2.9.700.3000: HDX RealTime Media Engine plugin for Citrix Workspace App
 media-plugins/hexter 1.1.1 1.1.1-r1: Yamaha DX7 modeling DSSI plugin
-media-plugins/imlib2_loaders 1.11.0 1.12.6 1.12.7: Additional image loaders for Imlib2
+media-plugins/imlib2_loaders 1.11.0 1.12.6 1.12.7 1.13.0: Additional image loaders for Imlib2
 media-plugins/ir_lv2 1.3.4-r1: LV2 convolver plugin especially for creating reverb effects
 media-plugins/kodi-audiodecoder-modplug 9999: Modplug decoder addon for Kodi
 media-plugins/kodi-audiodecoder-nosefart 9999: Nosefart decoder addon for Kodi
@@ -14436,7 +14436,7 @@ media-video/dvdstyler 3.2.1-r2 3.2.1-r3: A cross-platform free DVD authoring app
 media-video/dvgrab 3.5-r2: Digital Video (DV) grabber for GNU/Linux
 media-video/ffcast 2.4.8: Record screencasts using ffmpeg
 media-video/ffmpeg 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1 9.1 9999: Complete solution to record/convert/stream audio and video
-media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 160.0.8157.0 9999: FFmpeg built specifically for codec support in Chromium-based browsers
+media-video/ffmpeg-chromium 150.0.7871.124 151 152 153 154 155.0.8059.85 156.0.8078.35 157.0.8103.39 158.0.8105.1 160.0.8157.0 160.0.8169.0 160.0.8181.0 9999: FFmpeg built specifically for codec support in Chromium-based browsers
 media-video/ffmpeg-compat 4.4.8 6.1.6-r1 7.1.5-r1 8.1.3-r1: Complete solution to record/convert/stream audio and video
 media-video/ffmpeg-soc-udev-rules 0: Common udev rules for ffmpeg and ffmpeg-compat with USE=soc
 media-video/ffmpegthumbnailer 2.2.3: Lightweight video thumbnailer that can be used by file managers
@@ -14959,7 +14959,7 @@ net-im/swift 4.0.3-r3: Cross-platform C++ library for implementing XMPP applicat
 net-im/synapse 1.152.1 1.155.0 1.156.0: Reference implementation of Matrix homeserver
 net-im/talk-desktop-bin 2.3.2 2.3.3 2.3.4 2.3.5: Nextcloud Talk Desktop client
 net-im/telegram-desktop 7.1.2-r1 7.3.1 7.3.5: Official desktop client for Telegram
-net-im/telegram-desktop-bin 7.4.4 7.4.7: Official desktop client for Telegram (binary package)
+net-im/telegram-desktop-bin 7.4.7 7.5.0: Official desktop client for Telegram (binary package)
 net-im/telepathy-mission-control 5.16.6: An account manager and channel dispatcher for the Telepathy framework
 net-im/tkabber 1.1.2: A jabber client written in Tcl/Tk
 net-im/tokodon 26.08.3: Mastodon client for Plasma and Plasma Mobile
@@ -15108,7 +15108,7 @@ net-libs/libomemo-c 0.5.1: XMPP fork of Signal Protocol C Library supporting XEP
 net-libs/liboping 1.10.0-r3: Protocol independent ANSI-C ping library and command line utility
 net-libs/libosmo-dsp 0.5.0-r1 9999: Library with SDR DSP primitives
 net-libs/libotr 4.1.1-r2: (OTR) Messaging allows you to have private conversations over instant messaging
-net-libs/libpcap 1.10.6 1.10.7 1.11.0 9999: System-independent library for user-level network packet capture
+net-libs/libpcap 1.10.7 1.11.0 1.11.1 9999: System-independent library for user-level network packet capture
 net-libs/libprotoident 2.0.14_p1 2.0.15_p1 9999: A library that performs application layer protocol identification for flows
 net-libs/libproxy 0.5.9 0.5.11 0.5.12-r1: Library for automatic proxy configuration management
 net-libs/libpsl 0.21.5 0.23.3: C library for the Public Suffix List
@@ -15203,7 +15203,7 @@ net-mail/courier-imap 5.2.11-r2 5.3.2 6.0.8: An IMAP daemon designed specificall
 net-mail/cyrus-imapd 3.4.9: The Cyrus IMAP Server
 net-mail/dbmail 3.2.3-r5 3.5.5 3.5.6: Fast and scalable sql based email services
 net-mail/dot-forward 0.71-r5 0.71-r6: Reads sendmail's .forward files under qmail
-net-mail/dovecot 2.3.21.1-r1 2.4.2 2.4.2-r2 2.4.2-r3 2.4.3 2.4.3-r2 2.4.4-r1 2.4.5 2.4.5-r1: An IMAP and POP3 server written with security primarily in mind
+net-mail/dovecot 2.4.5 2.4.5-r1: An IMAP and POP3 server written with security primarily in mind
 net-mail/email 3.1.3-r2: Advanced CLI tool for sending email
 net-mail/eps 1.7-r1: Inter7 Email Processing and mht System library
 net-mail/ezmlm-idx 7.2.2-r1: Simple yet powerful mailing list manager for qmail
@@ -15329,7 +15329,7 @@ net-misc/dhcping 1.2-r1: Utility to send DHCP requests to DHCP servers to see if
 net-misc/dibbler 1.0.1-r4: Portable DHCPv6 implementation (server, client and relay)
 net-misc/downloader-cli 0.3.4-r2 0.4.1: Simple downloader with an customizable progressbar
 net-misc/dropbear 2026.94: Small SSH 2 client/server designed for small memory environments
-net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723: Dropbox daemon (pretends to be GUI-less)
+net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723 281.4.5455: Dropbox daemon (pretends to be GUI-less)
 net-misc/dropbox-cli 2026.03.20: Cli interface for dropbox (python), part of nautilus-dropbox
 net-misc/efax 0.9a_p19_p1: A simple fax program for single-user systems
 net-misc/electrum 4.8.3 4.8.4: User friendly Bitcoin client
@@ -15540,7 +15540,7 @@ net-misc/sshpass 1.10: Tool for non-interactively performing password authentica
 net-misc/sshrc 0.6.2: Bring your .bashrc, .vimrc, etc. from your local machine when you ssh
 net-misc/sslh 2.3.1-r1 9999: Port multiplexer - accept both HTTPS and SSH connections on the same port
 net-misc/sstp-client 1.0.18-r2: Client implementation of Secure Socket Tunneling Protocol (SSTP)
-net-misc/streamlink 8.5.0 8.6.2 9999: CLI for extracting streams from websites to a video player of your choice
+net-misc/streamlink 8.6.2 8.6.3 9999: CLI for extracting streams from websites to a video player of your choice
 net-misc/streamtuner 0.99.99-r8: Stream directory browser for browsing internet radio streams
 net-misc/stunnel 5.75 5.76 5.76-r1 5.77 5.78 5.79 5.81: TLS/SSL - Port Wrapper
 net-misc/stuntman 1.2.16: Open source implementation of the STUN protocol
@@ -15633,7 +15633,7 @@ net-p2p/amule 2.3.3-r8 3.0.1 3.2.0 9999: aMule, the all-platform eMule p2p clien
 net-p2p/arti 1.8.0 2.5.1 9999: Implementation of Tor in Rust
 net-p2p/automatic 0.9.0-r1: RSS downloader for Tranmission
 net-p2p/biglybt 4.0.0.0: Feature-filled Bittorrent client based on Azureus
-net-p2p/bitcoin-core 29.4 29.5 30.3 30.4 31.1 31.2 32.1: Reference implementation of the Bitcoin cryptocurrency
+net-p2p/bitcoin-core 30.4 30.5 31.2 31.3 32.1: Reference implementation of the Bitcoin cryptocurrency
 net-p2p/bitflu 1.52-r1: BitTorrent client, written in Perl and is designed to run as a daemon
 net-p2p/cpuminer-opt 26.1 9999: Optimized multi algo CPU miner
 net-p2p/ctorrent 3.3.2-r4: Enhanced CTorrent is a BitTorrent console client written in C and C++
@@ -15751,7 +15751,7 @@ net-vpn/headscale 0.27.1 0.29.2 0.29.7: An open source, self-hosted implementati
 net-vpn/httptunnel 3.3_p20230508: httptunnel can create IP tunnels through firewalls/proxies using HTTP
 net-vpn/i2p 2.13.0 2.14.0 2.14.1: A privacy-centric, anonymous network
 net-vpn/i2pd 2.59.0 2.61.0 3.0.0: A C++ daemon for accessing the I2P anonymous network
-net-vpn/iodine 0.7.0-r5: IP over DNS tunnel
+net-vpn/iodine 0.7.0-r5 0.9.1: IP over DNS tunnel
 net-vpn/isatapd 0.9.7-r2: Creates and maintains an ISATAP tunnel (rfc5214)
 net-vpn/libreswan 4.15 5.1-r1 5.2 5.3: IPsec implementation for Linux, fork of Openswan
 net-vpn/logmein-hamachi 2.1.0.203: LogMeIn Hamachi VPN tunneling engine
@@ -15775,7 +15775,7 @@ net-vpn/ovpn-dco 0.2.20230426 0.2.20231117 0.2.20241216 0.2.20251017 9999: OpenV
 net-vpn/pptpd 1.4.0-r5: Linux Point-to-Point Tunnelling Protocol Server
 net-vpn/riseup-vpn 0.24.5 0.24.8 0.24.10 0.25.8: Anonymous encrypted VPN client powered by Bitmask
 net-vpn/strongswan 6.0.3 6.0.4 6.0.4-r1 6.0.6 6.0.7: IPsec-based VPN solution, supporting IKEv1/IKEv2 and MOBIKE
-net-vpn/tailscale 1.104.4 1.104.5 1.106.1: Tailscale vpn client
+net-vpn/tailscale 1.104.4 1.104.5 1.106.1 1.106.4: Tailscale vpn client
 net-vpn/tinc 1.0.36-r1 1.0.37 1.1_pre18-r2: tinc is an easy to configure VPN implementation
 net-vpn/tor 0.4.9.17 0.4.9.17-r3 0.4.9.18 9999: Anonymizing overlay network for TCP
 net-vpn/vopono 1.0.1: Launch applications via VPN tunnels using temporary network namespaces
@@ -16580,11 +16580,11 @@ sci-ml/torchdata 0.11.0-r1: A repo for data loading and utilities on PyTorch dom
 sci-ml/torchvision 0.27.0 0.28.0 0.29.1-r2 0.29.2: Datasets, transforms and models to specific to computer vision
 sci-ml/transformers 5.3.0-r1 5.15.1 5.17.0 5.18.0-r1 5.23.0: State-of-the-art Machine Learning for JAX, PyTorch and TensorFlow
 sci-physics/bullet 3.21 3.22b: Continuous Collision Detection and Physics Library
-sci-physics/clhep 2.4.7.1-r1 2.4.7.2: High Energy Physics C++ library
+sci-physics/clhep 2.4.7.2: High Energy Physics C++ library
 sci-physics/fastjet 3.4.3 3.5.1 3.5.1-r2 9999: A software package for jet finding in pp and e+e- collisions
 sci-physics/fastjet-contrib 1.053 1.055 1.100-r1 1.101-r1 1.101-r2 9999: 3rd party extensions of FastJet
-sci-physics/geant 4.11.3.2-r2 4.11.4.0 4.11.4.1: Toolkit for simulation of passage of particles through matter
-sci-physics/geant-data 4.11.3 4.11.4: Data files for Geant4 physical processes
+sci-physics/geant 4.11.4.1 4.11.5.0: Toolkit for simulation of passage of particles through matter
+sci-physics/geant-data 4.11.4 4.11.5: Data files for Geant4 physical processes
 sci-physics/geant4_vmc 6.6_p1 6.7 6.7_p1 6.8 9999: Virtual Monte Carlo Geant4 implementation
 sci-physics/hepmc 2.06.11 2.06.11-r1 3.2.7 3.3.1 9999: Event Record for Monte Carlo Generators
 sci-physics/heppdt 3.04.01-r2: Data about each particle from the Review of Particle Properties
@@ -17270,7 +17270,7 @@ sys-apps/bar 1.11.1-r1: Console Progress Bar
 sys-apps/baselayout 2.17 2.18 2.18-r1 9999: Filesystem baselayout and init scripts
 sys-apps/baselayout-java 0.1.0-r3: Baselayout for Java
 sys-apps/bat 0.25.0-r1 0.26.1-r1: cat(1) clone with syntax highlighting and Git integration
-sys-apps/bfs 4.0.8 4.1: Breadth-first version of the UNIX find command
+sys-apps/bfs 4.1 4.1.7: Breadth-first version of the UNIX find command
 sys-apps/biosdevname 0.7.3-r1: Sets BIOS-given device names instead of kernel eth* names
 sys-apps/biosdisk 1.01: FreeDOS based BIOS updating utility for Dell machines
 sys-apps/bleachbit 5.0.2 6.0.0 6.0.6: Clean junk to free disk space and to maintain privacy
@@ -17341,7 +17341,7 @@ sys-apps/gentoo-functions 0.19 1.7.4 1.7.5 1.7.6 1.7.7 9999: Base functions requ
 sys-apps/gentoo-systemd-integration 9-r2 9999: systemd integration files for Gentoo
 sys-apps/gentoo-wsl-config 0.1.14: WSL2 configuration for Gentoo Linux
 sys-apps/gnome-disk-utility 46.1-r1: Disk Utility for GNOME using udisks
-sys-apps/goawk 1.29.1 1.30.0 1.30.1 1.31.0: POSIX-compliant AWK interpreter written in Go, with CSV support
+sys-apps/goawk 1.31.0 1.32.0: POSIX-compliant AWK interpreter written in Go, with CSV support
 sys-apps/gptfdisk 1.0.10-r1: GPT partition table manipulator for Linux
 sys-apps/gradm 3.1.201903191516: Administrative interface for the grsecurity Role Based Access Control system
 sys-apps/grep 3.11-r1 3.12: GNU regular expression matcher
@@ -17385,7 +17385,7 @@ sys-apps/kbd 2.9.0-r2 2.10.0 9999: Keyboard and console utilities
 sys-apps/kexec-tools 2.0.32 2.0.32-r1 9999: Load another kernel from the currently executing Linux kernel
 sys-apps/keyutils 1.6.3-r1: Linux Key Management Utilities
 sys-apps/kmod 33 34.2 9999: Library and tools for managing linux kernel modules
-sys-apps/kmscon 10.1.1 10.1.2: KMS/DRM based virtual Console Emulator
+sys-apps/kmscon 10.1.1 10.1.2 10.1.3: KMS/DRM based virtual Console Emulator
 sys-apps/lcdsplash 0.3-r1: splash Gentoo boot information on LCD's
 sys-apps/lcdutils 0.2-r2: (Sun) Cobalt Qube/RaQ button reading and LCD writing utilities
 sys-apps/less 704 710 9999: Excellent text file viewer
@@ -17408,7 +17408,7 @@ sys-apps/man-pages-posix 2013a 2017a-r1: POSIX man-pages (0p, 1p, 3p)
 sys-apps/man2html 1.6g-r2: Standard commands to read man pages
 sys-apps/mawk 1.3.4_p20260302: An (often faster than gawk) awk-interpreter
 sys-apps/mcstrans 3.11 9999: SELinux context translation to human readable names
-sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00: Memory tester based on PCMemTest
+sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10: Memory tester based on PCMemTest
 sys-apps/memtest86-bin 11.7: Stand alone memory testing software for x86 EFI hardware
 sys-apps/memtester 4.7.1: Userspace utility for testing the memory subsystem for faults
 sys-apps/merge-usr 6 7: Script to migrate from split-usr to merged-usr
@@ -17865,7 +17865,7 @@ sys-fs/copyfs 1.0.1-r1: fuse-based filesystem for maintaining configuration file
 sys-fs/cramfs 2.1: Linux filesystem designed to be simple, small, and to compress things well
 sys-fs/cryfs 1.0.1-r1 1.0.3: Encrypted FUSE filesystem that conceals metadata
 sys-fs/cryptmount 6.4.0: A utility for management and user-mode mounting of encrypted filesystems
-sys-fs/cryptsetup 2.8.3-r1 2.8.4 2.8.6-r1 2.8.6-r2 2.8.7 2.8.8: Tool to setup encrypted devices with dm-crypt
+sys-fs/cryptsetup 2.8.6-r1 2.8.8 2.8.9: Tool to setup encrypted devices with dm-crypt
 sys-fs/ctmg 1.2: Simple wrapper around cryptsetup for encrypted containers
 sys-fs/davl 1.2.4-r2: Visualizes the fragmentation status of ext2/3 filesystems
 sys-fs/dd-rescue 1.99.22 1.99.26 9999: Similar to dd but can copy from source with errors
@@ -18031,8 +18031,8 @@ sys-libs/libblockdev 3.4.0 3.5.0: Library for manipulating block devices
 sys-libs/libcap 2.78 9999: POSIX 1003.1e capabilities
 sys-libs/libcap-ng 0.9.3 0.9.6: POSIX 1003.1e capabilities
 sys-libs/libchipcard 5.1.6-r1: Library for accessing chip cards via chip card readers (terminals)
-sys-libs/libfaketime 0.9.12: Report faked system time to programs
-sys-libs/libhx 5.3 5.4 5.5 5.6: Platform independent library providing basic system functions
+sys-libs/libfaketime 0.9.12 0.9.14: Report faked system time to programs
+sys-libs/libhx 5.3 5.4 5.5 5.6 5.7: Platform independent library providing basic system functions
 sys-libs/libieee1284 0.2.11-r9: Library to query devices using IEEE1284
 sys-libs/libixp 0.5_p20110208-r3: A stand-alone client/server 9P library including ixpc client
 sys-libs/libmodulemd 2.15.2 2.15.3 9999: C Library for manipulating Fedora Modularity metadata files
@@ -18128,7 +18128,7 @@ sys-process/acct 6.6.4-r4: GNU system accounting utilities
 sys-process/anacron 2.3-r5 2.3-r6: A periodic command scheduler
 sys-process/at 3.2.5 3.2.5-r1 3.2.5-r2: Queues jobs for later execution
 sys-process/atop 2.12.1 2.13.0: Resource-specific view of processes
-sys-process/audit 4.1.4-r4 4.2.1: Userspace utilities for storing and processing auditing records
+sys-process/audit 4.1.4-r4 4.2.1 4.2.2: Userspace utilities for storing and processing auditing records
 sys-process/bashtop 0.9.25: Resource monitor that shows usage and stats
 sys-process/bcron 0.11: A new cron system designed with secure operations in mind by Bruce Guenter
 sys-process/below 0.11.0-r1 9999: An interactive tool to view and record historical system data
@@ -18363,7 +18363,7 @@ www-apps/bugzilla 5.0.6-r2: Bugzilla is the Bug-Tracking System from the Mozilla
 www-apps/cgisysinfo 0.4.1: A small cgi utility to show basic system information
 www-apps/cgit 1.3 9999 9999-r1: A fast web-interface for Git repositories
 www-apps/cgp 1_p20190510-r2: A graphical web-based front-end for visualizing RRD collected by collectd
-www-apps/chromedriver-bin 157.0.8103.50 158.0.8127.36 158.0.8127.88: WebDriver for Chrome
+www-apps/chromedriver-bin 158.0.8127.36 158.0.8127.88 158.0.8127.107: WebDriver for Chrome
 www-apps/cvsweb 3.0.6-r2: WWW interface to a CVS tree
 www-apps/davical 1.1.12-r1: A CalDAV and CardDAV Server
 www-apps/dokuwiki 20260714c-r1: DokuWiki is a simple to use Wiki aimed at a small company's documentation needs
@@ -18439,22 +18439,22 @@ www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
 www-client/firefox 153.8.0 161.0 161.0.1: Firefox Web Browser
 www-client/firefox-bin 153.8.0 161.0 161.0.1: Firefox Web Browser
 www-client/firefox-l10n 153.8.0-r1 161.0-r1 161.0.1: Firefox Web Browser's translation files
-www-client/google-chrome 157.0.8103.50 158.0.8127.36 158.0.8127.88: The web browser from Google
-www-client/google-chrome-beta 158.0.8127.2 159.0.8154.6 159.0.8154.13: The web browser from Google
-www-client/google-chrome-unstable 159.0.8130.0 160.0.8157.0 160.0.8171.0: The web browser from Google
+www-client/google-chrome 158.0.8127.36 158.0.8127.88 158.0.8127.107: The web browser from Google
+www-client/google-chrome-beta 159.0.8154.6 159.0.8154.13 160.0.8195.7: The web browser from Google
+www-client/google-chrome-unstable 160.0.8157.0 160.0.8171.0 161.0.8198.0: The web browser from Google
 www-client/httrack 3.49.5: HTTrack Website Copier, Open Source Offline Browser
 www-client/jd 2.8.9_p150226-r2: gtk2 based 2ch browser written in C++
 www-client/links 2.30-r2 2.30-r3 2.30-r4: A fast and lightweight web browser running in both graphics and text mode
 www-client/luakit 2.3.6 2.4.0: A fast, extensible, and customizable web browser
 www-client/lynx 2.9.0 2.9.2: An excellent console-based web browser with ssl support
-www-client/microsoft-edge 158.0.4370.33: The web browser from Microsoft
-www-client/microsoft-edge-beta 158.0.4370.26 159.0.4402.7 159.0.4402.13: The web browser from Microsoft
-www-client/microsoft-edge-dev 159.0.4378.0 159.0.4393.0 160.0.4408.0: The web browser from Microsoft
+www-client/microsoft-edge 158.0.4370.61: The web browser from Microsoft
+www-client/microsoft-edge-beta 159.0.4402.13 159.0.4402.36 159.0.4402.43: The web browser from Microsoft
+www-client/microsoft-edge-dev 160.0.4408.0 160.0.4416.0 160.0.4435.0: The web browser from Microsoft
 www-client/netrik 1.16.1-r3: A text based web browser with no ssl support
 www-client/netsurf 3.11-r1 9999: A free, open source web browser
-www-client/opera 140.0.6074.36: A fast and secure web browser
-www-client/opera-developer 140.0.6072.0 141.0.6079.0 141.0.6087.0: A fast and secure web browser
-www-client/opera-gx 139.0.6053.42 139.0.6053.63 140.0.6074.48: Opera, but for 'gamers'
+www-client/opera 141.0.6089.55: A fast and secure web browser
+www-client/opera-developer 141.0.6079.0 141.0.6087.0 143.0.6102.0: A fast and secure web browser
+www-client/opera-gx 140.0.6074.48 140.0.6074.73 141.0.6089.56: Opera, but for 'gamers'
 www-client/pybugz 0.14 0.15 9999: Command line interface to (Gentoo) Bugzilla
 www-client/qutebrowser 3.7.0 9999: Keyboard-driven, vim-like browser based on Python and Qt
 www-client/seamonkey 2.53.23 2.53.24: Seamonkey Web Browser
@@ -18462,8 +18462,8 @@ www-client/surf 2.1-r3 9999: A simple web browser based on WebKit/GTK+
 www-client/surfraw 2.3.0-r3 99999: A fast unix command line interface to WWW
 www-client/tangram 3.5-r1: Web browser designed to organize and run Web applications
 www-client/uget 2.2.3 2.2.3-r1 9999: Download manager using gtk+ and libcurl
-www-client/vivaldi 8.3.4191.35 8.3.4191.47: A browser for our friends
-www-client/vivaldi-snapshot 8.4.4226.3 8.4.4241.3: A browser for our friends
+www-client/vivaldi 8.3.4191.47 8.3.4191.52: A browser for our friends
+www-client/vivaldi-snapshot 8.4.4244.3 8.4.4250.3: A browser for our friends
 www-client/w3m 0.5.6: Text based WWW browser, supports tables and frames
 www-client/w3mmee 0.3.2_p24-r13: A variant of w3m with support for multiple character encodings
 www-misc/awstats 7.8-r1: AWStats is short for Advanced Web Statistics
@@ -18509,7 +18509,7 @@ www-nginx/ngx-xss 0.06: Native support for cross-site scripting (XSS) in NGINX
 www-nginx/ngx_devel_kit 0.3.4: An NGINX module that adds generic tools for third-party modules
 www-nginx/njs 0.9.9 1.0.1 1.0.2: A subset of JavaScript language to use in NGINX
 www-plugins/browserpass 3.1.2 3.1.2-r1: WebExtension host binary for app-admin/pass, a UNIX password manager
-www-plugins/chrome-binary-plugins 157.0.8103.50 158.0.8127.2_beta 158.0.8127.36 158.0.8127.88 159.0.8130.0_alpha 159.0.8154.6_beta 159.0.8154.13_beta 160.0.8157.0_alpha 160.0.8171.0_alpha: Binary plugins from Google Chrome for use in Chromium
+www-plugins/chrome-binary-plugins 158.0.8127.36 158.0.8127.88 158.0.8127.107 159.0.8154.6_beta 159.0.8154.13_beta 160.0.8157.0_alpha 160.0.8171.0_alpha 160.0.8195.7_beta 161.0.8198.0_alpha: Binary plugins from Google Chrome for use in Chromium
 www-plugins/lightspark 0.9.0 0.10.0: High performance flash player
 www-plugins/passff-host 1.2.4 1.2.5: Host app for the PassFF WebExtension
 www-plugins/pdfjs 4.5.136 4.9.155 4.10.38 5.0.375: A PDF reader in JavaScript
@@ -18625,7 +18625,7 @@ x11-base/xorg-proto 2025.1 2026.1 9999: X.Org combined protocol headers
 x11-base/xorg-server 21.1.26 26.0.99.903-r1 9999: X.Org X servers
 x11-base/xorg-sgml-doctools 1.12.1: SGML entities and XML/CSS stylesheets used in X.Org docs
 x11-base/xwayland 24.1.15 26.0.99.903 9999: Standalone X server running under Wayland
-x11-drivers/nvidia-drivers 390.157 470.256.02-r2 580.196.07 580.196.11 595.44.16-r2 595.112.07-r2 595.112.13 620.73.04-r2 620.85.02: NVIDIA Accelerated Graphics Driver
+x11-drivers/nvidia-drivers 390.157 470.256.02-r2 580.196.07 580.196.11 595.112.07-r2 595.112.13 620.85.02 621.73.03: NVIDIA Accelerated Graphics Driver
 x11-drivers/xf86-input-elographics 1.4.4: Elographics input driver
 x11-drivers/xf86-input-evdev 2.11.0: Generic Linux input driver
 x11-drivers/xf86-input-joystick 1.6.4: X.Org driver for joystick input devices
