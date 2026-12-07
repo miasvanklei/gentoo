@@ -10,7 +10,7 @@ HOMEPAGE="https://llvm.org/"
 
 LICENSE="Apache-2.0-with-LLVM-exceptions UoI-NCSA"
 SLOT="0"
-KEYWORDS="~amd64 ~arm ~arm64 ~loong ~mips ~ppc ~ppc64 ~riscv ~sparc ~x86 ~arm64-macos ~x64-macos"
+KEYWORDS="amd64 arm arm64 ~loong ~mips ppc ppc64 ~riscv ~sparc x86 ~arm64-macos ~x64-macos"
 IUSE="
 	default-compiler-rt default-libcxx default-lld
 	bootstrap-prefix cet emacs hardened llvm-libunwind
@@ -179,7 +179,7 @@ src_install() {
 		@gentoo-gcc-install.cfg
 		@gentoo-hardened.cfg
 		# bug #870001
-		-include "${EPREFIX}/usr/include/gentoo/maybe-stddefs.h"
+		%-include"${EPREFIX}/usr/include/gentoo/maybe-stddefs.h"
 	EOF
 
 	# clang-cpp does not like link args being passed to it when directly
@@ -196,7 +196,7 @@ src_install() {
 		-Xarch_host -fstack-clash-protection
 		-Xarch_host -fstack-protector-strong
 		-fPIE
-		-include "${EPREFIX}/usr/include/gentoo/fortify.h"
+		%-include"${EPREFIX}/usr/include/gentoo/fortify.h"
 	EOF
 
 	newins - gentoo-cet.cfg <<-EOF
@@ -212,8 +212,8 @@ src_install() {
 		newins - gentoo-hardened-ld.cfg <<-EOF
 			# Some of these options are added unconditionally, regardless of
 			# USE=hardened, for parity with sys-devel/gcc.
-			-Wl,-z,relro
-			-Wl,-z,now
+			\$-Wl,-z,relro
+			\$-Wl,-z,now
 		EOF
 	fi
 
