@@ -11,7 +11,7 @@ HOMEPAGE="https://flang.llvm.org/"
 
 LICENSE="Apache-2.0-with-LLVM-exceptions"
 SLOT="${LLVM_MAJOR}/${LLVM_SOABI}"
-KEYWORDS="amd64 arm64"
+KEYWORDS="~amd64 ~arm64"
 IUSE="+clang debug test"
 RESTRICT="!test? ( test )"
 
@@ -25,8 +25,6 @@ RDEPEND="
 "
 PDEPEND="
 	>=llvm-runtimes/flang-rt-${PV}:${LLVM_MAJOR}
-	llvm-runtimes/flang-runtime:${LLVM_MAJOR}
-	llvm-core/flang-toolchain-symlinks:${LLVM_MAJOR}
 "
 BDEPEND="
 	clang? ( llvm-core/clang )
@@ -95,9 +93,6 @@ src_configure() {
 		-DLLVM_INSTALL_TOOLCHAIN_ONLY=ON
 		# installed by llvm-runtimes/flang-rt
 		-DFLANG_INCLUDE_RUNTIME=OFF
-
-		# Use precompiled headers
-		-DCMAKE_DISABLE_PRECOMPILE_HEADERS=OFF
 
 		# TODO: always enable to obtain reproducible tools
 		-DFLANG_INCLUDE_TESTS=$(usex test)
