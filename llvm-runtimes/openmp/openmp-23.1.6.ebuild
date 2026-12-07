@@ -12,7 +12,7 @@ HOMEPAGE="https://openmp.llvm.org"
 
 LICENSE="Apache-2.0-with-LLVM-exceptions || ( UoI-NCSA MIT )"
 SLOT="0/${LLVM_SOABI}"
-KEYWORDS="amd64 arm arm64 ~loong ~mips ppc64 ~riscv x86 ~x64-macos"
+KEYWORDS="~amd64 ~arm ~arm64 ~loong ~mips ~ppc64 ~riscv ~x86 ~x64-macos"
 IUSE="
 	+clang debug fortran gdb-plugin hwloc offload ompt test
 	cuda level-zero rocm
@@ -121,7 +121,6 @@ multilib_src_configure() {
 		-DLLVM_ENABLE_RUNTIMES=openmp
 		-DLLVM_LIBDIR_SUFFIX="${libdir#lib}"
 		-DLLVM_BINARY_DIR="${BROOT}/usr/lib/llvm/${LLVM_MAJOR}"
-		-DLLVM_DEFAULT_TARGET_TRIPLE="${CHOST}"
 
 		-DLIBOMP_USE_HWLOC=$(usex hwloc)
 		-DLIBOMP_OMPD_GDB_SUPPORT=$(multilib_native_usex gdb-plugin)
