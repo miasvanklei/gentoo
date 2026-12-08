@@ -1798,7 +1798,7 @@ app-doc/phrack 01-r2 02-r2 03-r2 04-r2 05-r2 06-r2 07-r2 08-r2 09-r2 10-r2 11-r2
 app-doc/phrack-all 72: Hacker magazine by the community, for the community (all issues)
 app-doc/pms 9_p20260614 9999: Gentoo Package Manager Specification
 app-doc/pms-bin 9_p20260614: Gentoo Package Manager Specification
-app-doc/python-docs 2.7.18 3.8.20 3.9.25 3.10.22 3.11.18 3.12.16 3.13.18 3.14.10 3.15.2: HTML documentation for Python
+app-doc/python-docs 2.7.18 3.8.20 3.9.25 3.10.22 3.11.18 3.12.16 3.13.18 3.14.10 3.14.11 3.15.2 3.15.3: HTML documentation for Python
 app-doc/s6-linux-init-man-pages 1.1.2.1.1 1.2.0.0.2: mdoc port of the HTML documentation for the s6-linux-init suite
 app-doc/s6-man-pages 2.13.1.0.1 2.14.0.1.4: mdoc port of the HTML documentation for the s6 suite
 app-doc/s6-networking-man-pages 2.7.0.4.1 2.7.2.1.4: mdoc port of the HTML documentation for the s6 suite
@@ -5431,7 +5431,7 @@ dev-lang/polyml 5.9.1 5.9.2-r1: Poly/ML is a full implementation of Standard ML
 dev-lang/pypy 2.7.8.0.1 2.7.8.1.1 3.11.8.0.1 3.12.8.0.1 3.12.8.1.1: A fast, compliant alternative implementation of the Python (3.12) language
 dev-lang/pypy3-exe 3.11.8.0.1 3.12.8.0.1 3.12.8.1.1: PyPy3.12 executable (build from source)
 dev-lang/pypy3-exe-bin 3.11.8.0.1 3.12.8.0.1 3.12.8.1.1: PyPy3.12 executable (pre-built version)
-dev-lang/python 0.3.13.18 0.3.13.18_p1 0.3.13.9999 0.3.14.10 0.3.14.10_p1 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.9999 0.3.16.0_alpha2 0.3.16.9999 2.7.18_p16-r2 3.8.20_p7-r1 3.9.25 3.10.22 3.11.18 3.11.9999 3.12.16 3.12.9999 3.13.18 3.13.18_p1 3.13.9999 3.14.10 3.14.10_p1 3.14.9999 3.15.2 3.15.2_p1 3.15.9999 3.16.0_alpha1 3.16.0_alpha2 3.16.9999: An interpreted, interactive, object-oriented programming language
+dev-lang/python 0.3.13.18 0.3.13.18_p1 0.3.13.9999 0.3.14.10 0.3.14.10_p1 0.3.14.11 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.3 0.3.15.9999 0.3.16.0_alpha2 0.3.16.9999 2.7.18_p16-r2 3.8.20_p7-r1 3.9.25 3.10.22 3.11.18 3.11.9999 3.12.16 3.12.9999 3.13.18 3.13.18_p1 3.13.9999 3.14.10 3.14.10_p1 3.14.11 3.14.9999 3.15.2 3.15.2_p1 3.15.3 3.15.9999 3.16.0_alpha1 3.16.0_alpha2 3.16.9999: An interpreted, interactive, object-oriented programming language
 dev-lang/python-exec 2.4.10: Python script wrapper
 dev-lang/python-exec-conf 2.4.6: Configuration file for dev-lang/python-exec
 dev-lang/qore 1.19.2: Qore, the embeddable multithreaded scripting language
@@ -5809,7 +5809,7 @@ dev-libs/librdkafka 2.10.0 2.11.1 2.12.1: Apache Kafka C/C++ client library
 dev-libs/librelp 1.11.0: An easy to use library for the RELP protocol
 dev-libs/librepfunc 1.10.0 1.10.0-r1: A collection of functions, classes and so on, for vdr plugins
 dev-libs/libretls 3.8.1: Port of libtls from LibreSSL to OpenSSL
-dev-libs/librevenge 0.0.6 9999: Helper library for REVerse ENGineered formats filters
+dev-libs/librevenge 0.0.6 0.0.7 9999: Helper library for REVerse ENGineered formats filters
 dev-libs/libsass 3.6.5-r1 3.6.6 9999: A C/C++ implementation of a Sass CSS compiler
 dev-libs/libscfg 0.1.1 0.2.0: C library for a simple configuration file format
 dev-libs/libsecp256k1 0.5.1 0.7.0 0.7.1: Optimized C library for EC operations on curve secp256k1
@@ -9454,7 +9454,7 @@ dev-python/python-stdnum 2.2: A module to handle standardized numbers and codes
 dev-python/python-subunit 1.4.6: A streaming protocol for test results
 dev-python/python-swiftclient 4.11.0: Python bindings to the OpenStack Object Storage API
 dev-python/python-systemd 235: Python module for native access to the systemd facilities
-dev-python/python-tests 0.3.14.10 0.3.14.10_p1 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.9999 3.12.16 3.12.9999 3.13.18_p1 3.13.9999 3.14.10_p1 3.14.9999 3.15.2 3.15.2_p1 3.15.9999: Test modules from dev-lang/python
+dev-python/python-tests 0.3.14.10 0.3.14.10_p1 0.3.14.11 0.3.14.9999 0.3.15.2 0.3.15.2_p1 0.3.15.3 0.3.15.9999 3.12.16 3.12.9999 3.13.18_p1 3.13.9999 3.14.10_p1 3.14.11 3.14.9999 3.15.2 3.15.2_p1 3.15.3 3.15.9999: Test modules from dev-lang/python
 dev-python/python-tlsh 4.12.1: Fuzzy matching library - C++ extension for Python
 dev-python/python-utils 4.2.0 4.2.1 4.2.2 5.0.0: Collection of small Python functions & classes
 dev-python/python-vlc 3.0.21203: Python ctypes-based bindings for libvlc
@@ -13545,7 +13545,7 @@ media-libs/libopenglrecorder 0.1.0-r1: Library for asynchronous OpenGL recording
 media-libs/libopenmpt 0.8.6 0.8.10: Library to decode tracked music files (modules)
 media-libs/libopenraw 0.3.7-r3: RAW image formats decoding library
 media-libs/libopusenc 0.2.1-r1 0.3: High-level API for encoding .opus files
-media-libs/libpagemaker 0.0.4-r1 9999: C++ Library that parses the file format of Aldus/Adobe PageMaker documents
+media-libs/libpagemaker 0.0.4-r1 0.0.5 9999: C++ Library that parses the file format of Aldus/Adobe PageMaker documents
 media-libs/libpano13 2.9.23: Helmut Dersch's panorama toolbox library
 media-libs/libpgf 7.21.7-r2: Library to load, handle and manipulate images in the PGF format
 media-libs/libplacebo 7.360.1 7.387.0 9999: Reusable library for GPU-accelerated image processing primitives
@@ -14930,7 +14930,7 @@ net-im/bitlbee-steam 1.4.2 9999: Steam protocol plugin for BitlBee
 net-im/centerim 5.0.1-r2: Ncurses ICQ/Yahoo!/AIM/IRC/MSN/Jabber/GaduGadu/RSS/LiveJournal client
 net-im/coturn 4.17.2 9999: coturn TURN server project
 net-im/cpop 0.0.4-r2: GTK+ network popup message client. Compatible with the jpop protocol
-net-im/dino 0.5.0 0.5.1 9999: Modern Jabber/XMPP Client using GTK+/Vala
+net-im/dino 0.5.0 0.5.1 9999: Modern XMPP/Jabber Chat Client using GTK/Vala
 net-im/discord 1.0.166 1.0.168: All-in-one voice and text chat for gamers
 net-im/ejabberd 26.04 26.07 26.09: Robust, scalable and extensible XMPP server
 net-im/element-desktop-bin 1.12.28: A glossy Matrix collaboration client for desktop (binary package)
@@ -15812,9 +15812,9 @@ net-wireless/gqrx 2.17.7-r1 9999: Software defined radio receiver powered by GNU
 net-wireless/gqrx-scanner 1.0.4: frequency scanner for Gqrx Software Defined Radio receiver
 net-wireless/gr-ieee802154 0.0_p20230828-r1 9999: IEEE 802.15.4 ZigBee Transceiver
 net-wireless/gr-iqbal 0.38.3-r1 9999: gnuradio I/Q balancing
-net-wireless/gr-osmosdr 0.2.6-r2 0.2.6_p20260130 9999: GNU Radio source block for OsmoSDR and rtlsdr and hackrf
-net-wireless/gr-paint 0.0_p20250824-r2: Paints monochrome images into the waterfall of a receiver
-net-wireless/gr-rds 0.0_p20250404-r2 9999: GNU Radio FM RDS Receiver
+net-wireless/gr-osmosdr 0.2.6_p20260130-r1 9999: GNU Radio source block for OsmoSDR and rtlsdr and hackrf
+net-wireless/gr-paint 0.0_p20250824-r3: Paints monochrome images into the waterfall of a receiver
+net-wireless/gr-rds 0.0_p20250404-r3 9999: GNU Radio FM RDS Receiver
 net-wireless/gr-scopy 0.0_p20220602-r2 9999: Scopy IIO blocks for GNU Radio
 net-wireless/hackrf-tools 2024.02.1-r1 2026.01.3 9999: tools for communicating with HackRF SDR platform
 net-wireless/hidclient 20120728: Use your machine as a bluetooh keyboard/mouse
@@ -17456,7 +17456,7 @@ sys-apps/pmount 0.9.99_alpha-r7 0.9.99_alpha-r8: Policy based mounter that gives
 sys-apps/pnputils 0.1-r1: Plug and Play BIOS utilities
 sys-apps/policycoreutils 3.11 3.12 9999: SELinux core utilities
 sys-apps/polychromatic 0.9.7 0.9.8 9999: RGB lighting management software for GNU/Linux powered by OpenRazer
-sys-apps/portage 3.0.82.2-r1 3.0.83-r2 9999: The package management and distribution system for Gentoo
+sys-apps/portage 3.0.82.2-r1 3.0.83-r2 3.0.84 9999: The package management and distribution system for Gentoo
 sys-apps/powerpc-utils 1.1.3.18-r4: PowerPC utilities and additional OldWorld apps
 sys-apps/ppc64-diag 2.7.9: Diagnostic tools for PowerLinux
 sys-apps/prctl 1.6-r1: Tool to query and modify process behavior
@@ -17687,7 +17687,7 @@ sys-boot/dvhtool 1.0.1-r2: Tool to copy kernel(s) into the volume header on SGI 
 sys-boot/efibootmgr 17-r1 18-r2: User-space application to modify the EFI boot manager
 sys-boot/elilo 3.16-r6: Linux boot loader for EFI-based systems such as IA-64
 sys-boot/gnu-efi 3.0.19 4.0.4: Library for build EFI Applications
-sys-boot/grub 2.12-r12 2.14-r5 2.16-r2 9999: GNU GRUB boot loader
+sys-boot/grub 2.12-r12 2.14-r5 2.16-r2 2.18_rc1 9999: GNU GRUB boot loader
 sys-boot/grub-themes-gentoo 1.0-r2: Grub2 Themes for Gentoo
 sys-boot/lilo 24.2-r2 24.2-r3: LInux LOader, the original Linux bootloader
 sys-boot/limine 12.9.3: Modern, secure, portable, multiprotocol bootloader and boot manager
