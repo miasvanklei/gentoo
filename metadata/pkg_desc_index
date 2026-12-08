@@ -1251,7 +1251,7 @@ app-backup/backuppc 3.3.1-r6 4.4.0-r1 4.4.0-r2 4.4.0-r3: High-performance backup
 app-backup/bacula 15.0.3-r3 15.0.3-r4: Featureful client/server network backup suite
 app-backup/bareos 21.1.11 22.1.8 23.1.5 23.1.7 24.0.7 24.0.10 25.0.1 25.0.3 9999: Featureful client/server network backup suite
 app-backup/borgbackup 1.4.5 1.4.6_rc1: Deduplicating backup program with compression and authenticated encryption
-app-backup/borgmatic 2.1.5 2.1.10 2.2.0: Automatically create, prune and verify backups with borgbackup
+app-backup/borgmatic 2.1.5 2.1.10 2.2.0 2.2.2: Automatically create, prune and verify backups with borgbackup
 app-backup/btrbk 0.32.7 9999: Tool for creating snapshots and remote backups of btrfs subvolumes
 app-backup/burp 3.3.0-r1: Network backup and restore client and server for Unix and Windows
 app-backup/ccollect 0.8-r2 2.10: Pseudo incremental backup with different exclude lists using hardlinks and rsync
@@ -1471,7 +1471,7 @@ app-crypt/gpg-ringmgr 1.12-r1: GPG Keyring Manager to handle large GPG keyrings 
 app-crypt/gpgme 2.3.1: GnuPG Made Easy is a library for making GnuPG easier to use
 app-crypt/gpgstats 0.5-r3: GPGstats calculates statistics on the keys in your key-ring
 app-crypt/hashalot 0.3-r3: Reads a passphrase and prints a hash
-app-crypt/hashcat 6.2.6-r1 7.1.2 7.1.2-r1 9999: World's fastest and most advanced password recovery utility
+app-crypt/hashcat 7.1.2-r2 8.1.0 9999: World's fastest and most advanced password recovery utility
 app-crypt/hashcat-utils 1.10: a set of small utilities that are useful in advanced password cracking
 app-crypt/heimdal 7.8.0-r3: Kerberos 5 implementation from KTH
 app-crypt/ima-evm-utils 1.7 9999: Supporting tools for IMA and EVM
@@ -1849,7 +1849,7 @@ app-editors/kakoune 2022.10.31 2023.08.05 2024.05.18 2025.06.03 2026.05.21 9999:
 app-editors/kile 2.9.94: Latex Editor and TeX shell based on KDE Frameworks
 app-editors/leafpad 0.8.18.1-r1: Simple GTK2 text editor
 app-editors/levee 4.0: Really tiny vi clone, for things like rescue disks
-app-editors/logseq-desktop-bin 0.10.15-r2 1.0.0-r1 2.0.2-r2: A privacy-first, open-source platform for knowledge sharing and management
+app-editors/logseq-desktop-bin 0.10.15-r2 1.0.0-r1 2.0.2-r2 2.0.4: A privacy-first, open-source platform for knowledge sharing and management
 app-editors/lpe 1.2.8_p20210401: A lightweight programmers editor
 app-editors/mg 20240709 20260719: MicroGnuEmacs, a port from the BSDs
 app-editors/micro 2.0.13-r1 2.0.15: Modern and intuitive terminal-based text editor
@@ -14328,7 +14328,7 @@ media-sound/sox 14.4.4.1-r1 14.4.5.1 14.6.0.4-r1 14.7.0.9: The swiss army knife 
 media-sound/spek 0.8.5-r2 0.8.5-r3: Analyse your audio files by showing their spectrogram
 media-sound/splay 0.9.5.2-r2: An audio player, primarily for the console
 media-sound/split2flac 122-r1: sh script to split an APE/FLAC/WV/WAV audio image with CUE sheet into tracks
-media-sound/spotify 1.3.4 1.3.8: Spotify is a social music platform
+media-sound/spotify 1.3.4 1.3.12: Spotify is a social music platform
 media-sound/strawberry 1.2.30 1.2.31 9999: Modern music player and library organizer based on Clementine and Qt
 media-sound/streamripper 1.64.6-r1: Extracts and records individual MP3 file tracks from shoutcast streams
 media-sound/streamtranscoder 3.1.11-r2: Commandline program to transcode shoutcast/icecast streams to different bitrates
@@ -15657,7 +15657,7 @@ net-p2p/qbittorrent 5.1.4-r2 5.2.4-r1 5.3.0 5.3.1 9999: BitTorrent client in C++
 net-p2p/resilio-sync 2.8.1.1390 3.1.1.1075 9999: Resilient, fast and scalable file synchronization tool
 net-p2p/rtorrent 0.15.7 0.16.28-r1 0.16.29 9999: BitTorrent Client using libtorrent
 net-p2p/stig 0.14.0a_p0 0.14.2a_p0: TUI and CLI for the BitTorrent client Transmission
-net-p2p/syncthing 2.0.10 2.0.16 2.1.2 2.1.3 2.1.7: Open Source Continuous File Synchronization
+net-p2p/syncthing 2.0.10 2.0.16 2.1.2 2.1.3 2.1.7 2.2.0: Open Source Continuous File Synchronization
 net-p2p/torrentinfo 1.8.7: A torrent file parser
 net-p2p/transmission 4.1.3 4.1.4 4.1.5 9999: A fast, easy, and free BitTorrent client
 net-p2p/transmission-remote-gtk 1.5.1-r1 1.6.0: GTK+ client for management of the Transmission BitTorrent client, over HTTP RPC
@@ -18438,9 +18438,9 @@ www-client/elinks 0.18.0 0.19.0 0.19.1 9999: Advanced and well-established text-
 www-client/epiphany 49.8.1 50.6: GNOME webbrowser based on Webkit
 www-client/falkon 26.08.3: Cross-platform web browser using QtWebEngine
 www-client/fetch 1.0-r4: HTTP download tool built atop the HTTP fetcher library
-www-client/firefox 153.8.0 161.0 161.0.1 162.0: Firefox Web Browser
-www-client/firefox-bin 153.8.0 161.0 161.0.1 162.0: Firefox Web Browser
-www-client/firefox-l10n 153.8.0-r1 161.0-r1 161.0.1 162.0: Firefox Web Browser's translation files
+www-client/firefox 153.8.0 153.9.0 161.0 161.0.1 162.0: Firefox Web Browser
+www-client/firefox-bin 153.8.0 153.9.0 161.0 161.0.1 162.0: Firefox Web Browser
+www-client/firefox-l10n 153.8.0-r1 153.9.0 161.0-r1 161.0.1 162.0: Firefox Web Browser's translation files
 www-client/google-chrome 158.0.8127.36 158.0.8127.88 158.0.8127.107: The web browser from Google
 www-client/google-chrome-beta 159.0.8154.6 159.0.8154.13 160.0.8195.7: The web browser from Google
 www-client/google-chrome-unstable 160.0.8157.0 160.0.8171.0 161.0.8198.0: The web browser from Google
@@ -19257,7 +19257,7 @@ x11-themes/human-icon-theme 0.36: A nice and well polished icon theme
 x11-themes/iceicons 0.10.0-r2: IceWM Icons is a set of XPM 16x16, 32x32, and 48x48 XPM and PNG icons for IceWM
 x11-themes/icewm-extra-themes 1.2: Extra themes for IceWM
 x11-themes/kfaenza 0.8.9-r3: Faenza-Cupertino icon theme for KDE Plasma
-x11-themes/kvantum 1.1.8-r1: SVG-based theme engine for Qt, KDE Plasma and LXQt
+x11-themes/kvantum 1.1.8-r1 1.1.9: SVG-based theme engine for Qt, KDE Plasma and LXQt
 x11-themes/larry-backgrounds 20110822-r2: Wallpapers featuring Gentoo mascot Larry the cow
 x11-themes/laughlin-backgrounds 14.1.0.3-r2: Fedora 14 official background artwork
 x11-themes/leonidas-backgrounds 11.0.0.2-r2: Fedora 11 official background artwork
