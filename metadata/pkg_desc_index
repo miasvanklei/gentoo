@@ -1019,7 +1019,7 @@ app-admin/logstash-bin 7.17.25: Tool for managing events and logs
 app-admin/logsurfer+ 1.8-r6: Real Time Log Monitoring and Alerting
 app-admin/lsyncd 2.3.1: Live Syncing (Mirror) Daemon
 app-admin/makepasswd 1.10-r1: Random password generator
-app-admin/mcelog 210 211 212 213: A tool to log and decode Machine Check Exceptions
+app-admin/mcelog 210 211 212 213 214: A tool to log and decode Machine Check Exceptions
 app-admin/mei-amt-check 0_p20170515: AMT status checker
 app-admin/metalog 20260811 20260902: Highly configurable replacement for syslogd/klogd
 app-admin/mkosi 27.1: Build Bespoke OS Images
@@ -1431,7 +1431,7 @@ app-crypt/autofirma-bin 1.9.0: Spanish government certificate and digital signat
 app-crypt/badkeys 0.0.21 0.0.22 0.0.23: Check cryptographic keys for known weaknesses
 app-crypt/bcwipe 1.9.13: Secure file removal utility
 app-crypt/bsign 0.4.5-r1: embed secure hashes (SHA1) and digital signatures (GNU Privacy Guard) into files
-app-crypt/ccid 1.6.1 1.7.0 1.7.1 1.8.3 1.8.4: CCID free software driver
+app-crypt/ccid 1.6.1 1.8.4: CCID free software driver
 app-crypt/ccrypt 1.11-r4: Encryption and decryption
 app-crypt/certbot 5.5.0-r2 5.6.0-r2 5.7.0-r1 5.8.0 5.8.0-r1 5.9.0 9999: Let's Encrypt client to automate deployment of X.509 certificates
 app-crypt/certbot-apache 3.2.0-r100: Apache plugin for Certbot (Let's Encrypt client)
@@ -1779,7 +1779,7 @@ app-doc/e16-docs 0.16.8.0.2-r2: The E16 online help
 app-doc/eclass-manpages 20260904 20261206 99999999: Collection of Gentoo eclass manpages
 app-doc/elisp-manual 18.1.03-r1 19.2.4.2-r1 20.2.5-r1 21.2.8-r3 22.2.9-r1 23.4-r1 24.5-r1 25.3-r1 26.3-r1 27.2-r1 28.2-r1 29.4-r1 30.2: The GNU Emacs Lisp Reference Manual
 app-doc/execline-man-pages 2.9.6.1.1 2.9.9.1.1: mdoc port of the HTML documentation for the execline suite
-app-doc/geant-docs 4.11.4: User documentation for Geant4 physics simulation toolkit
+app-doc/geant-docs 4.11.4 4.11.5: User documentation for Geant4 physics simulation toolkit
 app-doc/gimp-help 2.10.34-r2 3.2.0: GNU Image Manipulation Program help files
 app-doc/gnu-c-intro-ref 0.1 9999: GNU C Language Intro and Reference Manual
 app-doc/gnucash-docs 5.14 5.17: Documentation package for GnuCash
@@ -3189,7 +3189,7 @@ app-shells/powerline 2.8.4 9999: The ultimate statusline/prompt utility
 app-shells/psh 1.8.1-r4: Combines the interactive nature of a Unix shell with the power of Perl
 app-shells/push 3.4: A POSIX shell function to treat a variable like an array, quoting args
 app-shells/pwsh 7.6.3-r1 7.6.5 7.6.6: Cross-platform automation and configuration tool
-app-shells/pwsh-bin 7.6.3-r2 7.6.5-r1: Cross-platform automation and configuration tool (binary package)
+app-shells/pwsh-bin 7.6.5-r1 7.7.1: Cross-platform automation and configuration tool (binary package)
 app-shells/quoter 4.2: Quote arguments or standard input for usage in POSIX shell by eval
 app-shells/rc 1.7.4-r3: A reimplementation of the Plan 9 shell
 app-shells/rrs 1.70-r2: Reverse Remote Shell
@@ -3867,7 +3867,7 @@ dev-build/autoconf-wrapper 20231224 20260320 99999999: Wrapper for autoconf to m
 dev-build/automake 1.11.6-r5 1.17-r3 1.18.1-r1 1.19 1.20 9999: Used to generate Makefile.in from Makefile.am
 dev-build/automake-vanilla 1.11.6-r1 1.15.1-r1 1.16.5-r1 1.17-r1 1.18 1.18.1-r1 1.19 1.20 9999: Used to generate Makefile.in from Makefile.am
 dev-build/automake-wrapper 20240607 20250528 20260920 20261107 99999999: Wrapper for automake to manage multiple automake versions
-dev-build/b2 5.4.2 5.4.2-r1 5.5.3 5.6.1: A system for large project software construction, simple to use and powerful
+dev-build/b2 5.4.2 5.4.2-r1 5.5.3 5.6.1 5.6.2: A system for large project software construction, simple to use and powerful
 dev-build/bazel-buildtools 8.5.1 10.1.0 10.2.0: Tools for working with Google's Bazel BUILD files
 dev-build/bazelisk 1.30.0 1.31.0: A user-friendly launcher for Bazel written in Go
 dev-build/bmake 20251111 20260508 20260912: NetBSD's portable make
@@ -5974,7 +5974,7 @@ dev-libs/redland 1.0.17-r3: High-level interface for the Resource Description Fr
 dev-libs/rinutils 0.10.3: Set of C headers containing macros and static functions
 dev-libs/rlog 1.4: A C++ logging library
 dev-libs/rocdbgapi 6.4.3 7.0.2 7.1.0-r1 7.2.0 10.1.0: AMD Debugger API
-dev-libs/rocksdb 7.9.2-r1 11.13.2: Embeddable, persistent key-value store for fast storage
+dev-libs/rocksdb 7.9.2-r1 11.13.2 11.14.0: Embeddable, persistent key-value store for fast storage
 dev-libs/rocm-comgr 6.4.3 7.0.2 7.1.0 7.2.0 10.1.0: Radeon Open Compute Code Object Manager
 dev-libs/rocm-core 7.0.2 7.1.0 7.2.0 10.1.0: Library that provides ROCm release version and install path information
 dev-libs/rocm-device-libs 6.4.3 7.0.2 7.1.0 7.2.0 10.1.0: Radeon Open Compute Device Libraries
@@ -8202,7 +8202,7 @@ dev-perl/mime-construct 1.1100.0-r2: construct and optionally mail MIME messages
 dev-perl/multidimensional 0.14.0: disables multidimensional array emulation
 dev-perl/namespace-autoclean 0.310.0: Keep imports out of your namespace
 dev-perl/namespace-clean 0.270.0-r1: Keep imports and functions out of your namespace
-dev-perl/pcsc-perl 1.4.14-r1 1.4.16: A Perl Module for PC/SC SmartCard access
+dev-perl/pcsc-perl 1.4.16: A Perl Module for PC/SC SmartCard access
 dev-perl/perl-headers 0.0.2: Generated .ph equivalents of system headers
 dev-perl/perl-ldap 0.680.0: Perl modules which provide an object-oriented interface to LDAP servers
 dev-perl/prefork 1.50.0: Optimized module loading for forking or non-forking processes
@@ -8576,7 +8576,7 @@ dev-python/ecdsa 0.19.2: ECDSA cryptographic signature library in pure Python
 dev-python/editables 0.6: A Python library for creating 'editable wheels'
 dev-python/editorconfig 0.17.1: Clone of EditorConfig core written in Python
 dev-python/elastic-transport 9.4.2 9.4.3 9.6.0: Transport classes and utilities shared among Python Elastic client libraries
-dev-python/elasticsearch 9.5.1 9.6.0: Official Elasticsearch client library for Python
+dev-python/elasticsearch 9.5.1-r1 9.6.0-r1: Official Elasticsearch client library for Python
 dev-python/electrum-aionostr 0.1.0: asyncio nostr client
 dev-python/electrum-ecc 0.0.8: Pure python ctypes wrapper for libsecp256k1
 dev-python/elementpath 5.1.4: XPath 1.0/2.0 parsers and selectors for ElementTree and lxml
@@ -9310,7 +9310,7 @@ dev-python/pyroute2 0.9.6: A pure Python netlink and Linux network configuration
 dev-python/pyrqlite 2.2.3: Python client for rqlite
 dev-python/pyrsistent 0.20.0: Persistent/Functional/Immutable data structures
 dev-python/pyrss2gen 1.1-r3: RSS feed generator written in Python
-dev-python/pyscard 2.3.1 2.3.2: Smart card support in python
+dev-python/pyscard 2.3.2: Smart card support in python
 dev-python/pyscreenshot 3.1: Python screenshot library
 dev-python/pysdl2 0.9.17: Python (ctypes) bindings for SDL2 libraries
 dev-python/pysequoia 0.1.35 0.1.36: Provides OpenPGP facilities using Sequoia-PGP library
@@ -10911,7 +10911,7 @@ dev-util/chirurgien 2.2: Chirurgien helps to understand and manipulate file form
 dev-util/chroot-wrapper 0.9.9: Wrapper for chroot to set up some bind mounts, namespaces, and control groups
 dev-util/clair 4.4.4: Vulnerability Static Analysis for Containers
 dev-util/clang-extract 0_pre20251006 9999: Tool to extract code content from source files
-dev-util/claude-code 2.1.336: Claude Code - an agentic coding tool by Anthropic
+dev-util/claude-code 2.1.341: Claude Code - an agentic coding tool by Anthropic
 dev-util/clazy 1.17.1-r1: Compiler plugin which allows clang to understand Qt semantics
 dev-util/clinfo 3.1.26.09.26 9999: A tool to display info about the system's OpenCL capabilities
 dev-util/clion 2025.3.6.3 2025.3.6.4 2026.2.5.1 2026.3.0.2: A complete toolset for C and C++ development
@@ -11632,7 +11632,7 @@ games-emulation/nestopia-jg 1.53.2-r1 1.54.0 2.0.0 9999: Jolly Good Fork of Nest
 games-emulation/openmsx 20.0-r2: MSX emulator that aims for perfection
 games-emulation/pcsx2 2.6.3-r2 2.8.1 9999: PlayStation 2 emulator
 games-emulation/pcsx2_patches 0_p20251228 0_p20260810 9999: Collection of game patches for use with PCSX2 (e.g. widescreen hacks)
-games-emulation/ppsspp 1.20.4-r1: A PSP emulator written in C++
+games-emulation/ppsspp 1.20.4-r1 2.0: A PSP emulator written in C++
 games-emulation/prosystem-jg 1.5.3-r1 1.5.4 9999: Jolly Good Fork of ProSystem
 games-emulation/rmg 0.8.9 0.9.0 9999: Rosalie's Mupen GUI
 games-emulation/sameboy-jg 1.0.3-r1 1.0.3.1 9999: Jolly Good Port of SameBoy
@@ -14817,7 +14817,7 @@ net-dialup/speedtouch-usb 3.0.1.2-r4: Firmware and configuration instructions fo
 net-dialup/wvdial 1.61-r1 1.61_p10: Excellent program to automatically configure PPP sessions
 net-dialup/xl2tpd 1.3.20-r2: A modern version of the Layer 2 Tunneling Protocol (L2TP) daemon
 net-dns/avahi 0.9_rc2-r3 0.9_rc3 0.9_rc5: System which facilitates service discovery on a local network
-net-dns/bind 9.20.27 9.20.29 9.20.30: Berkeley Internet Name Domain - Name Server
+net-dns/bind 9.20.27 9.20.29 9.20.30 9.20.31: Berkeley Internet Name Domain - Name Server
 net-dns/c-ares 1.34.8 1.34.9: C library that resolves names asynchronously
 net-dns/cares-tools 0.3 0.4: c-ares tools: host, nslookup
 net-dns/coredns 1.13.2 1.14.6 1.15.0 9999: CoreDNS is a DNS server that chains plugins
@@ -15331,7 +15331,7 @@ net-misc/dhcping 1.2-r1: Utility to send DHCP requests to DHCP servers to see if
 net-misc/dibbler 1.0.1-r4: Portable DHCPv6 implementation (server, client and relay)
 net-misc/downloader-cli 0.3.4-r2 0.4.1: Simple downloader with an customizable progressbar
 net-misc/dropbear 2026.94: Small SSH 2 client/server designed for small memory environments
-net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723 281.4.5455: Dropbox daemon (pretends to be GUI-less)
+net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723 281.4.5455 282.4.9012: Dropbox daemon (pretends to be GUI-less)
 net-misc/dropbox-cli 2026.03.20: Cli interface for dropbox (python), part of nautilus-dropbox
 net-misc/efax 0.9a_p19_p1: A simple fax program for single-user systems
 net-misc/electrum 4.8.3 4.8.4: User friendly Bitcoin client
@@ -16568,6 +16568,7 @@ sci-ml/hf_xet 1.2.0 1.5.2: xet client tech, used in huggingface_hub
 sci-ml/huggingface_hub 1.3.7-r1 1.26.1 1.31.0 2.1.1 2.4.0: a client library to interact with the Hugging Face Hub
 sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
+sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
 sci-ml/ollama 0.40.19-r1 0.40.21: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
@@ -17445,9 +17446,9 @@ sys-apps/paxctl 0.9: Manages various PaX related program header flags for Elf32,
 sys-apps/paxctld 1.2.5-r1: PaX flags maintenance daemon
 sys-apps/pciutils 3.14.0 3.15.0: Various utilities dealing with the PCI bus
 sys-apps/pcmciautils 018_p18: PCMCIA userspace utilities for Linux
-sys-apps/pcsc-lite 2.4.0-r1 2.4.1 2.5.1 2.5.3 2.5.5: PC/SC Architecture smartcard middleware library
+sys-apps/pcsc-lite 2.5.3 2.5.5: PC/SC Architecture smartcard middleware library
 sys-apps/pcsc-slb-rf72-drv 1.1.0-r2: Schlumberger Reflex 72 Serial Smartcard Reader
-sys-apps/pcsc-tools 1.7.4 1.7.5: PC/SC Architecture smartcard tools
+sys-apps/pcsc-tools 1.7.5: PC/SC Architecture smartcard tools
 sys-apps/pick 4.0.0-r1: A fuzzy search tool for the command-line
 sys-apps/pkgcore 0.12.48 0.12.50 0.12.51 9999: a framework for package management
 sys-apps/pkgcraft-tools 0.0.31-r2 9999: pkgcraft-based tools for Gentoo
