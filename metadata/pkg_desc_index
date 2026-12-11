@@ -4114,7 +4114,7 @@ dev-db/sqlitebrowser 3.13.1_p20250502-r2 9999: Light GUI editor for SQLite datab
 dev-db/sqlitestudio 4.0.0_pre20251207: Powerful cross-platform SQLite database manager
 dev-db/sqlmap 1.10.6 1.10.8 1.10.9 9999: An automatic SQL injection and database takeover tool
 dev-db/textsearch_ja 9.0.0: Integrated Full-Text-Search for Japanese language using morphological analyze
-dev-db/timescaledb 2.30.2 2.31.0 2.32.2: Open-source time-series SQL database
+dev-db/timescaledb 2.30.2 2.31.0 2.32.3: Open-source time-series SQL database
 dev-db/tinycdb 0.81: A very fast and simple package for creating and reading constant data bases
 dev-db/tokyocabinet 1.4.48-r3: A library of routines for managing a database
 dev-db/unixODBC 2.3.12-r1 2.3.12-r2 2.3.14: Complete ODBC driver manager
@@ -6394,7 +6394,7 @@ dev-ml/sexplib0 0.15.0-r3 0.15.1-r2 0.16.0-r1 0.17.0-r3: Library for automated c
 dev-ml/spawn 0.13.0-r1 0.15.0-r2 0.15.1-r1 0.17.0-r1: Spawning sub-processes
 dev-ml/spdx_licenses 1.4.0-r1 1.6.0-r1: A library providing a strict SPDX License Expression parser
 dev-ml/splittable_random 0.16.0-r1 0.17.0-r3: PRNG that can be split into independent streams
-dev-ml/stdcompat 19-r2 21.1-r1: Compatibility module for OCaml standard library
+dev-ml/stdcompat 19-r2 21.1-r1 22.0: Compatibility module for OCaml standard library
 dev-ml/stdio 0.16.0-r1 0.17.0-r3: Standard IO Library for OCaml
 dev-ml/stdlib-shims 0.2.0-r1 0.3.0-r1: Pure OCaml library that allows replacing Pervasives with Stdlib before 4.08
 dev-ml/stringext 1.6.0-r1: Extra string functions for OCaml
@@ -11632,7 +11632,7 @@ games-emulation/nestopia-jg 1.53.2-r1 1.54.0 2.0.0 9999: Jolly Good Fork of Nest
 games-emulation/openmsx 20.0-r2: MSX emulator that aims for perfection
 games-emulation/pcsx2 2.6.3-r2 2.8.1 9999: PlayStation 2 emulator
 games-emulation/pcsx2_patches 0_p20251228 0_p20260810 9999: Collection of game patches for use with PCSX2 (e.g. widescreen hacks)
-games-emulation/ppsspp 1.20.4-r1 2.0: A PSP emulator written in C++
+games-emulation/ppsspp 1.20.4-r1 2.0-r1: A PSP emulator written in C++
 games-emulation/prosystem-jg 1.5.3-r1 1.5.4 9999: Jolly Good Fork of ProSystem
 games-emulation/rmg 0.8.9 0.9.0 9999: Rosalie's Mupen GUI
 games-emulation/sameboy-jg 1.0.3-r1 1.0.3.1 9999: Jolly Good Port of SameBoy
@@ -15197,7 +15197,7 @@ net-mail/altermime 0.3.12: alterMIME is a small program which is used to alter y
 net-mail/amavis-logwatch 1.51.04: A log analyzer for amavisd-new
 net-mail/asmail 2.1-r4: A small mail monitor similar to xbiff
 net-mail/autorespond 2.0.4 2.0.5: Autoresponder add on package for qmailadmin
-net-mail/b4 0.15.2-r1 0.16.0-r1: Utility for fetching patchsets from public-inbox
+net-mail/b4 0.16.0-r1: Utility for fetching patchsets from public-inbox
 net-mail/checkpassword 0.90-r5 0.90-r6: A uniform password checking interface for root applications
 net-mail/checkpassword-pam 0.99-r3: checkpassword-compatible authentication program w/pam support
 net-mail/courier-common 3.1.5-r2 3.3.0-r1: Mail delivery agent/filter
@@ -16373,7 +16373,7 @@ sci-libs/profnet 1.0.22: Neural network architecture for profacc
 sci-libs/profphd-utils 1.0.10-r1: Additional utils for profphd
 sci-libs/proj 9.4.1 9.6.2 9.7.0 9999: PROJ coordinate transformation software
 sci-libs/punc 1.5-r1: Portable Understructure for Numerical Computing
-sci-libs/pyshp 3.1.10 3.1.13: Pure Python read/write support for ESRI Shapefile format
+sci-libs/pyshp 3.1.10 3.1.13 3.1.14: Pure Python read/write support for ESRI Shapefile format
 sci-libs/qd 2.3.24: Quad-double and double-double float arithmetics
 sci-libs/qfits 6.2.0-r1: ESO stand-alone C library offering easy access to FITS files
 sci-libs/qrupdate 1.1.2-r2 1.1.5 1.2.0: Library for updating of QR and Cholesky decompositions
@@ -16581,7 +16581,7 @@ sci-ml/tensorpipe 2025.11.05: provides a tensor-aware channel
 sci-ml/tokenizers 0.22.1 0.22.2 0.23.1 0.23.2 0.23.3-r1: Implementation of today's most used tokenizers
 sci-ml/torchdata 0.11.0-r1: A repo for data loading and utilities on PyTorch domain libraries
 sci-ml/torchvision 0.27.0 0.28.0 0.29.1-r2 0.29.2: Datasets, transforms and models to specific to computer vision
-sci-ml/transformers 5.3.0-r1 5.15.1 5.17.0 5.18.0-r1 5.23.0: State-of-the-art Machine Learning for JAX, PyTorch and TensorFlow
+sci-ml/transformers 5.3.0-r1 5.15.1 5.17.0 5.18.0-r1 5.23.0 5.25.1: State-of-the-art Machine Learning for JAX, PyTorch and TensorFlow
 sci-physics/bullet 3.21 3.22b: Continuous Collision Detection and Physics Library
 sci-physics/clhep 2.4.7.2: High Energy Physics C++ library
 sci-physics/fastjet 3.4.3 3.5.1 3.5.1-r2 9999: A software package for jet finding in pp and e+e- collisions
