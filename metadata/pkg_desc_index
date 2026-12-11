@@ -2287,7 +2287,7 @@ app-emacs/rust-mode 1.0.5 1.0.6: A major emacs mode for editing Rust source code
 app-emacs/s 1.13.0 1.13.1: The long lost Emacs string manipulation library
 app-emacs/scad-mode 97.0 98.0 99.0: GNU Emacs mode to edit OpenSCAD files
 app-emacs/scala-mode 2.10.7: Scala mode for Emacs
-app-emacs/scala-ts-mode 1.0.0_p20240820 1.0.0_p20250418: Emacs Scala Mode via Tree-Sitter
+app-emacs/scala-ts-mode 1.0.0_p20261013: Emacs Scala Mode via Tree-Sitter
 app-emacs/scheme-complete 0.9.9: Scheme tab-completion and word-completion for Emacs
 app-emacs/scim-bridge-el 0.8.2-r1: a SCIM-Bridge client for Emacs
 app-emacs/scss-mode 0.5.0_p20180123-r2: Major mode for editing SCSS files in Emacs
@@ -5045,7 +5045,7 @@ dev-java/compile-testing 0.23.0-r1: Testing tools for javac and annotation proce
 dev-java/concurrentlinkedhashmap-lru 1.4.2: A high performance version of java.util.LinkedHashMap for use as software cache
 dev-java/conversant-disruptor 1.2.20: Conversant Disruptor - very high throughput Java BlockingQueue
 dev-java/cortado 0.6.0-r4: Multimedia framework for Java written by Fluendo
-dev-java/coursier-bin 2.1.14 2.1.24: Java/Scala artifact fetching, bundling and deploying
+dev-java/coursier-bin 2.1.14 2.1.24 2.1.27: Java/Scala artifact fetching, bundling and deploying
 dev-java/cpptasks 1.0_beta5-r3: Ant-tasks to compile various source languages and produce executables
 dev-java/diffutils 1.3.0: library for computing diffs, applying patches, generating side-by-side views
 dev-java/dom4j 2.2.0: flexible XML framework for Java
@@ -5274,7 +5274,7 @@ dev-java/sax 2.2.1-r5: SAX: Simple API for XML in Java
 dev-java/saxon 9.2.0.6-r6: A XSLT and XQuery Processor
 dev-java/sbt 0.13.18-r1: sbt is a build tool for Scala and Java projects that aims to do the basics well
 dev-java/sbt-bin 1.8.0: sbt, a build tool for Scala
-dev-java/scala-cli-bin 1.12.2 1.13.0 1.18.0: CLI to interact with Scala and Java
+dev-java/scala-cli-bin 1.12.2 1.13.0 1.18.0 1.19.0: CLI to interact with Scala and Java
 dev-java/scram 3.4: SCRAM (RFC 5802) Java implementation
 dev-java/shrinkwrap-api 1.2.6: Client View of the ShrinkWrap Project
 dev-java/shrinkwrap-impl-base 1.2.6: Common Base for Implementations of the ShrinkWrap Project
@@ -12511,84 +12511,84 @@ kde-apps/sweeper 26.08.3 26.12.0: Privacy settings widget to clean unwanted trac
 kde-apps/thumbnailers 26.08.3 26.12.0: Metapackage for KIO thumbnail generators
 kde-apps/umbrello 26.08.3 26.12.0: KDE UML Modeller
 kde-apps/yakuake 26.08.3 26.12.0: Quake-style terminal emulator based on konsole
-kde-frameworks/attica 6.31.0 6.32.0: Framework providing access to Open Collaboration Services
-kde-frameworks/baloo 6.31.0-r2 6.32.0: Framework for searching and managing metadata
-kde-frameworks/bluez-qt 6.31.0 6.32.0: Qt wrapper for Bluez 5 DBus API
-kde-frameworks/breeze-icons 6.31.0-r1 6.32.0-r1: Breeze SVG icon theme
-kde-frameworks/extra-cmake-modules 6.31.0 6.32.0: Extra modules and scripts for CMake
-kde-frameworks/frameworkintegration 6.31.0 6.32.0: Framework for integrating Qt applications with KDE Plasma workspaces
-kde-frameworks/kapidox 6.31.0 6.32.0: Framework for building KDE API documentation in a standard format and style
-kde-frameworks/karchive 6.31.0 6.32.0: Framework for reading, creation, and manipulation of various archive formats
-kde-frameworks/kauth 6.31.0 6.32.0: Framework to let applications perform actions as a privileged user
-kde-frameworks/kbookmarks 6.31.0 6.32.0: Framework for managing bookmarks stored in XBEL format
-kde-frameworks/kcalendarcore 6.31.0 6.32.0: Library for interfacing with calendars
-kde-frameworks/kcmutils 6.31.0 6.32.0: Framework to work with KDE System Settings modules
-kde-frameworks/kcodecs 6.31.0 6.32.0: Framework for manipulating strings using various encodings
-kde-frameworks/kcolorscheme 6.31.0 6.32.0: Framework for downloading and sharing additional application data
-kde-frameworks/kcompletion 6.31.0 6.32.0: Framework for common completion tasks such as filename or URL completion
-kde-frameworks/kconfig 6.31.0 6.32.0: Framework for reading and writing configuration
-kde-frameworks/kconfigwidgets 6.31.0 6.32.0: Framework providing an assortment of configuration-related widgets
-kde-frameworks/kcontacts 6.31.0 6.32.0: Address book API based on KDE Frameworks
-kde-frameworks/kcoreaddons 6.31.0-r1 6.32.0-r1: Framework for solving common problems such as caching, randomisation, and more
-kde-frameworks/kcrash 6.31.0 6.32.0: Framework for intercepting and handling application crashes
-kde-frameworks/kdav 6.31.0 6.32.0: DAV protocol implemention with KJobs
-kde-frameworks/kdbusaddons 6.31.0 6.32.0: Framework for registering services and applications per freedesktop standards
-kde-frameworks/kdeclarative 6.31.0 6.32.0: Framework providing integration of QML and KDE work spaces
-kde-frameworks/kded 6.31.0 6.32.0: Central daemon of KDE workspaces
-kde-frameworks/kdesu 6.31.0 6.32.0: Framework to handle super user actions
-kde-frameworks/kdnssd 6.31.0 6.32.0: Framework for network service discovery using Zeroconf
-kde-frameworks/kdoctools 6.31.0 6.32.0: Tools to generate documentation in various formats from DocBook files
+kde-frameworks/attica 6.31.0 6.32.0 6.33.0: Framework providing access to Open Collaboration Services
+kde-frameworks/baloo 6.31.0-r2 6.32.0 6.33.0: Framework for searching and managing metadata
+kde-frameworks/bluez-qt 6.31.0 6.32.0 6.33.0: Qt wrapper for Bluez 5 DBus API
+kde-frameworks/breeze-icons 6.31.0-r1 6.32.0-r1 6.33.0: Breeze SVG icon theme
+kde-frameworks/extra-cmake-modules 6.31.0 6.32.0 6.33.0: Extra modules and scripts for CMake
+kde-frameworks/frameworkintegration 6.31.0 6.32.0 6.33.0: Framework for integrating Qt applications with KDE Plasma workspaces
+kde-frameworks/kapidox 6.31.0 6.32.0 6.33.0: Framework for building KDE API documentation in a standard format and style
+kde-frameworks/karchive 6.31.0 6.32.0 6.33.0: Framework for reading, creation, and manipulation of various archive formats
+kde-frameworks/kauth 6.31.0 6.32.0 6.33.0: Framework to let applications perform actions as a privileged user
+kde-frameworks/kbookmarks 6.31.0 6.32.0 6.33.0: Framework for managing bookmarks stored in XBEL format
+kde-frameworks/kcalendarcore 6.31.0 6.32.0 6.33.0: Library for interfacing with calendars
+kde-frameworks/kcmutils 6.31.0 6.32.0 6.33.0: Framework to work with KDE System Settings modules
+kde-frameworks/kcodecs 6.31.0 6.32.0 6.33.0: Framework for manipulating strings using various encodings
+kde-frameworks/kcolorscheme 6.31.0 6.32.0 6.33.0: Framework for downloading and sharing additional application data
+kde-frameworks/kcompletion 6.31.0 6.32.0 6.33.0: Framework for common completion tasks such as filename or URL completion
+kde-frameworks/kconfig 6.31.0 6.32.0 6.33.0: Framework for reading and writing configuration
+kde-frameworks/kconfigwidgets 6.31.0 6.32.0 6.33.0: Framework providing an assortment of configuration-related widgets
+kde-frameworks/kcontacts 6.31.0 6.32.0 6.33.0: Address book API based on KDE Frameworks
+kde-frameworks/kcoreaddons 6.31.0-r1 6.32.0-r1 6.33.0: Framework for solving common problems such as caching, randomisation, and more
+kde-frameworks/kcrash 6.31.0 6.32.0 6.33.0: Framework for intercepting and handling application crashes
+kde-frameworks/kdav 6.31.0 6.32.0 6.33.0: DAV protocol implemention with KJobs
+kde-frameworks/kdbusaddons 6.31.0 6.32.0 6.33.0: Framework for registering services and applications per freedesktop standards
+kde-frameworks/kdeclarative 6.31.0 6.32.0 6.33.0: Framework providing integration of QML and KDE work spaces
+kde-frameworks/kded 6.31.0 6.32.0 6.33.0: Central daemon of KDE workspaces
+kde-frameworks/kdesu 6.31.0 6.32.0 6.33.0: Framework to handle super user actions
+kde-frameworks/kdnssd 6.31.0 6.32.0 6.33.0: Framework for network service discovery using Zeroconf
+kde-frameworks/kdoctools 6.31.0 6.32.0 6.33.0: Tools to generate documentation in various formats from DocBook files
 kde-frameworks/kf-env 6: Environment setting required for all KDE Frameworks apps to run
-kde-frameworks/kfilemetadata 6.31.0 6.32.0: Library for extracting file metadata
-kde-frameworks/kglobalaccel 6.31.0 6.32.0: Framework to handle global shortcuts
-kde-frameworks/kguiaddons 6.31.0 6.32.0: Framework providing assorted high-level user interface components
-kde-frameworks/kholidays 6.31.0 6.32.0: Library to determine holidays and other special events for a geographical region
-kde-frameworks/ki18n 6.31.0-r1 6.32.0-r1: Framework based on Gettext for internationalizing user interface text
-kde-frameworks/kiconthemes 6.31.0 6.32.0: Framework for icon theming and configuration
-kde-frameworks/kidletime 6.31.0 6.32.0: Framework for detection and notification of device idle time
-kde-frameworks/kimageformats 6.31.0 6.32.0: Framework providing additional format plugins for Qt's image I/O system
-kde-frameworks/kio 6.31.0 6.32.0 6.32.0-r1: Framework providing transparent file and data management
+kde-frameworks/kfilemetadata 6.31.0 6.32.0 6.33.0: Library for extracting file metadata
+kde-frameworks/kglobalaccel 6.31.0 6.32.0 6.33.0: Framework to handle global shortcuts
+kde-frameworks/kguiaddons 6.31.0 6.32.0 6.33.0: Framework providing assorted high-level user interface components
+kde-frameworks/kholidays 6.31.0 6.32.0 6.33.0: Library to determine holidays and other special events for a geographical region
+kde-frameworks/ki18n 6.31.0-r1 6.32.0-r1 6.33.0: Framework based on Gettext for internationalizing user interface text
+kde-frameworks/kiconthemes 6.31.0 6.32.0 6.33.0: Framework for icon theming and configuration
+kde-frameworks/kidletime 6.31.0 6.32.0 6.33.0: Framework for detection and notification of device idle time
+kde-frameworks/kimageformats 6.31.0 6.32.0 6.33.0: Framework providing additional format plugins for Qt's image I/O system
+kde-frameworks/kio 6.31.0 6.32.0 6.32.0-r1 6.33.0: Framework providing transparent file and data management
 kde-frameworks/kio-trash-desktop-file 5.116.0: KIO Trash KCM service desktop file
-kde-frameworks/kirigami 6.31.0 6.32.0 6.32.0-r1: Lightweight user interface framework for mobile and convergent applications
-kde-frameworks/kitemmodels 6.31.0 6.32.0: Framework providing data models to help with tasks such as sorting and filtering
-kde-frameworks/kitemviews 6.31.0 6.32.0: Framework providing additional widgets for item models
-kde-frameworks/kjobwidgets 6.31.0 6.32.0: Framework providing assorted widgets for showing the progress of jobs
-kde-frameworks/kmime 6.31.0 6.32.0: Library for handling mail messages and newsgroup articles
-kde-frameworks/knewstuff 6.31.0 6.32.0: Framework for downloading and sharing additional application data
-kde-frameworks/knotifications 6.31.0 6.32.0: Framework for notifying the user of an event
-kde-frameworks/knotifyconfig 6.31.0 6.32.0: Framework for configuring desktop notifications
-kde-frameworks/kpackage 6.31.0 6.32.0: Framework to install and load packages of non binary content
-kde-frameworks/kparts 6.31.0 6.32.0: Framework providing elaborate user-interface components
-kde-frameworks/kpeople 6.31.0 6.32.0: KDE contact person abstraction library
-kde-frameworks/kplotting 6.31.0 6.32.0: Framework providing easy data-plotting functions
-kde-frameworks/kpty 6.31.0 6.32.0: Framework for pseudo terminal devices and running child processes
-kde-frameworks/kquickcharts 6.31.0 6.32.0: QtQuick plugin providing high-performance charts
-kde-frameworks/krunner 6.31.0 6.32.0: Framework for providing different actions given a string query
-kde-frameworks/ksecretd-services 6.31.0 6.32.0: D-Bus service files for ksecretd kwallet runtime component
-kde-frameworks/kservice 6.31.0 6.32.0: Advanced plugin and service introspection
-kde-frameworks/kstatusnotifieritem 6.31.0 6.32.0: Implementation of Status Notifier Items
-kde-frameworks/ksvg 6.31.0 6.32.0: Components for handling SVGs
-kde-frameworks/ktexteditor 6.31.0-r1 6.32.0 6.32.0-r1: Framework providing a full text editor component
-kde-frameworks/ktexttemplate 6.31.0 6.32.0: Library to allow separating the structure of documents from data they contain
-kde-frameworks/ktextwidgets 6.31.0 6.32.0: Framework providing an assortment of widgets for displaying and editing text
-kde-frameworks/kunitconversion 6.31.0 6.32.0: Framework for converting units
-kde-frameworks/kuserfeedback 6.31.0 6.32.0: Framework to collect user feedback for applications via telemetry and surveys
-kde-frameworks/kwallet 6.31.0 6.32.0: Interface to KWallet Framework providing desktop-wide storage for passwords
-kde-frameworks/kwallet-runtime 6.31.0 6.32.0: Framework providing desktop-wide storage for passwords
-kde-frameworks/kwidgetsaddons 6.31.0 6.32.0: Assortment of high-level widgets for common tasks
-kde-frameworks/kwindowsystem 6.31.0 6.32.0: Framework providing access to properties and features of the window manager
-kde-frameworks/kxmlgui 6.31.0 6.32.0: Framework for managing menu and toolbar actions in an abstract way
-kde-frameworks/modemmanager-qt 6.31.0 6.32.0: ModemManager bindings for Qt
-kde-frameworks/networkmanager-qt 6.31.0 6.32.0: NetworkManager bindings for Qt
-kde-frameworks/oxygen-icons 6.31.0 6.32.0-r1: Oxygen SVG icon theme
-kde-frameworks/prison 6.31.0 6.32.0: QRCode and data matrix barcode library
-kde-frameworks/purpose 6.31.0 6.32.0: Library for providing abstractions to get the developer's purposes fulfilled
-kde-frameworks/qqc2-desktop-style 6.31.0 6.32.0: Style for QtQuickControls 2 that uses QWidget's QStyle for painting
-kde-frameworks/solid 6.31.0 6.32.0: Provider for platform independent hardware discovery, abstraction and management
-kde-frameworks/sonnet 6.31.0 6.32.0: Framework for providing spell-checking through abstraction of popular backends
-kde-frameworks/syndication 6.31.0 6.32.0: Library for parsing RSS and Atom feeds
-kde-frameworks/syntax-highlighting 6.31.0 6.32.0 6.32.0-r1: Framework for syntax highlighting
-kde-frameworks/threadweaver 6.31.0-r1 6.32.0-r1: Framework for managing threads using job and queue-based interfaces
+kde-frameworks/kirigami 6.31.0 6.32.0 6.32.0-r1 6.33.0: Lightweight user interface framework for mobile and convergent applications
+kde-frameworks/kitemmodels 6.31.0 6.32.0 6.33.0: Framework providing data models to help with tasks such as sorting and filtering
+kde-frameworks/kitemviews 6.31.0 6.32.0 6.33.0: Framework providing additional widgets for item models
+kde-frameworks/kjobwidgets 6.31.0 6.32.0 6.33.0: Framework providing assorted widgets for showing the progress of jobs
+kde-frameworks/kmime 6.31.0 6.32.0 6.33.0: Library for handling mail messages and newsgroup articles
+kde-frameworks/knewstuff 6.31.0 6.32.0 6.33.0: Framework for downloading and sharing additional application data
+kde-frameworks/knotifications 6.31.0 6.32.0 6.33.0: Framework for notifying the user of an event
+kde-frameworks/knotifyconfig 6.31.0 6.32.0 6.33.0: Framework for configuring desktop notifications
+kde-frameworks/kpackage 6.31.0 6.32.0 6.33.0: Framework to install and load packages of non binary content
+kde-frameworks/kparts 6.31.0 6.32.0 6.33.0: Framework providing elaborate user-interface components
+kde-frameworks/kpeople 6.31.0 6.32.0 6.33.0: KDE contact person abstraction library
+kde-frameworks/kplotting 6.31.0 6.32.0 6.33.0: Framework providing easy data-plotting functions
+kde-frameworks/kpty 6.31.0 6.32.0 6.33.0: Framework for pseudo terminal devices and running child processes
+kde-frameworks/kquickcharts 6.31.0 6.32.0 6.33.0: QtQuick plugin providing high-performance charts
+kde-frameworks/krunner 6.31.0 6.32.0 6.33.0: Framework for providing different actions given a string query
+kde-frameworks/ksecretd-services 6.31.0 6.32.0 6.33.0: D-Bus service files for ksecretd kwallet runtime component
+kde-frameworks/kservice 6.31.0 6.32.0 6.33.0: Advanced plugin and service introspection
+kde-frameworks/kstatusnotifieritem 6.31.0 6.32.0 6.33.0: Implementation of Status Notifier Items
+kde-frameworks/ksvg 6.31.0 6.32.0 6.33.0: Components for handling SVGs
+kde-frameworks/ktexteditor 6.31.0-r1 6.32.0 6.32.0-r1 6.33.0: Framework providing a full text editor component
+kde-frameworks/ktexttemplate 6.31.0 6.32.0 6.33.0: Library to allow separating the structure of documents from data they contain
+kde-frameworks/ktextwidgets 6.31.0 6.32.0 6.33.0: Framework providing an assortment of widgets for displaying and editing text
+kde-frameworks/kunitconversion 6.31.0 6.32.0 6.33.0: Framework for converting units
+kde-frameworks/kuserfeedback 6.31.0 6.32.0 6.33.0: Framework to collect user feedback for applications via telemetry and surveys
+kde-frameworks/kwallet 6.31.0 6.32.0 6.33.0: Interface to KWallet Framework providing desktop-wide storage for passwords
+kde-frameworks/kwallet-runtime 6.31.0 6.32.0 6.33.0: Framework providing desktop-wide storage for passwords
+kde-frameworks/kwidgetsaddons 6.31.0 6.32.0 6.33.0: Assortment of high-level widgets for common tasks
+kde-frameworks/kwindowsystem 6.31.0 6.32.0 6.33.0: Framework providing access to properties and features of the window manager
+kde-frameworks/kxmlgui 6.31.0 6.32.0 6.33.0: Framework for managing menu and toolbar actions in an abstract way
+kde-frameworks/modemmanager-qt 6.31.0 6.32.0 6.33.0: ModemManager bindings for Qt
+kde-frameworks/networkmanager-qt 6.31.0 6.32.0 6.33.0: NetworkManager bindings for Qt
+kde-frameworks/oxygen-icons 6.31.0 6.32.0-r1 6.33.0: Oxygen SVG icon theme
+kde-frameworks/prison 6.31.0 6.32.0 6.33.0: QRCode and data matrix barcode library
+kde-frameworks/purpose 6.31.0 6.32.0 6.33.0: Library for providing abstractions to get the developer's purposes fulfilled
+kde-frameworks/qqc2-desktop-style 6.31.0 6.32.0 6.33.0: Style for QtQuickControls 2 that uses QWidget's QStyle for painting
+kde-frameworks/solid 6.31.0 6.32.0 6.33.0: Provider for platform independent hardware discovery, abstraction and management
+kde-frameworks/sonnet 6.31.0 6.32.0 6.33.0: Framework for providing spell-checking through abstraction of popular backends
+kde-frameworks/syndication 6.31.0 6.32.0 6.33.0: Library for parsing RSS and Atom feeds
+kde-frameworks/syntax-highlighting 6.31.0 6.32.0 6.32.0-r1 6.33.0: Framework for syntax highlighting
+kde-frameworks/threadweaver 6.31.0-r1 6.32.0-r1 6.33.0: Framework for managing threads using job and queue-based interfaces
 kde-misc/basket 2.49b_p20251207: Multiple information organizer - a DropDrawers clone
 kde-misc/colord-kde 26.08.3 26.12.0: Provides interfaces and session daemon to colord
 kde-misc/kclock 26.08.3 26.12.0: Convergent clock application for Plasma
@@ -13487,7 +13487,7 @@ media-libs/libggimisc 2.2.2-r2: Adds support for some special graphical target f
 media-libs/libggiwmh 0.3.2-r1 0.3.2-r2: Window manager hints extensions for libggi
 media-libs/libgig 4.3.0 4.4.1 9999: C++ library for loading Gigasampler and DLS level 1/2 files
 media-libs/libgii 1.0.2-r4: Easy to use, but yet powerful, API for all possible input sources
-media-libs/libglvnd 1.7.0 9999: The GL Vendor-Neutral Dispatch library
+media-libs/libglvnd 1.7.0 1.7.1 9999: The GL Vendor-Neutral Dispatch library
 media-libs/libgphoto2 2.5.34-r1: Library that implements support for numerous digital cameras
 media-libs/libgpod 0.8.3-r9: Shared library to access the contents of an iPod
 media-libs/libharu 2.4.2-r1 2.4.5 2.4.5-r1 2.4.6: C/C++ library for PDF generation
@@ -15139,7 +15139,7 @@ net-libs/libtrace 4.0.21 4.0.22 4.0.26 4.0.28: A library and tools for trace pro
 net-libs/libupnp 1.18.5 22.1.8 22.1.10 22.2.4: An Portable Open Source UPnP Development Kit
 net-libs/libupnpp 1.0.3 1.0.4: The libupnpp C++ library wraps libupnp for easier use by upmpdcli and upplay
 net-libs/libvncserver 0.9.15-r1: library for creating vnc servers
-net-libs/libwebsockets 5.0.0-r1 5.1.0 5.1.0-r1: A flexible pure-C library for implementing network protocols
+net-libs/libwebsockets 5.1.0 5.1.0-r1: A flexible pure-C library for implementing network protocols
 net-libs/libyang 3.12.2: YANG data modeling language library
 net-libs/liquid-dsp 1.7.0 9999: digital signal processing library for software-defined radios
 net-libs/llhttp 9.4.3 9.4.4 9.5.0: Port of http_parser to llparse
@@ -16570,7 +16570,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.19-r1 0.40.21: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.22: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
@@ -19371,7 +19371,7 @@ xfce-base/garcon 4.20.0 4.21.0: Xfce's freedesktop.org specification compatible 
 xfce-base/libxfce4ui 4.20.2 4.21.9 4.21.10: Unified widget and session management libs for Xfce
 xfce-base/libxfce4util 4.20.1 4.21.1: A basic utility library for the Xfce desktop environment
 xfce-base/libxfce4windowing 4.20.7: Unified widget and session management libs for Xfce
-xfce-base/thunar 4.20.10 4.21.7-r1: File manager for the Xfce desktop environment
+xfce-base/thunar 4.20.10 4.20.11 4.21.7-r1 4.21.8: File manager for the Xfce desktop environment
 xfce-base/thunar-volman 4.20.0: Daemon that enforces volume-related policies
 xfce-base/tumbler 4.20.2 4.21.1: A thumbnail service for Thunar
 xfce-base/xfce4-appfinder 4.20.0 4.21.1 4.21.2: A tool to find and launch installed applications for the Xfce desktop
