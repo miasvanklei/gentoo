@@ -49,6 +49,8 @@ pkg_setup() {
 }
 
 src_prepare() {
+	eapply "${FILESDIR}"/use-elf2efi.patch
+
 	default
 
 	python_fix_shebang "${S}/efi"

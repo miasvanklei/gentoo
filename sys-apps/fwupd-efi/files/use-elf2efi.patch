@@ -35,7 +35,7 @@
                 '-Bsymbolic',
                 '-nostdlib',
                 '-znocombreloc',
-@@ -321,13 +317,9 @@
+@@ -321,14 +317,9 @@
                      output : efi_name,
                      command : [
                        generate_binary,
@@ -44,6 +44,7 @@
 -                      '--arch', gnu_efi_arch,
 -                      '--os', host_machine.system(),
 -                      '--objcopy', objcopy,
+-                      '--pkgnote', get_option('pkgnote'),
 -                      '--genpeimg', genpeimg.found() ? genpeimg : ''
 -                    ]
 -                    + generate_binary_extra,
