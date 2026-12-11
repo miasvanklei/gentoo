@@ -4330,7 +4330,7 @@ dev-gap/mapclass 1.4.6: A GAP package to compute mapping-class group orbits
 dev-gap/nq 2.6.1: Nilpotent Quotients of finitely-presented groups
 dev-gap/orb 5.1.1: GAP methods to enumerate orbits
 dev-gap/polenta 1.3.11: Polycyclic presentations for matrix groups
-dev-gap/polycyclic 2.18: Computation with polycyclic groups
+dev-gap/polycyclic 2.18 2.19: Computation with polycyclic groups
 dev-gap/polymaking 0.8.9: GAP interface to sci-mathematics/polymake
 dev-gap/primgrp 4.0.3: GAP Primitive Permutation Groups Library
 dev-gap/qpa 1.38: Quivers and Path Algebras in GAP
@@ -4342,7 +4342,7 @@ dev-gap/singular 2026.05.05: GAP interface to sci-mathematics/singular
 dev-gap/sla 1.6.3: GAP package for simple Lie algebra computations
 dev-gap/smallgrp 1.7.0: The GAP Small Groups Library
 dev-gap/sonata 2.9.8: System of finite nearrings and their applications
-dev-gap/sophus 1.27: Computing in nilpotent Lie algebras
+dev-gap/sophus 1.27 1.28: Computing in nilpotent Lie algebras
 dev-gap/spinsym 1.5.2 1.6.0: Brauer tables of spin-symmetric groups
 dev-gap/tomlib 1.2.11: The GAP library of Tables of Marks
 dev-gap/toric 1.9.6: GAP package for computing with toric varieties
@@ -8890,7 +8890,7 @@ dev-python/libarchive-c 5.3: A Python interface to libarchive
 dev-python/libcst 1.9.0: A concrete syntax tree with AST-like properties for Python
 dev-python/libevdev 0.13.1: Python wrappers for the libevdev library
 dev-python/liblarch 3.2.0: Library to handle directed acyclic graphs
-dev-python/liblore 0.10.1 0.10.2: Shared library for public-inbox / lore.kernel.org access
+dev-python/liblore 0.10.2: Shared library for public-inbox / lore.kernel.org access
 dev-python/libnacl 2.1.0: Python ctypes wrapper for libsodium
 dev-python/libpass 1.9.4 1.9.5 1.9.6: Comprehensive password hashing framework supporting over 30 schemes
 dev-python/librt 0.16.0 0.17.0: Mypyc runtime library
@@ -14042,7 +14042,7 @@ media-radio/tqsl 2.7.3 2.8.6: ARRL Logbook of the World
 media-radio/tucnak 4.73 4.74 4.75: Amateur Radio VHF Contest Logbook
 media-radio/unixcw 3.6.1-r2: Collection of programs that fit together to form a morse code tutor program
 media-radio/wsjtx_improved 3.2.0_p260818-r1 3.2.0_p20260908: Weak signal ham radio communication with improvements
-media-radio/xastir 2.2.4: X Amateur Station Tracking and Information Reporting
+media-radio/xastir 2.2.4 2.2.6: X Amateur Station Tracking and Information Reporting
 media-radio/xdx 2.91: a GTK+ TCP/IP DX-cluster and ON4KST chat client
 media-radio/xlog 2.0.25: An amateur radio logging program
 media-radio/xwxapt 3.4.3-r2: GTK+ linux weather satellite APT image decoder software
@@ -14640,7 +14640,7 @@ net-analyzer/multimon-ng 1.3.0 9999: a fork of multimon, decodes multiple digita
 net-analyzer/multipath-tcp-tools 2018_p12_p21-r1 999999: Analysis tools for Multipath Transmission Control Protocol (MPTCP)
 net-analyzer/munin 2.0.75 2.0.76-r2 2.0.76-r3: Munin Server Monitoring Tool
 net-analyzer/munin-plugins-zfs 0.20170127-r1: A Munin plugin for monitoring ZFS on Linux
-net-analyzer/nagios 4.5.13 4.5.14: The Nagios metapackage
+net-analyzer/nagios 4.5.13 4.5.15: The Nagios metapackage
 net-analyzer/nagios-check_dnssec 0.1_p28: check_dnssec is a set of Nagios plugins to monitor DNSSEC services
 net-analyzer/nagios-check_glsa2 20120930-r1: Nagios check script for GLSAs (Gentoo Linux Security Advisories)
 net-analyzer/nagios-check_ipmi_sensor 3.13: IPMI Sensor Monitoring Plugin for Nagios/Icinga
@@ -14649,7 +14649,7 @@ net-analyzer/nagios-check_logfiles 4.0.1.3: A nagios plugin for checking logfile
 net-analyzer/nagios-check_multiple 0.0.1-r5: A Nagios plugin to execute multiple checks in parallel
 net-analyzer/nagios-check_mysql_health 2.2.2-r2: Nagios plugin for checking MySQL server health
 net-analyzer/nagios-check_rbl 1.7.0 1.8.1: Monitor whether or not a host is blacklisted
-net-analyzer/nagios-core 4.5.13 4.5.14: Nagios core - monitoring daemon, web GUI, and documentation
+net-analyzer/nagios-core 4.5.13 4.5.15: Nagios core - monitoring daemon, web GUI, and documentation
 net-analyzer/nagios-icinga-openvpn 0.0.1-r6: A Nagios plugin to check whether an OpenVPN server is alive
 net-analyzer/nagios-plugin-check_lm_sensors 4.1.1_p20191028: Nagios plugin to monitor the values of onboard sensors and disk temperatures
 net-analyzer/nagios-plugin-check_raid 4.0.10-r3: Nagios/Icinga plugin to check current server's RAID status
@@ -14901,7 +14901,7 @@ net-fs/nfs4-acl-tools 0.3.7-r1 0.4.2 0.4.3_rc1: Commandline and GUI tools that d
 net-fs/openafs 1.8.13-r1 1.8.13-r2 1.8.13.1 1.8.13.1-r1 1.8.13.2 1.8.13.2-r1 1.8.14 1.8.15 1.8.16 1.8.17: The OpenAFS distributed file system
 net-fs/s3backer 2.1.3 2.1.6: A filesystem that contains a single file backed by Amazon S3
 net-fs/s3fs 1.95-r1 1.96: Amazon S3 mounting via fuse
-net-fs/samba 4.23.9 4.23.10 4.23.11 4.23.12 4.23.13 4.24.4 4.24.5 4.24.6 4.24.7 4.24.8 4.24.8-r1 4.24.9 4.24.9-r1 4.25.0 4.25.1 4.25.2: Samba Suite Version 4
+net-fs/samba 4.23.9 4.23.13 4.23.14 4.24.4 4.24.8-r1 4.24.9-r1 4.24.10 4.25.2 4.25.3: Samba Suite Version 4
 net-fs/smbnetfs 0.6.3: FUSE filesystem for SMB shares
 net-fs/sshfs 3.7.6 3.7.7: Fuse-filesystem utilizing the sftp service
 net-fs/wdfs 1.4.2-r4: WebDAV filesystem with special features for accessing subversion repositories
@@ -18035,7 +18035,7 @@ sys-libs/libcap 2.78 9999: POSIX 1003.1e capabilities
 sys-libs/libcap-ng 0.9.3 0.9.6: POSIX 1003.1e capabilities
 sys-libs/libchipcard 5.1.6-r1: Library for accessing chip cards via chip card readers (terminals)
 sys-libs/libfaketime 0.9.12 0.9.14: Report faked system time to programs
-sys-libs/libhx 5.3 5.4 5.5 5.6 5.7: Platform independent library providing basic system functions
+sys-libs/libhx 5.3 5.7 5.8: Platform independent library providing basic system functions
 sys-libs/libieee1284 0.2.11-r9: Library to query devices using IEEE1284
 sys-libs/libixp 0.5_p20110208-r3: A stand-alone client/server 9P library including ixpc client
 sys-libs/libmodulemd 2.15.2 2.15.3 9999: C Library for manipulating Fedora Modularity metadata files
