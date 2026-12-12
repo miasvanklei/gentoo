@@ -1159,7 +1159,7 @@ app-arch/dtrx 8.7.1 9999: Do The Right eXtraction - extracts archives of differe
 app-arch/duff 0.5.2: Command-line utility for quickly finding duplicates in a given set of files
 app-arch/dump 0.4.47-r2 0.4.47-r3 0.4.54: Dump/restore ext2fs backup utilities
 app-arch/engrampa 1.28.1 1.28.2: Engrampa archive manager for MATE
-app-arch/file-roller 44.6 44.7: Archive manager for GNOME
+app-arch/file-roller 44.7 44.8: Archive manager for GNOME
 app-arch/funzix 1.0-r1: Unpacker for the bogus ZIX format
 app-arch/gcab 1.6: Library and tool for working with Microsoft Cabinet (CAB) files
 app-arch/gnome-autoar 0.4.5 0.5.2: Automatic archives creating and extracting library
@@ -1433,7 +1433,7 @@ app-crypt/bcwipe 1.9.13: Secure file removal utility
 app-crypt/bsign 0.4.5-r1: embed secure hashes (SHA1) and digital signatures (GNU Privacy Guard) into files
 app-crypt/ccid 1.6.1 1.8.4: CCID free software driver
 app-crypt/ccrypt 1.11-r4: Encryption and decryption
-app-crypt/certbot 5.5.0-r2 5.6.0-r2 5.7.0-r1 5.8.0 5.8.0-r1 5.9.0 9999: Let's Encrypt client to automate deployment of X.509 certificates
+app-crypt/certbot 5.5.0-r2 5.9.0 5.11.0 9999: Let's Encrypt client to automate deployment of X.509 certificates
 app-crypt/certbot-apache 3.2.0-r100: Apache plugin for Certbot (Let's Encrypt client)
 app-crypt/certbot-dns-dnsimple 3.2.0-r100: DNSimple Authenticator plugin for Certbot (Let's Encrypt Client)
 app-crypt/certbot-dns-nsone 3.2.0-r100: NS1 DNS Authenticator plugin for Certbot (Let's Encrypt Client)
@@ -2208,7 +2208,7 @@ app-emacs/no-littering 1.9.2 1.9.3: ELisp library that helps keeping Emacs confi
 app-emacs/noflet 0.0.15_p20141102-r1: Dynamic, local advice for Emacs-Lisp code
 app-emacs/nxml-docbook5-schemas 5.1: Add support for DocBook 5 schemas to NXML
 app-emacs/nxml-gentoo-schemas 20260922 20261117: Extension for nxml-mode with Gentoo-specific schemas
-app-emacs/nxml-libvirt-schemas 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0: Extension for nxml-mode with libvirt schemas
+app-emacs/nxml-libvirt-schemas 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 12.10.0: Extension for nxml-mode with libvirt schemas
 app-emacs/nxml-svg-schemas 1.1.20081123-r2: Extension for nxml-mode with SVG 1.1 schemas
 app-emacs/oauth2 0.18.3: OAuth 2.0 authorization protocol
 app-emacs/ocaml-mode 4.05.0-r1: Emacs mode for OCaml
@@ -2422,7 +2422,7 @@ app-emulation/libdsk 1.5.21: Library for accessing discs and disc image files
 app-emulation/libguestfs 1.54.1-r1 1.56.2 1.58.1: Tools for accessing, inspecting, and modifying virtual machine (VM) disk images
 app-emulation/libguestfs-appliance 1.54.0 1.56.0 1.58.1: VM appliance disk image used in libguestfs package
 app-emulation/libspectrum 1.6.0 1.6.1: Spectrum emulation library
-app-emulation/libvirt 11.10.0 12.0.0 12.1.0-r1 12.2.0 12.6.0 12.7.0 9999: C toolkit to manipulate virtual machines
+app-emulation/libvirt 11.10.0 12.0.0 12.1.0-r1 12.2.0 12.6.0 12.7.0 12.10.0 9999: C toolkit to manipulate virtual machines
 app-emulation/libvirt-glib 4.0.0-r1 5.0.0-r1: GLib and GObject mappings for libvirt
 app-emulation/nemu 3.3.0-r1 3.4.0: Ncurses interface for QEMU
 app-emulation/open-vm-tools 13.0.10-r1 13.1.0: Tools for VMware guests
@@ -3299,7 +3299,7 @@ app-text/grip 4.6.2: Preview GitHub Markdown files like Readme locally before co
 app-text/groonga 16.0.1 16.1.0: Embeddable Fulltext Search Engine
 app-text/groonga-normalizer-mysql 1.1.1-r1: Groonga plugin that provides MySQL compatible normalizers
 app-text/grutatxt 2.200.0: A converter from plain text to HTML and other markup languages
-app-text/gspell 1.14.4 1.14.5: Spell check library for GTK+ applications
+app-text/gspell 1.14.5 1.14.6: Spell check library for GTK+ applications
 app-text/gtkspell 2.0.16-r2 3.0.10-r1: Spell checking widget for GTK
 app-text/gtranslator 48.0 51.0: GNOME Translation Editor
 app-text/gv 3.7.4: Viewer for PostScript and PDF documents using Ghostscript
@@ -5687,7 +5687,7 @@ dev-libs/libdazzle 3.44.0: Experimental new features for GTK+ and GLib
 dev-libs/libdbh 5.0.22: A small library to create and manage 64-bit disk based hash tables
 dev-libs/libdbusmenu 16.04.0-r4: Library to pass menu structure across DBus
 dev-libs/libdbusmenu-lxqt 0.4.0 0.5.0-r1: LXQt DBusMenu Implementation
-dev-libs/libdex 1.0.0 1.2.0: Dex provides Future-based programming for GLib-based applications
+dev-libs/libdex 1.2.0 1.2.1: Dex provides Future-based programming for GLib-based applications
 dev-libs/libdispatch 5.8 6.1.1 6.4.2 6.4.3: Library for concurrent code execution on multicore hardware
 dev-libs/libdivecomputer 0.6.0-r1 9999: Library for communication with dive computers from various manufacturers
 dev-libs/libdivsufsort 2.0.1-r3: Suffix-sorting library (for BWT)
@@ -5929,7 +5929,7 @@ dev-libs/openobex 1.7.2-r3: Implementation of the OBEX protocol used for transfe
 dev-libs/openpace 1.1.4-r1: Cryptographic library for EAC version 2
 dev-libs/opensc 0.27.1 0.27.1-r1 9999: Libraries and applications to access smartcards
 dev-libs/openspecfun 0.5.5: A collection of special mathematical functions
-dev-libs/openssl 3.5.9 3.5.10 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.1 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
+dev-libs/openssl 3.5.9 3.5.10 3.5.9999 3.6.5 3.6.9999 4.1.0 4.1.1 4.1.1-r2 4.1.9999: Robust, full-featured Open Source Toolkit for the Transport Layer Security (TLS)
 dev-libs/openssl-compat 1.0.2u-r2 1.1.1u 1.1.1w 3.6.2 3.6.4 3.6.5: Library-only copy of old dev-libs/openssl for prebuilt binaries
 dev-libs/optix 7.4.0 7.5.0 8.1.0-r1 9.0.0-r1: NVIDIA Ray Tracing Engine
 dev-libs/ossp-uuid 1.6.2-r7 1.6.2-r8 1.6.6: An ISO-C:1999 API with CLI for generating DCE, ISO/IEC and RFC compliant UUID
@@ -7824,7 +7824,7 @@ dev-perl/Sys-Mmap 0.200.0: Uses mmap to map in a file as a Perl variable
 dev-perl/Sys-SigAction 0.230.0-r1 0.240.0: Perl extension for Consistent Signal Handling
 dev-perl/Sys-Statistics-Linux 0.660.0-r2: Collect linux system statistics
 dev-perl/Sys-Syscall 0.250.0-r3: Access system calls that Perl doesn't normally provide access to
-dev-perl/Sys-Virt 11.0.0 11.2.0 11.6.0 11.8.0 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0: API for using the libvirt library from Perl
+dev-perl/Sys-Virt 11.0.0 11.2.0 11.6.0 11.8.0 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 12.10.0: API for using the libvirt library from Perl
 dev-perl/Sysadm-Install 0.480.0-r1: Typical installation tasks for system administrators
 dev-perl/TAP-Parser-SourceHandler-pgTAP 3.360.0 3.370.0: Stream TAP from pgTAP test scripts
 dev-perl/Taint-Runtime 0.30.0-r2: Runtime enable taint checking
@@ -8897,7 +8897,7 @@ dev-python/librt 0.16.0 0.17.0: Mypyc runtime library
 dev-python/libsass 0.23.0-r1: A straightforward binding of libsass for Python
 dev-python/libtmux 0.46.2 0.52.1 0.53.0 0.53.1 0.55.0 0.55.1 0.56.0 0.57.1 0.58.0 0.58.1 0.59.0 0.60.0 0.61.0 0.62.0 0.64.0 0.67.1 0.68.0 0.69.0 0.70.0: Typed library that provides an ORM wrapper for tmux, a terminal multiplexer
 dev-python/libusb1 3.4.0: Python ctype-based wrapper around libusb1
-dev-python/libvirt-python 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 9999: libvirt Python bindings
+dev-python/libvirt-python 11.10.0 12.0.0 12.1.0 12.2.0 12.6.0 12.7.0 12.10.0 9999: libvirt Python bindings
 dev-python/license-expression 30.4.4: Parse, compare, simplify and normalize license expressions
 dev-python/line-profiler 5.1.0: Line-by-line profiler
 dev-python/linkify-it-py 2.2.0: Links recognition library with full unicode support
@@ -11532,7 +11532,7 @@ games-board/fruit 2.1-r1: UCI-only chess engine
 games-board/gambit 1.0.6: Qt-based chess application + engine "gupta"
 games-board/gmchess 0.29.6-r3: Chinese chess with gtkmm and c++
 games-board/gnome-chess 49.2 50.1: Play the classic two-player boardgame of chess
-games-board/gnome-mahjongg 49.1.1 51.1: Disassemble a pile of tiles by removing matching pairs
+games-board/gnome-mahjongg 51.1 51.2: Disassemble a pile of tiles by removing matching pairs
 games-board/gnome-mines 48.1 49.0.1: Clear hidden mines from a minefield
 games-board/gnubg 1.08.003-r1: GNU BackGammon
 games-board/gnuchess 6.2.9-r1: Console based chess interface
@@ -12081,7 +12081,7 @@ gnome-base/gdm 48.0-r2 49.2-r4 49.4 50.3 50.3-r1 50.3-r2: GNOME Display Manager 
 gnome-base/gnome 45.2 48.0 49.10 50.5: Meta package for GNOME, merge this package to install
 gnome-base/gnome-applets 3.54.0-r1 3.56.0 3.58.0: Applets for the GNOME Flashback Panel
 gnome-base/gnome-common 3.18.0-r2: Common files for development of Gnome packages
-gnome-base/gnome-control-center 49.9 50.4: GNOME's main interface to configure various aspects of the desktop
+gnome-base/gnome-control-center 50.4 50.5: GNOME's main interface to configure various aspects of the desktop
 gnome-base/gnome-core-apps 45.2 48.0 49.10 50.5: Sub-meta package for the core applications integrated with GNOME
 gnome-base/gnome-core-libs 45.2 48.0 49.10 50.5: Sub-meta package for the core libraries of GNOME
 gnome-base/gnome-desktop 44.1-r300 44.1-r400 44.4-r300 44.4-r400 44.5-r300 44.5-r400: Library with common API for various GNOME modules
@@ -12094,15 +12094,15 @@ gnome-base/gnome-panel 3.58.1: The GNOME Flashback Panel
 gnome-base/gnome-session 49.3 50.1: Gnome session manager
 gnome-base/gnome-session-openrc 49.2-r1 49.3 50.0: Gnome session leader for OpenRC
 gnome-base/gnome-settings-daemon 49.1-r1 50.1: Gnome Settings Daemon
-gnome-base/gnome-shell 48.8 49.7 49.9 50.5 50.6: Provides core UI functions for the GNOME desktop
+gnome-base/gnome-shell 48.8 50.6 50.7: Provides core UI functions for the GNOME desktop
 gnome-base/gsettings-desktop-schemas 49.1 50.1: Collection of GSettings schemas for GNOME desktop
 gnome-base/gvfs 1.58.5 1.60.3: Virtual filesystem implementation for GIO
 gnome-base/libglade 2.6.4-r5: Library to construct graphical interfaces at runtime
 gnome-base/libgnomecanvas 2.30.3-r1: The Gnome 2 Canvas library
 gnome-base/libgnomekbd 3.28.1: Gnome keyboard configuration library
-gnome-base/libgtop 2.40.0-r2 2.41.3: A library that provides top functionality to applications
+gnome-base/libgtop 2.41.3 2.41.5: A library that provides top functionality to applications
 gnome-base/librsvg 2.40.21-r1 2.58.5-r1 2.62.3 2.62.4: Scalable Vector Graphics (SVG) rendering library
-gnome-base/nautilus 49.6-r2 50.3.1-r1 50.4-r1: Default file manager for the GNOME desktop
+gnome-base/nautilus 49.6-r2 50.4-r1 50.5: Default file manager for the GNOME desktop
 gnome-extra/cinnamon 6.6.9: A fork of GNOME Shell with layout similar to GNOME 2
 gnome-extra/cinnamon-control-center 6.6.0: Cinnamons's main interface to configure various aspects of the desktop
 gnome-extra/cinnamon-desktop 6.6.2: A collection of libraries and utilites used by Cinnamon
@@ -12115,7 +12115,7 @@ gnome-extra/cjs 140.1: Linux Mint's fork of gjs for Cinnamon
 gnome-extra/eiciel 0.10.1-r1: ACL editor for GNOME, with Nautilus extension
 gnome-extra/evolution-data-server 3.60.2 3.62.1 3.62.2: Evolution groupware backend
 gnome-extra/evolution-ews 3.60.2-r1 3.62.1 3.62.2: Evolution module for connecting to Microsoft Exchange Web Services
-gnome-extra/gnome-boxes 49.1 50.0: Simple GNOME application to access remote or virtual systems
+gnome-extra/gnome-boxes 50.0 50.2: Simple GNOME application to access remote or virtual systems
 gnome-extra/gnome-browser-connector 42.1-r1: OS-native connector counterpart for GNOME Shell browser extension
 gnome-extra/gnome-calculator 49.2-r1 50.0: A calculator application for GNOME
 gnome-extra/gnome-calendar 49.1 50.0: Manage your calendars with simple and modern interface
@@ -12142,18 +12142,18 @@ gnome-extra/gnome-shell-extension-lockscreen-studio 1.1.2 1.2.1 1.2.1-r1: Custom
 gnome-extra/gnome-shell-extension-no-screenshot-box 20260716: Customize the GNOME Shell screenshot area selector
 gnome-extra/gnome-shell-extension-pop-shell 1.2.0_p20260331: Keyboard-driven layer for GNOME Shell with tiling support
 gnome-extra/gnome-shell-extension-weather-oclock 50.4 50.5 51.0: Display the current weather inside the pill next to the clock
-gnome-extra/gnome-shell-extensions 48.3 49.0 50.4: JavaScript extensions for GNOME Shell
+gnome-extra/gnome-shell-extensions 48.3 50.4: JavaScript extensions for GNOME Shell
 gnome-extra/gnome-shell-frippery 49.1 50.0: Unofficial extension pack providing GNOME 2-like features
 gnome-extra/gnome-software 49.4 50.4: Gnome install & update software
 gnome-extra/gnome-system-monitor 49.1 50.0: The Gnome System Monitor
 gnome-extra/gnome-tweaks 46.1-r1 49.0: Customize advanced GNOME options
-gnome-extra/gnome-user-docs 49.9 50.4 50.5: GNOME end user documentation
+gnome-extra/gnome-user-docs 50.5 50.7: GNOME end user documentation
 gnome-extra/gnome-user-share 47.2 48.2 48.3 48.3-r1: Personal file sharing for the GNOME desktop
 gnome-extra/gnome-weather 48.0 49.0 50.0: A weather application for GNOME
 gnome-extra/gucharmap 17.0.2 18.0.0: Unicode character map viewer and library
 gnome-extra/krb5-auth-dialog 43.0-r1: An application to acquire and list Kerberos tickets
 gnome-extra/libgda 5.2.9-r3: GNOME database access library
-gnome-extra/libgsf 1.14.58 1.14.59 1.14.60: The GNOME Structured File Library
+gnome-extra/libgsf 1.14.60 1.14.61: The GNOME Structured File Library
 gnome-extra/mousetweaks 3.32.0-r1: Mouse accessibility enhancements for the GNOME desktop
 gnome-extra/nautilus-dropbox 2024.04.17: Dropbox Nautilus Extension
 gnome-extra/nautilus-sendto 3.8.6-r1: A nautilus extension for sending files to locations
@@ -12281,8 +12281,8 @@ gui-libs/libwpe 1.16.2 1.16.3: Platform-agnostic interfaces for WPE WebKit
 gui-libs/neatvnc 0.8.1 0.9.4 1.0.0 9999: Liberally licensed VNC server library with a clean interface
 gui-libs/qt-color-widgets 3.0.0 3.0.0_p20260318: Qt (C++) widgets to manage color inputs
 gui-libs/tlottie 1.0.6: Rust library for drawing Lottie animations
-gui-libs/vte 0.82.4 0.84.1: Library providing a virtual terminal emulator widget
-gui-libs/vte-common 0.82.4 0.84.1: Library providing a virtual terminal emulator widget
+gui-libs/vte 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
+gui-libs/vte-common 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
 gui-libs/wayfire-plugins-extra 0.11.2 9999: extra plugins for wayfire
 gui-libs/wf-config 0.11.0 9999: library for managing wayfire configuration files
 gui-libs/wlroots 0.17.4-r1 0.18.2 0.19.0 0.19.1 0.19.2 0.20.0 0.20.1 0.20.2 9999: Pluggable, composable, unopinionated modules for building a Wayland compositor
@@ -12760,7 +12760,7 @@ mail-client/bower 1.0: Curses terminal client for the Notmuch email system
 mail-client/claws-mail 3.21.0-r2 4.4.0 9999: An email client (and news reader) based on GTK+
 mail-client/clawsker 1.4.0 1.4.1: Applet to edit Claws Mail's hidden preferences
 mail-client/evolution 3.60.2 3.62.1 3.62.2: Integrated mail, addressbook and calendaring functionality
-mail-client/geary 46.0-r1 46.0-r2: A lightweight, easy-to-use, feature-rich email client
+mail-client/geary 46.0-r1 46.0-r2 51.0: A lightweight, easy-to-use, feature-rich email client
 mail-client/hap 3.7-r1: A terminal mail notification program (replacement for biff)
 mail-client/mailx 8.1.2.20220412: The $ mail program, which is used to send mail via shell scripts
 mail-client/mailx-support 20060102-r3: Provides lockspool utility
@@ -13168,7 +13168,7 @@ media-gfx/graphicsmagick 1.3.48 1.3.49 1.3.50 9999: Collection of tools and libr
 media-gfx/graphite2 1.3.14_p20210810-r5: Library providing rendering capabilities for complex non-Roman writing systems
 media-gfx/graphviz 15.1.0 16.1.0: Open Source Graph Visualization Software
 media-gfx/gscan2pdf 2.13.5: Scan documents, perform OCR, produce PDFs and DjVus
-media-gfx/gthumb 3.12.10 3.12.12: Image viewer and browser for Gnome
+media-gfx/gthumb 3.12.12: Image viewer and browser for Gnome
 media-gfx/gtkimageview 1.6.4: A simple image viewer widget for GTK
 media-gfx/hp2xx 3.4.4-r4: Convert Hewlett-Packard's HP-GL plotter language to other graphics formats
 media-gfx/hugin 2025.0.1 2026.0.0 9999: GUI for the creation & processing of panoramic images
@@ -13570,7 +13570,7 @@ media-libs/libsdl2 2.30.7-r1 2.30.11 2.32.0 2.32.2 2.32.4 2.32.6 2.32.8 2.32.10 
 media-libs/libsdl3 3.4.18 3.4.20 3.4.22: Simple Direct Media Layer
 media-libs/libsfml 2.6.2 3.0.1 3.1.0-r1: Simple and Fast Multimedia Library (SFML)
 media-libs/libshout 2.4.6-r1: library for connecting and sending data to icecast servers
-media-libs/libshumate 1.6.1 1.6.3: Shumate is a GTK toolkit providing widgets for embedded maps
+media-libs/libshumate 1.6.3 1.6.4: Shumate is a GTK toolkit providing widgets for embedded maps
 media-libs/libsidplay 1.36.59-r3 2.1.1-r7: C64 SID player library
 media-libs/libsidplayfp 2.11.0 2.14.0 3.0.0 3.0.2: Library for the sidplay2 fork with resid-fp
 media-libs/libsixel 1.10.5: A lightweight, fast implementation of DEC SIXEL graphics codec
@@ -14141,7 +14141,7 @@ media-sound/glurp 0.12.3: Glurp is a GTK2 based graphical client for the Music P
 media-sound/gmorgan 0.79-r4: Opensource software rhythm station
 media-sound/gmtp 1.3.11-r4: Simple MTP client for MP3 players
 media-sound/gnomad 2.9.6-r3: GTK+ music manager for the Portable Digital Entertainment (PDE) protocol
-media-sound/gnome-music 49.1 50.0: Music management for Gnome
+media-sound/gnome-music 49.1 50.0 51.0: Music management for Gnome
 media-sound/gnome-sound-recorder 42.0: A simple, modern sound recorder for GNOME
 media-sound/gnump3d 3.0-r6: Streaming server for MP3, OGG vorbis and other streamable files
 media-sound/gogglesmm 1.2.5 1.2.5-r1: Fast and light music player
@@ -15042,7 +15042,7 @@ net-libs/google-cloud-cpp 2.30.0-r1: Google Cloud Client Library for C++
 net-libs/grpc 1.71.0 1.72.0 1.75.1 1.80.0 1.85.1: Modern open source high performance RPC framework
 net-libs/gsoap 2.8.130-r1 2.8.130-r2 2.8.146: A cross-platform open source C and C++ SDK for SOAP/XML Web services
 net-libs/gssdp 1.6.6: GObject-based API for handling resource discovery and announcement over SSDP
-net-libs/gtk-vnc 1.3.1-r1 1.5.0: VNC viewer widget for GTK
+net-libs/gtk-vnc 1.5.0 1.6.1: VNC viewer widget for GTK
 net-libs/gupnp 1.6.9 1.6.10: An object-oriented framework for creating UPnP devs and control points
 net-libs/gupnp-av 0.14.4 0.14.5: Utility library aiming to ease the handling UPnP A/V profiles
 net-libs/gupnp-igd 1.6.0-r1: Library to handle UPnP IGD port mapping for GUPnP
@@ -15356,7 +15356,7 @@ net-misc/geomyidae 0.96: A daemon to serve the gopher protocol
 net-misc/gerbera 2.6.1 3.2.1 9999: UPnP Media Server
 net-misc/getdate 1.2-r3: Network Date/Time Query and Set Local Date/Time Utility
 net-misc/gnome-connections 49.0 50.0: A remote desktop client for the GNOME desktop environment
-net-misc/gnome-remote-desktop 49.3-r1 50.2: Remote desktop server which allows you to connect to your machine remotely
+net-misc/gnome-remote-desktop 50.2 51.1: Remote desktop server which allows you to connect to your machine remotely
 net-misc/gns3-gui 2.2.59 2.2.61: Graphical Network Simulator
 net-misc/gns3-server 2.2.59 2.2.61: GNS3 server to asynchronously manage emulators
 net-misc/gofish 1.2-r2: Gofish gopher server
@@ -16149,7 +16149,7 @@ sci-geosciences/geocode-glib 3.26.4-r201: GLib helper library for geocoding serv
 sci-geosciences/geopy 2.5.0: Python client for several popular geocoding web services
 sci-geosciences/gmaptool 08220-r1: Program for splitting and merging maps in Garmin format
 sci-geosciences/gmt 6.4.0-r1: Powerful map generator
-sci-geosciences/gnome-maps 49.5 50.5: A map application for GNOME
+sci-geosciences/gnome-maps 50.5 51.3: A map application for GNOME
 sci-geosciences/gpsbabel 1.9.0-r1 9999: GPS waypoints, tracks and routes converter
 sci-geosciences/gpscorrelate 2.3 2.4: Tool for adjusting EXIF tags of your photos with a recorded GPS trace
 sci-geosciences/gpsd 3.26.1-r1 3.27.5 9999: GPS daemon and library for USB/serial GPS devices and GPS/mapping clients
@@ -16779,7 +16779,7 @@ sec-keys/openpgp-keys-kamilaszewczyk 20260920 20261103: OpenPGP keys used by Kam
 sec-keys/openpgp-keys-kamildudka 20220525: OpenPGP keys used by Kamil Dudka
 sec-keys/openpgp-keys-karelzak 20220331 20230110 20230517: OpenPGP keys used by Karel Zak
 sec-keys/openpgp-keys-karlberry 20250528: OpenPGP keys used by Karl Berry
-sec-keys/openpgp-keys-kde 20261008 20261119 20261120 20261130 99999999: OpenPGP keys used for KDE releases
+sec-keys/openpgp-keys-kde 20261008 20261119 20261120 20261130 20261205 99999999: OpenPGP keys used for KDE releases
 sec-keys/openpgp-keys-keepass 20260415: OpenPGP key used by KeePass
 sec-keys/openpgp-keys-keepassxc 20261023: OpenPGP key used for KeePassXC releases
 sec-keys/openpgp-keys-kentoverstreet 20241012: OpenPGP keys used by Kent Overstreet
@@ -17964,7 +17964,7 @@ sys-fs/ubi_reader 0.8.5-r2 0.8.13: Collection of Python scripts for extracting d
 sys-fs/udev-init-scripts 35 9999: udev startup scripts for openrc
 sys-fs/udftools 2.3: Ben Fennema's tools for packet writing and the UDF filesystem
 sys-fs/udiskie 2.6.2 2.7.0 2.8.1: An automatic disk mounting service using udisks
-sys-fs/udisks 2.11.2: Daemon providing interfaces to work with storage devices
+sys-fs/udisks 2.11.2 2.12.0: Daemon providing interfaces to work with storage devices
 sys-fs/unionfs-fuse 3.8 9999: Self-syncing tree-merging file system based on FUSE
 sys-fs/vhba 20260313: Virtual (SCSI) Host Bus Adapter kernel module for the CDEmu suite
 sys-fs/vzquota 3.1: OpenVZ VPS disk quota utility
@@ -18501,17 +18501,17 @@ www-nginx/ngx-lua-module 0.10.27: A module embedding the power of Lua into NGINX
 www-nginx/ngx-lua-upstream 0.07: An NGINX C module exposing ngx-lua-module's Lua APIs for NGINX upstreams
 www-nginx/ngx-memc 0.20 0.21: An extended version of the standard NGINX memcached module
 www-nginx/ngx-modsecurity 1.0.4: ModSecurity v3 NGINX Connector
-www-nginx/ngx-naxsi 1.7-r1: NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX
+www-nginx/ngx-naxsi 1.7-r1 1.8: NAXSI is an open-source, high performance, low rules maintenance WAF for NGINX
 www-nginx/ngx-push-stream 0.6.0: A pure stream HTTP push technology for your NGINX setup
 www-nginx/ngx-rtmp 1.2.2: NGINX-based Media Streaming Server
 www-nginx/ngx-set-misc 0.33: An NGINX module that adds various set_xxx directives to NGINX's rewrite module
-www-nginx/ngx-srcache 0.33: An NGINX module enabling transparent subrequest-based caching
+www-nginx/ngx-srcache 0.33 0.34: An NGINX module enabling transparent subrequest-based caching
 www-nginx/ngx-upload-progress 0.9.3 0.9.4: An upload progress system for NGINX monitoring RFC1867 POST uploads
 www-nginx/ngx-vod 1.33 1.33-r1 1.33.11.2: NGINX-based MP4 Repackager
 www-nginx/ngx-vts 0.2.4 0.2.7: NGINX virtual host traffic status module
 www-nginx/ngx-xss 0.06: Native support for cross-site scripting (XSS) in NGINX
 www-nginx/ngx_devel_kit 0.3.4: An NGINX module that adds generic tools for third-party modules
-www-nginx/njs 0.9.9 1.0.1 1.0.2: A subset of JavaScript language to use in NGINX
+www-nginx/njs 0.9.9 1.0.1 1.0.2 1.0.3: A subset of JavaScript language to use in NGINX
 www-plugins/browserpass 3.1.2-r1: WebExtension host binary for app-admin/pass, a UNIX password manager
 www-plugins/chrome-binary-plugins 158.0.8127.88 158.0.8127.107 159.0.8154.13_beta 159.0.8154.58 160.0.8157.0_alpha 160.0.8171.0_alpha 160.0.8195.7_beta 160.0.8195.19_beta 161.0.8198.0_alpha: Binary plugins from Google Chrome for use in Chromium
 www-plugins/lightspark 0.9.0 0.10.0: High performance flash player
@@ -18730,7 +18730,7 @@ x11-libs/libxklavier 5.4-r1: A library for the X Keyboard Extension (high-level 
 x11-libs/libxshmfence 1.3.3: Shared memory fences using futexes
 x11-libs/motif 2.3.8-r6 2.5.2-r3: The Motif user interface component toolkit
 x11-libs/neXtaw 0.15.1-r5: Athena Widgets with N*XTSTEP appearance
-x11-libs/pango 1.57.1 1.58.2: Internationalized text layout and rendering library
+x11-libs/pango 1.58.2 1.58.3: Internationalized text layout and rendering library
 x11-libs/pixman 0.46.4 9999: Low-level pixel manipulation routines
 x11-libs/qscintilla 2.14.1-r2: Qt port of Neil Hodgson's Scintilla C++ editor control
 x11-libs/qtermwidget 2.4.0 2.5.0 9999: Qt terminal emulator widget
@@ -18738,7 +18738,7 @@ x11-libs/qwt 6.3.0-r2: 2D plotting library for Qt
 x11-libs/spread-sheet-widget 0.8 0.10: GNU Spread Sheet Widget
 x11-libs/startup-notification 0.12-r2: Application startup notification and feedback library
 x11-libs/tslib 1.23-r1: Touchscreen Access Library
-x11-libs/vte 0.82.4 0.84.1: Library providing a virtual terminal emulator widget
+x11-libs/vte 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
 x11-libs/wxGTK 3.2.8.1-r2: GTK version of wxWidgets, a cross-platform C++ GUI toolkit
 x11-libs/xapp 3.2.3: Cross-desktop libraries and common resources
 x11-libs/xbae 4.60.4-r3: Motif-based widget to display a grid of cells as a spreadsheet
@@ -19343,7 +19343,7 @@ x11-wm/matwm2 0.1.2_pre3-r2 0.1.2_pre3-r3: Simple EWMH compatible window manager
 x11-wm/metacity 3.54.0-r1 3.56.0 3.58.1: GNOME Flashback window manager
 x11-wm/muffin 6.6.3: Compositing window manager forked from Mutter for use with Cinnamon
 x11-wm/musca 0.9.24_p20100226-r4: A simple dynamic window manager, with features nicked from ratpoison and dwm
-x11-wm/mutter 48.8 49.6 49.7 50.5 50.6 9999: GNOME compositing window manager based on Clutter
+x11-wm/mutter 48.8 50.6 50.7 9999: GNOME compositing window manager based on Clutter
 x11-wm/notion 4.0.4 4.0.5 9999: Notion is a tiling, tabbed window manager for the X window system
 x11-wm/openbox 3.6.1-r11 9999: Standards compliant, fast, light-weight, extensible window manager
 x11-wm/oroborus 2.0.20-r2: Small and fast window manager
