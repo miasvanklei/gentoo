@@ -3872,7 +3872,7 @@ dev-build/bazel-buildtools 8.5.1 10.1.0 10.2.0: Tools for working with Google's 
 dev-build/bazelisk 1.30.0 1.31.0: A user-friendly launcher for Bazel written in Go
 dev-build/bmake 20251111 20260508 20260912: NetBSD's portable make
 dev-build/boost-m4 0.4_p20221019-r1 0.4_p20250404: Another set of autoconf macros for compiling against boost
-dev-build/cmake 4.3.4 4.3.5 4.3.6 4.4.5 9999: Cross platform Make
+dev-build/cmake 4.3.4 4.3.5 4.3.6 4.4.5 4.5.1 9999: Cross platform Make
 dev-build/corrosion 0.5.2 0.6.1-r1: Marrying Rust and CMake - Easy Rust and C/C++ Integration!
 dev-build/cython-cmake 0.3.0: CMake helpers for building Cython modules
 dev-build/dagger 0.9.8: ci/cd as code that runs anywhere
@@ -4362,7 +4362,7 @@ dev-go/go-tour 0_pre20200201: A Tour of Go
 dev-go/gocov 1.1.0: Coverage testing tool for The Go Programming Language
 dev-go/gogo-protobuf 1.3.2: Protocol Buffers for Go with Gadgets
 dev-go/golangci-lint 2.14.0 2.15.0 2.16.0: Fast linters runner for Go
-dev-go/gopls 0.22.0 0.23.0 0.24.0: "Go please" is the official Go language server
+dev-go/gopls 0.22.0 0.23.0 0.24.0 0.25.0: "Go please" is the official Go language server
 dev-go/gotestsum 1.13.0: 'go test' runner with output optimized for humans
 dev-go/goversion 1.2.0-r1: Print version used to build Go executables
 dev-go/gox 1.0.1: A dead simple, no frills Go cross compile tool
@@ -5459,7 +5459,7 @@ dev-lang/tcl 8.6.16 8.6.17 9.0.3-r2: Tool Command Language
 dev-lang/teyjus 2.1-r2: Higher-order logic programming language Lambda Prolog
 dev-lang/tk 8.6.16 8.6.17 9.0.3-r2: Tk Widget Set
 dev-lang/typescript 6.0.3: Superset of JavaScript with optional static typing, classes and interfaces
-dev-lang/uasm 2.57 2.60: UASM is a free MASM-compatible assembler
+dev-lang/uasm 2.57 2.60 2.62: UASM is a free MASM-compatible assembler
 dev-lang/unison-lang-bin 1.3.0-r1 1.4.0: A friendly programming language from the future
 dev-lang/vala 0.56.18 0.56.19: Compiler for the GObject type system
 dev-lang/whitespace 0.4: Whitespace, an esoteric programming language
@@ -8936,7 +8936,7 @@ dev-python/markdown2 2.5.5-r1 2.5.6: Python Markdown language reimplementation
 dev-python/markups 4.1.1: A wrapper around various text markups
 dev-python/markupsafe 3.0.4: Implements a XML/HTML/XHTML Markup safe string for Python
 dev-python/marshmallow 4.4.0: A library for converting to and from native Python datatypes
-dev-python/matplotlib 3.10.9 3.11.1 3.11.2: Pure python plotting library with matlab like syntax
+dev-python/matplotlib 3.10.9 3.11.1 3.11.2 3.11.2-r1: Pure python plotting library with matlab like syntax
 dev-python/matplotlib-inline 0.2.2: Inline Matplotlib backend for Jupyter
 dev-python/matplotlib-venn 1.1.2: Plot area-proportional two- and three-way Venn diagrams in matplotlib
 dev-python/matrix-common 1.3.0-r1: Common code for Synapse, Sydent and Sygnal
@@ -11188,7 +11188,7 @@ dev-util/smem 1.5-r3: A tool that can give numerous reports on memory usage on L
 dev-util/snakeviz 2.2.2: A web-based viewer for Python profiler output
 dev-util/source-highlight 3.1.9-r2 9999: Generate highlighted source code as an (x)html document
 dev-util/spirv-headers 1.4.350.0 1.4.357.0 1.4.363.0 9999: Machine-readable files for the SPIR-V Registry
-dev-util/spirv-llvm-translator 20.1.19 20.1.20 21.1.13 21.1.14 22.1.8 22.1.9 23.1.3 23.1.4 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
+dev-util/spirv-llvm-translator 20.1.19 20.1.20 20.1.20-r1 21.1.13 21.1.14 21.1.14-r1 22.1.8 22.1.9 22.1.9-r1 23.1.3 23.1.4 23.1.4-r1 24.0.0_pre20260820 24.0.0_pre20260827 24.0.0_pre20261127: Bi-directional translator between SPIR-V and LLVM IR
 dev-util/spirv-tools 1.4.350.0 1.4.357.0 1.4.363.0 9999: Provides an API and commands for processing SPIR-V modules
 dev-util/splint 3.1.2-r3: Check C programs for vulnerabilities and programming mistakes
 dev-util/squashdelta 0.1.2: Efficient (partially uncompressed) SquashFS binary delta tool
@@ -14064,7 +14064,7 @@ media-sound/amsynth 1.13.4: Virtual analogue synthesizer
 media-sound/apetag 1.12-r3: Command-line ape 2.0 tagger
 media-sound/apulse 0.1.14: PulseAudio emulation for ALSA
 media-sound/aqualung 2.0-r1 2.1: Music player for a wide range of formats designed for gapless playback
-media-sound/ardour 9.8.0 9.10.0 9.11.0 9999: Digital Audio Workstation
+media-sound/ardour 9.10.0 9.11.0 9999: Digital Audio Workstation
 media-sound/ario 1.6-r2: GTK client for MPD inspired by Rhythmbox but much lighter and faster
 media-sound/aseqview 0.2.8-r3: ALSA sequencer event viewer/filter
 media-sound/asunder 3.0.1-r2: Graphical Audio CD ripper and encoder with support for many output formats
