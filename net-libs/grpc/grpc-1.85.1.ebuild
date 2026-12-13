@@ -44,7 +44,7 @@ LICENSE="Apache-2.0"
 # format is 0/${CORE_SOVERSION//./}.${CPP_SOVERSION//./} , check top level CMakeLists.txt
 SLOT="0/58.$(ver_rs 1-2 '' "$(ver_cut 1-2)")"
 
-KEYWORDS="~alpha ~amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86"
+KEYWORDS="~alpha amd64 ~arm ~arm64 ~loong ~ppc64 ~riscv ~x86"
 IUSE="doc examples test systemd"
 RESTRICT="!test? ( test )"
 
@@ -338,6 +338,9 @@ src_test() {
 		"^party_mpsc_test$"
 		"^server_builder_test$"
 		"^server_builder_with_socket_mutator_test$"
+
+		# Hangs, may be default ulimit related
+		'^posix_endpoint_test$'
 
 		# skipped via GTEST_FILTER
 		'^xds_audit_logger_registry_test$'

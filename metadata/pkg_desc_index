@@ -1026,7 +1026,7 @@ app-admin/mkosi 27.1: Build Bespoke OS Images
 app-admin/mktwpol 1.0.1-r1: Bash scripts to install tripwire and generate tripwire policy files
 app-admin/mongo-tools 100.9.4: A high-performance, open source, schema-free document-oriented database
 app-admin/mongosh-bin 2.0.2 2.3.4: The MongoDB Shell
-app-admin/monit 5.34.4 5.35.2 6.0.0: Monitoring and managing daemons or similar programs running on a Unix system
+app-admin/monit 5.34.4 5.35.2 6.0.0 6.1.0: Monitoring and managing daemons or similar programs running on a Unix system
 app-admin/mtail 3.0.0_rc36: A tool for extracting metrics from application logs
 app-admin/multilog-watch 1.12-r1: Watches a multilog file for irregularities
 app-admin/needrestart 3.11 3.11.1 9999: Restart daemons after library updates
@@ -1291,7 +1291,7 @@ app-benchmarks/bashmark 0.6.2: Geno's cross platform benchmarking suite
 app-benchmarks/bonnie 2.0.6-r3: Performance Test of Filesystem I/O using standard C library calls
 app-benchmarks/bonnie++ 2.00a: Hard drive bottleneck testing benchmark suite
 app-benchmarks/bootchart2 0.14.9-r1: Performance analysis and visualization of the system boot process
-app-benchmarks/cpuburn 1.4a-r5: CPU testing utilities in optimized assembler for maximum loading
+app-benchmarks/cpuburn 1.4a-r6: CPU testing utilities in optimized assembler for maximum loading
 app-benchmarks/dbench 4.0: Popular filesystem benchmark
 app-benchmarks/filebench 1.5.0_alpha3_p20200220: Filebench - A Model Based File System Workload Generator
 app-benchmarks/forkbomb 1.4-r2: Controlled fork() bomber for testing heavy system load
@@ -1488,7 +1488,7 @@ app-crypt/keybase 6.0.2 6.2.4 9999: Keybase client
 app-crypt/keylookup 2.2-r1: A tool to fetch PGP keys from keyservers
 app-crypt/keysmith 26.08.3 26.12.0: OTP client for Plasma Mobile and Desktop
 app-crypt/kstart 4.3: Modified versions of kinit for refreshing kerberos tickets automatically
-app-crypt/lego 5.6.0 5.7.0 5.9.0 9999: Let's Encrypt/ACME client (like certbot or acme.sh) and library written in Go
+app-crypt/lego 5.7.0 5.9.0 5.10.2 9999: Let's Encrypt/ACME client (like certbot or acme.sh) and library written in Go
 app-crypt/libb2 0.98.1-r3: C library providing BLAKE2b, BLAKE2s, BLAKE2bp, BLAKE2sp
 app-crypt/libmd 1.2.0 1.3.0: Message Digest functions from BSD systems
 app-crypt/libscrypt 1.22-r3: Shared library to implement the scrypt algorithm
@@ -2866,7 +2866,7 @@ app-misc/koleo-cli 0.2.137.40 0.2.137.41: A simple CLI for koleo.pl railway plan
 app-misc/kryoflux-dtc 2.6-r3 3.50_p4: KryoFlux Host Software
 app-misc/ktoblzcheck 1.49-r2: Library to check account numbers and bank codes of German banks
 app-misc/lcd4linux 0.11.0_pre20170527-r9: A small program that grabs information and displays it on an external LCD
-app-misc/lcdproc 0.5.9_p20211220: Displays real-time system information from your Linux/*BSD box on a LCD
+app-misc/lcdproc 0.5.9_p20211220 0.5.9_p20261126: Displays real-time system information from your Linux/*BSD box on a LCD
 app-misc/leave 20100918-r2: FreeBSD command-line tool that reminds you when its time to leave
 app-misc/ledit 2.04-r1: A line editor to be used with interactive commands
 app-misc/lfm 3.1-r1: Last File Manager is a powerful file manager for the console
@@ -4015,7 +4015,7 @@ dev-cpp/websocketpp 0.8.2-r1: C++/Boost Asio based websocket client/server libra
 dev-cpp/xsimd 14.3.0: C++ wrappers for SIMD intrinsics
 dev-cpp/yaml-cpp 0.9.0-r1: YAML parser and emitter in C++
 dev-db/apgdiff 2.7.0-r1: A simple PostgreSQL diff tool that is useful for schema upgrades
-dev-db/barman 3.15.0 3.16.1 3.17.0 3.20.0: Administration tool for disaster recovery of PostgreSQL servers
+dev-db/barman 3.17.0 3.20.0 3.21.0: Administration tool for disaster recovery of PostgreSQL servers
 dev-db/bucardo 5.4.1: An asynchronous PostgreSQL replication system
 dev-db/cdb 0.75-r4 0.75-r5: Fast, reliable, simple package for creating and reading constant databases
 dev-db/citus 12.1.14 13.4.0 13.5.0 14.0.1 14.1.0 14.2.0 14.3.0 9999: Open-source postgresql extension for clustering/multi-node setups
@@ -5476,7 +5476,7 @@ dev-libs/amdgpu-pro-opencl 20.40.1147286: Proprietary OpenCL implementation for 
 dev-libs/aml 0.3.0 1.0.0 9999: Event timer executor loop
 dev-libs/angelscript 2.38.0 2.39.0: A flexible, cross-platform scripting library
 dev-libs/antlr-c 3.5.2-r3: The ANTLR3 C Runtime
-dev-libs/apache-arrow 23.0.1 24.0.0 25.0.1-r1 26.0.0 26.0.1 9999: A cross-language development platform for in-memory data
+dev-libs/apache-arrow 23.0.1 26.0.1 9999: A cross-language development platform for in-memory data
 dev-libs/appstream 1.0.6: Cross-distro effort for providing metadata for software in the Linux ecosystem
 dev-libs/appstream-glib 0.8.2 0.8.3: Provides GObjects and helper methods to read and write AppStream metadata
 dev-libs/apr 1.7.6-r1: Apache Portable Runtime Library
@@ -8998,7 +8998,7 @@ dev-python/natsort 8.4.0: Natural sorting for Python
 dev-python/nautilus-python 4.0.1 4.2.0: Python bindings for the Nautilus file manager
 dev-python/nbclassic 1.3.3: Jupyter Notebook as a Jupyter Server Extension
 dev-python/nbclient 0.11.0: A client library for executing Jupyter notebooks
-dev-python/nbconvert 7.17.2: Converting Jupyter Notebooks
+dev-python/nbconvert 7.17.2 7.18.0: Converting Jupyter Notebooks
 dev-python/nbdime 4.0.4: Diff and merge of Jupyter Notebooks
 dev-python/nbformat 5.11.1: Reference implementation of the Jupyter Notebook format
 dev-python/nbsphinx 0.9.8: Jupyter Notebook Tools for Sphinx
@@ -9177,7 +9177,7 @@ dev-python/pyaes 1.6.1-r3: Pure-Python Implementation of the AES block-cipher an
 dev-python/pyalsa 1.2.14: Python bindings for ALSA library
 dev-python/pyamg 5.4.1: Algebraic multigrid solvers in Python
 dev-python/pyaml 26.7.0: PyYAML-based module to produce pretty and readable YAML-serialized data
-dev-python/pyarrow 26.0.0 26.0.1 9999: Python library for Apache Arrow
+dev-python/pyarrow 23.0.1 26.0.1 9999: Python library for Apache Arrow
 dev-python/pyasn1 0.6.5: ASN.1 library for Python
 dev-python/pyasn1-modules 0.4.2: pyasn1 modules
 dev-python/pyasynchat 1.0.5: Make asynchat available for Python 3.12 onwards
@@ -9638,7 +9638,7 @@ dev-python/socketio-client-nexus 0.7.6: A socket.io 2.x client library for Pytho
 dev-python/socksio 1.0.0: Sans-I/O implementation of SOCKS4, SOCKS4A, and SOCKS5
 dev-python/sortedcontainers 2.4.0-r1: Python library to sort collections and containers
 dev-python/soundfile 0.14.0: audio library based on libsndfile, CFFI and NumPy
-dev-python/soupsieve 4.1 4.1.1 4.1.2 4.1.3 4.1.4: A modern CSS selector implementation for BeautifulSoup
+dev-python/soupsieve 4.1 4.1.1 4.1.2 4.1.3 4.1.4 4.1.5: A modern CSS selector implementation for BeautifulSoup
 dev-python/spake2 0.9: python implementation of SPAKE2 password-authenticated key exchange algorithm
 dev-python/speg 0.3_p20180819-r2: A PEG-based parser interpreter with memoization
 dev-python/sphinx 9.2.0: Python documentation generator
@@ -9784,6 +9784,7 @@ dev-python/trustme 1.2.1: #1 quality TLS certs while you wait, for the discernin
 dev-python/truststore 0.10.5: Verify certificates using native system trust stores
 dev-python/tubes 0.2.1: Flow control and backpressure for event-driven applications
 dev-python/tuf 7.0.1: A secure updater framework for Python
+dev-python/turbohtml 1.17.2: A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core
 dev-python/twine 7.0.0: Collection of utilities for publishing packages on PyPI
 dev-python/twisted 25.5.0-r1 26.4.0-r1 26.10.0: An asynchronous networking framework written in Python
 dev-python/twython 3.9.1-r1: An easy way to access Twitter data with Python
@@ -11575,7 +11576,7 @@ games-board/xscrabble 2.10-r5: An X11 clone of the well-known Scrabble
 games-board/xskat 4.0-r2: Famous german card game
 games-emulation/advancemame 5.0: GNU/Linux port of the MAME emulator with GUI menu
 games-emulation/advancescan 1.16-r1: A command line rom manager for MAME, MESS, AdvanceMAME, AdvanceMESS and Raine
-games-emulation/atari800 7.2.1 7.3.0: Emulator of Atari 8-bit computer systems and 5200 game console
+games-emulation/atari800 7.2.1 7.3.0 7.3.1: Emulator of Atari 8-bit computer systems and 5200 game console
 games-emulation/bsnes-jg 2.1.0-r1 2.1.1 9999: Jolly Good Fork of bsnes
 games-emulation/cega-jg 0.6.1-r1 0.6.2 0.6.3 9999: Jolly Good SG-1000, SMS, and Game Gear Emulator
 games-emulation/cen64-jg 0.4.1 9999: Jolly Good fork of CEN64
@@ -15330,7 +15331,7 @@ net-misc/dhcpcd-ui 0.7.9-r1 0.8.0: Desktop notification and configuration for dh
 net-misc/dhcping 1.2-r1: Utility to send DHCP requests to DHCP servers to see if responding
 net-misc/dibbler 1.0.1-r4: Portable DHCPv6 implementation (server, client and relay)
 net-misc/downloader-cli 0.3.4-r2 0.4.1: Simple downloader with an customizable progressbar
-net-misc/dropbear 2026.94: Small SSH 2 client/server designed for small memory environments
+net-misc/dropbear 2026.94 2026.95: Small SSH 2 client/server designed for small memory environments
 net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723 281.4.5455 282.4.9012: Dropbox daemon (pretends to be GUI-less)
 net-misc/dropbox-cli 2026.03.20: Cli interface for dropbox (python), part of nautilus-dropbox
 net-misc/efax 0.9a_p19_p1: A simple fax program for single-user systems
@@ -17980,7 +17981,7 @@ sys-fs/zfs-kmod 2.2.11 2.3.9: Linux ZFS kernel module for sys-fs/zfs
 sys-kernel/asahi-sources 6.19.14_p2 7.0.9_p2: Asahi Linux kernel sources
 sys-kernel/cryptodev 1.14 9999: device that allows access to Linux kernel cryptographic drivers
 sys-kernel/dkms 3.4.3 3.4.4 3.4.5 3.5.1 9999: Dynamic Kernel Module Support
-sys-kernel/dracut 110-r5 111-r2 112 113 9999: Generic initramfs generation tool
+sys-kernel/dracut 110-r5 111-r2 112 113-r1 9999: Generic initramfs generation tool
 sys-kernel/dracut-crypt-ssh 1.0.8-r2: Early unlocking of encrypted systems via ssh for dracut
 sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 9999: Gentoo automatic kernel building scripts
 sys-kernel/gentoo-kernel 6.1.194 6.6.164 6.12.121 6.18.67 7.3.8: Linux kernel built with Gentoo patches
@@ -18488,7 +18489,7 @@ www-nginx/ngx-acme 0.4.2: An NGINX module with the implementation of the ACMEv2 
 www-nginx/ngx-auth-ldap 0.1_p20240424: LDAP authentication module for NGINX
 www-nginx/ngx-authpam 1.5.5: NGINX module using PAM for simple HTTP authentication
 www-nginx/ngx-brotli 1.0.0_rc_p20231109: NGINX module for Brotli compression
-www-nginx/ngx-cache-purge 2.3 4.0.2: NGINX module allowing to purge the FastCGI, proxy, SCGI and uWSGI caches
+www-nginx/ngx-cache-purge 2.3 4.0.2-r1: NGINX module allowing to purge the FastCGI, proxy, SCGI and uWSGI caches
 www-nginx/ngx-dav-ext 3.0.0: NGINX module providing support for WebDAV PROPFIND,OPTIONS,LOCK,UNLOCK
 www-nginx/ngx-echo 0.63 0.66: An NGINX module bringing the power of "echo", "sleep", "time" and more to NGINX
 www-nginx/ngx-encrypted-session 0.09: An NGINX module that encrypts and decrypts NGINX variable values
@@ -18832,7 +18833,7 @@ x11-misc/idesk 0.7.8-r1: Utility to place icons on the root window
 x11-misc/idesk-extras 1.37-r3: Graphical configuration for iDesk plus icons
 x11-misc/imake 1.0.10 1.0.11: C preprocessor interface to the make utility
 x11-misc/imwheel 1.0.0_pre13_p20100827: mouse tool for advanced features such as wheels and 3+ buttons
-x11-misc/j4-dmenu-desktop 3.2: A fast desktop replacement for i3-dmenu-desktop
+x11-misc/j4-dmenu-desktop 3.2-r1: A fast desktop replacement for i3-dmenu-desktop
 x11-misc/kapow 1.6.4: Punch clock program designed to easily keep track of your hours
 x11-misc/kbdd 0.7.1: Very simple layout switcher
 x11-misc/kdocker 6.2: Helper to dock any application into the system tray
