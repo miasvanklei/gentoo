@@ -12649,7 +12649,7 @@ kde-plasma/ksystemstats 6.7.6 6.8.4: Plugin-based system monitoring daemon
 kde-plasma/kup 6.8.4: Backup scheduler for the Plasma desktop
 kde-plasma/kwallet-pam 6.7.6 6.8.4: PAM module to not enter KWallet password again after login
 kde-plasma/kwayland 6.7.6 6.8.4: Qt-style API to interact with the wayland-client API
-kde-plasma/kwin 6.7.6-r1 6.8.4: Flexible, composited Window Manager for windowing systems on Linux
+kde-plasma/kwin 6.7.6-r1 6.8.4 6.8.4-r1: Flexible, composited Window Manager for windowing systems on Linux
 kde-plasma/kwin-x11 6.7.6: Flexible, composited X window manager
 kde-plasma/kwrited 6.7.6 6.8.4: KDE Plasma daemon listening for wall and write messages
 kde-plasma/layer-shell-qt 6.7.6 6.8.4: Qt component to allow applications make use of Wayland wl-layer-shell protocol
@@ -13209,7 +13209,7 @@ media-gfx/kio-mobi-thumbnailer 26.08.3 26.12.0: KIO thumbnail generator for Mobi
 media-gfx/kio-ps-thumbnailer 26.08.3 26.12.0: KIO thumbnail generator for DVI, EPS, PDF and PS files
 media-gfx/kio-raw-thumbnailer 26.08.3 26.12.0: KIO thumbnail generator for RAW files
 media-gfx/kphotoalbum 6.2.0: Tool for indexing, searching, and viewing images
-media-gfx/krita 6.0.1 6.0.5.1: Free digital painting application. Digital Painting, Creative Freedom!
+media-gfx/krita 6.0.5.1: Free digital painting application. Digital Painting, Creative Freedom!
 media-gfx/kuickshow 0.11.0: Image viewer based on KDE Frameworks
 media-gfx/kxstitch 3.0.0: Program to create cross stitch patterns
 media-gfx/libbgcode 0.0.20260722-r1: Prusa Block & Binary G-code reader / writer / converter
@@ -14862,7 +14862,7 @@ net-dns/openresolv 3.17.4: A framework for managing DNS information
 net-dns/pdns 5.1.7: The PowerDNS Daemon
 net-dns/pdns-recursor 5.4.9: The PowerDNS Recursor
 net-dns/pdnsd 1.2.9a-r2: Proxy DNS server with permanent caching
-net-dns/pihole 6.6: A black hole for Internet advertisements
+net-dns/pihole 6.6-r1: A black hole for Internet advertisements
 net-dns/pihole-ftl 6.9-r1: The Pi-hole FTL engine
 net-dns/pihole-web 6.6.1: Pi-hole Dashboard for stats and more
 net-dns/rbldnsd 0.998b-r4: DNS server designed to serve blacklist zones
