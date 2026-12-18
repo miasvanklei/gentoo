@@ -1532,7 +1532,7 @@ app-crypt/princeprocessor 0.22-r1: Standalone password candidate generator using
 app-crypt/qca 2.3.12 9999: Qt Cryptographic Architecture (QCA)
 app-crypt/quickcrypt 0.9.2b-r1: gives you a quick MD5 Password from any string
 app-crypt/rainbowcrack 1.8: Hash cracker that precomputes plaintext - ciphertext pairs in advance
-app-crypt/rhash 1.4.6-r1: Console utility and library for computing and verifying file hash sums
+app-crypt/rhash 1.4.6-r1 1.4.7: Console utility and library for computing and verifying file hash sums
 app-crypt/rotix 0.83-r3: Rotix allows you to generate rotational obfuscations
 app-crypt/rpm-sequoia 1.10.0 1.10.2: Implementation of the RPM PGP interface using Sequoia
 app-crypt/sbctl 0.15.4 0.16 0.18: Secure Boot key manager
@@ -8935,6 +8935,7 @@ dev-python/mando 0.8.2: Create Python CLI apps with little to no effort at all!
 dev-python/manuel 1.13.0: Lets you mix and match traditional doctests with custom test syntax
 dev-python/mapbox-earcut 2.1.0: Python bindings to the mapbox earcut C++ library
 dev-python/mapbox-vector-tile 2.2.0 2.3.0: Mapbox Vector Tile encoding and decoding
+dev-python/marisa-trie 1.4.2: Static memory-efficient Trie-like structures for Python
 dev-python/markdown 3.11.2 3.11.3 3.11.4: Python implementation of the markdown markup language
 dev-python/markdown-include 0.8.1: Python-Markdown extension providing LaTeX-style 'include' function
 dev-python/markdown-it-py 4.3.0 4.4.0: Python port of markdown-it, Markdown parser
@@ -9019,6 +9020,7 @@ dev-python/netifaces 0.11.0-r2: Portable network interface information
 dev-python/netlink 0.1: Pure-Python client for the Linux NetLink interface
 dev-python/networkx 3.7: Python tools to manipulate graphs and complex networks
 dev-python/nextinspace 3.0.1 9999: A command-line tool for seeing the latest in space
+dev-python/ngram 4.0.3: Python Set subclass that supports searching by ngram similarity
 dev-python/nh3 0.3.7 0.3.8: Ammonia HTML sanitizer Python binding
 dev-python/niche-elf 0.3.7 9999: Library that optimizes some niche operations used by debugger extensions
 dev-python/nnpy 1.4.2-r1: cffi-based Python bindings for nanomsg
@@ -9579,6 +9581,7 @@ dev-python/rtslib-fb 2.1.76 2.2.4-r1: A Python object API for managing the Linux
 dev-python/ruamel-yaml 0.19.1: YAML parser/emitter that supports roundtrip comment preservation
 dev-python/ruamel-yaml-clib 0.2.15: C-based reader/scanner and emitter for dev-python/ruamel-yaml
 dev-python/ruamel-yaml-clibz 0.3.7: C-based reader/scanner and emitter for dev-python/ruamel-yaml
+dev-python/rustworkx 0.18.1: A high performance Python graph library implemented in Rust
 dev-python/s3transfer 0.19.2 0.19.3 0.19.4: An Amazon S3 Transfer Manager
 dev-python/sabctools 9.6.3 9.7.2 9.7.3: Module providing raw yEnc encoding/decoding for SABnzbd
 dev-python/sarge 0.1.8: Wrapper for subprocess which provides command pipeline functionality
@@ -15254,7 +15257,7 @@ net-mail/pop-before-smtp 1.42: Simple daemon to control email relay based on suc
 net-mail/pop2imap 1.21: Synchronize mailboxes between a pop and an imap servers
 net-mail/popa3d 1.0.2-r2: A security oriented POP3 server
 net-mail/poppassd_ceti 1.8.9: Password change daemon with PAM support
-net-mail/postfix-logwatch 1.40.07: A log analyzer for postfix
+net-mail/postfix-logwatch 1.40.07 1.40.08: A log analyzer for postfix
 net-mail/public-inbox 1.9.0_p20240422 1.9.0_p20250930 1.9.0_p20250930-r1 2.1.0 9999: An archives-first approach to mailing lists
 net-mail/qlogtools 3.1-r1: Qmail Log processing tools
 net-mail/qmail-autoresponder 2.0-r1: Rate-limited autoresponder for qmail
@@ -16586,7 +16589,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.23: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.24: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1 1.23.2: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
