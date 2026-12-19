@@ -12775,7 +12775,7 @@ mail-client/geary 46.0-r1 46.0-r2 51.0: A lightweight, easy-to-use, feature-rich
 mail-client/hap 3.7-r1: A terminal mail notification program (replacement for biff)
 mail-client/mailx 8.1.2.20220412: The $ mail program, which is used to send mail via shell scripts
 mail-client/mailx-support 20060102-r3: Provides lockspool utility
-mail-client/mutt 2.3.2 2.4.1 2.4.3: A small but very powerful text-based mail client
+mail-client/mutt 2.3.2 2.4.3 2.5.0: A small but very powerful text-based mail client
 mail-client/mutt-wizard 3.3.1 9999: A system for automatically configuring neomutt and isync
 mail-client/neomutt 20260616-r1 99999999: A small but very powerful text-based mail client
 mail-client/roundcube 1.6.19 1.6.21 1.6.22 1.7.6 1.7.7 9999: Browser-based multilingual IMAP client with an application-like user interface
@@ -13489,7 +13489,7 @@ media-libs/libexif 0.6.26: Library for parsing, editing, and saving EXIF data
 media-libs/libfame 0.9.1-r4: MPEG-1 and MPEG-4 video encoding library
 media-libs/libffado 2.4.9-r1 2.5.0_p5: Driver for IEEE1394 (Firewire) audio interfaces
 media-libs/libfishsound 1.0.1 1.0.1-r1: Simple programming interface to decode and encode audio with vorbis or speex
-media-libs/libfpx 1.3.1_p10-r1: Library for manipulating FlashPIX images
+media-libs/libfpx 1.3.1_p10-r1 1.3.2_p1: Library for manipulating FlashPIX images
 media-libs/libfreeaptx 0.1.1-r1 9999: Reverse-engineered aptX and aptX HD library (fork of libopenaptx)
 media-libs/libfreehand 0.1.4 9999: Library for import of FreeHand drawings
 media-libs/libggi 2.2.2-r2: Provides an opaque interface to the display's acceleration function
@@ -16581,7 +16581,7 @@ sci-ml/fastdownload 0.0.6-r1: Easily download, verify, and extract archives
 sci-ml/fastprogress 1.0.5 1.1.6: Simple and flexible progress bar for Jupyter Notebook and console
 sci-ml/foxi 2021.05.27: ONNXIFI with Facebook Extension
 sci-ml/gemmlowp 2021.12.20: Low-precision matrix multiplication
-sci-ml/ggml 1.0.0 1.1.1 1.2.0 1.3.0: Tensor library for machine learning
+sci-ml/ggml 1.0.0 1.1.1 1.2.0 1.3.0-r1: Tensor library for machine learning
 sci-ml/gloo 2023.12.03 2025.06.04-r2 2025.12.02-r1 2026.06.10: library of floating-point neural network inference operators
 sci-ml/hf_xet 1.2.0 1.5.2: xet client tech, used in huggingface_hub
 sci-ml/huggingface_hub 1.3.7-r1 1.26.1 1.31.0 2.1.1 2.4.0: a client library to interact with the Hugging Face Hub
@@ -16589,7 +16589,7 @@ sci-ml/ideep 3.10.2 3.12: Intel Optimization for Chainer
 sci-ml/jiwer 3.0.3-r1 3.0.5 3.1.0: Evaluate an automatic speech recognition system
 sci-ml/kernels 0.19.1: Build compute kernels and load them from the Hub
 sci-ml/kineto 0.4.0_p20260323 0.4.0_p20260603 0.4.0_p20260805-r1: part of the PyTorch Profiler
-sci-ml/ollama 0.40.24: Get up and running with Llama 3, Mistral, Gemma, and other language models
+sci-ml/ollama 0.40.24-r1: Get up and running with Llama 3, Mistral, Gemma, and other language models
 sci-ml/oneDNN 3.10.2 3.11.2 3.12: oneAPI Deep Neural Network Library
 sci-ml/onnx 1.18.0-r1 1.20.1 1.23.2: Open Neural Network Exchange (ONNX)
 sci-ml/pytorch 2.12.0 2.13.0-r3 2.14.1 2.15.0: Tensors and Dynamic neural networks in Python with strong GPU acceleration
@@ -18026,7 +18026,7 @@ sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.195 6.1.9999 6.6.165 6.6.9999 6.12.122 6.12.9999 6.18.68 6.18.9999 7.3.9: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.195 6.6.165 6.12.122 6.18.68 7.3.9: Full sources for the Linux kernel
+sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.69 7.3.10: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.6: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
