@@ -3,10 +3,11 @@
 
 EAPI=8
 
+TS_BINDINGS=( python )
 inherit tree-sitter-grammar
 
-DESCRIPTION="Scala grammar for Tree-sitter"
-HOMEPAGE="https://github.com/tree-sitter/tree-sitter-scala"
+DESCRIPTION="C# grammar for Tree-sitter"
+HOMEPAGE="https://github.com/tree-sitter/tree-sitter-c-sharp"
 
 LICENSE="MIT"
 SLOT="0"
