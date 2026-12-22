@@ -1833,8 +1833,8 @@ app-editors/ersatz-emacs 20060515-r1: A very minimal imitation of the famous GNU
 app-editors/fe 2.0-r1: A small and easy to use folding editor
 app-editors/featherpad 1.6.4 9999: Lightweight Qt6 Plain-Text Editor for Linux
 app-editors/focuswriter 1.8.10: Fullscreen and distraction-free word processor
-app-editors/gedit 48.1 48.2 49.0-r1: A text editor for the GNOME desktop
-app-editors/gedit-plugins 48.1 48.2 49.0 49.0-r1: Collection of extra plugins for the gedit Text Editor
+app-editors/gedit 49.0-r1 51.1: A text editor for the GNOME desktop
+app-editors/gedit-plugins 49.0-r1: Collection of extra plugins for the gedit Text Editor
 app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
 app-editors/gnome-text-editor 50.1 51.0: A simple text editor for the GNOME desktop
@@ -3155,7 +3155,7 @@ app-portage/tatt 0.11-r1 0.12 9999: Arch testing tool
 app-portage/time64-prep 1: A tool to prepare for (comparatively) safe time64 transition
 app-portage/ufed 0.96 9999: Gentoo Linux USE flags editor
 app-portage/unsymlink-lib 20: Convert your system to SYMLINK_LIB=no
-app-shells/atuin 18.16.1 18.23.0 18.24.5 18.25.1: Shell history manager supporting encrypted synchronisation
+app-shells/atuin 18.16.1 18.23.0 18.24.5 18.25.1 18.29.0: Shell history manager supporting encrypted synchronisation
 app-shells/autojump 22.5.3-r4: change directory command that learns
 app-shells/bash 2.05b_p13 3.0_p22 3.1_p23 3.2_p57 4.0_p44 4.1_p17 4.2_p53 4.3_p48-r2 4.4_p23-r2 5.0_p18-r3 5.1_p16-r14 5.2_p37-r5 5.3_p9 5.3_p9-r1 5.3_p9-r2 5.3_p12 5.3_p15 5.3_p20 5.3_p20-r1 5.4_alpha_pre20251202-r1 9999: The standard GNU Bourne again shell
 app-shells/bash-completion 2.16.0-r3 2.17.0 2.18.0 2.19.0 9999: Programmable Completion for bash
@@ -3309,7 +3309,7 @@ app-text/groonga-normalizer-mysql 1.1.1-r1: Groonga plugin that provides MySQL c
 app-text/grutatxt 2.200.0: A converter from plain text to HTML and other markup languages
 app-text/gspell 1.14.5 1.14.6: Spell check library for GTK+ applications
 app-text/gtkspell 2.0.16-r2 3.0.10-r1: Spell checking widget for GTK
-app-text/gtranslator 48.0 51.0: GNOME Translation Editor
+app-text/gtranslator 51.0: GNOME Translation Editor
 app-text/gv 3.7.4: Viewer for PostScript and PDF documents using Ghostscript
 app-text/halibut 1.3-r1: yet another free document preparation system
 app-text/hd2u 1.0.3: Dos2Unix like text file converter
@@ -6061,7 +6061,7 @@ dev-libs/tree-sitter-rust 0.23.0 0.23.2 0.24.0 0.24.2: Rust grammar for Tree-sit
 dev-libs/tree-sitter-scala 0.23.0 0.23.2 0.23.4 0.24.0 0.26.0 0.26.2-r1: Scala grammar for Tree-sitter
 dev-libs/tree-sitter-tsq 0.19.0: Tree-sitter query language grammar for Tree-sitter
 dev-libs/tree-sitter-tsx 0.23.0 0.23.2: TSX grammar for Tree-sitter
-dev-libs/tree-sitter-typescript 0.23.0 0.23.2: TypeScript grammar for Tree-sitter
+dev-libs/tree-sitter-typescript 0.23.0 0.23.2 0.23.2-r1: TypeScript grammar for Tree-sitter
 dev-libs/tree-sitter-unison 2.1.3: Unison programming language grammar for Tree-sitter
 dev-libs/tree-sitter-vim 0.4.0 0.5.0 0.6.0 0.7.0 0.8.1: Vimscript grammar for Tree-sitter
 dev-libs/tree-sitter-vimdoc 3.0.0 3.0.1 4.0.0 4.1.0: Vimdoc grammar for Tree-sitter
@@ -12134,19 +12134,19 @@ gnome-extra/evolution-data-server 3.60.2 3.62.1 3.62.2: Evolution groupware back
 gnome-extra/evolution-ews 3.60.2-r1 3.62.1 3.62.2: Evolution module for connecting to Microsoft Exchange Web Services
 gnome-extra/gnome-boxes 50.0 50.2: Simple GNOME application to access remote or virtual systems
 gnome-extra/gnome-browser-connector 42.1-r1: OS-native connector counterpart for GNOME Shell browser extension
-gnome-extra/gnome-calculator 49.2-r1 50.0: A calculator application for GNOME
-gnome-extra/gnome-calendar 49.1 50.0: Manage your calendars with simple and modern interface
-gnome-extra/gnome-characters 49.1 50.0: Unicode character map viewer and library
-gnome-extra/gnome-clocks 49.0 50.0: Clocks application for GNOME
+gnome-extra/gnome-calculator 49.2-r1 50.0 51.1: A calculator application for GNOME
+gnome-extra/gnome-calendar 49.1 50.0 51.0: Manage your calendars with simple and modern interface
+gnome-extra/gnome-characters 50.0 51.0: Unicode character map viewer and library
+gnome-extra/gnome-clocks 49.0 50.0 51.0: Clocks application for GNOME
 gnome-extra/gnome-color-manager 3.36.2-r1: GNOME color profile tools
 gnome-extra/gnome-commander 1.18.4 1.18.6 2.0.3: A graphical, full featured, twin-panel file manager
-gnome-extra/gnome-contacts 49.0-r2 50.0: GNOME contact management application
+gnome-extra/gnome-contacts 49.0-r2 50.0 51.0: GNOME contact management application
 gnome-extra/gnome-directory-thumbnailer 0.1.11-r1: Thumbnail generator for directories
 gnome-extra/gnome-firmware 49.0: Install firmware on devices
 gnome-extra/gnome-getting-started-docs 3.38.1: Help a new user get started in GNOME
 gnome-extra/gnome-logs 49.0 50.0: Log viewer for the systemd journal
 gnome-extra/gnome-network-displays 0.97.0-r1 0.98.0 0.99.0: Stream the desktop to Wi-Fi Display capable devices
-gnome-extra/gnome-power-manager 43.0: GNOME power statistics
+gnome-extra/gnome-power-manager 43.0 50.0: GNOME power statistics
 gnome-extra/gnome-shell-extension-alphabetical-grid 44.0 46.0: Restore the alphabetical ordering of the app grid
 gnome-extra/gnome-shell-extension-appindicator 64 65 66: Support legacy, AppIndicators and KStatusNotifierItems in Gnome
 gnome-extra/gnome-shell-extension-applications-overview-tooltip 24 24-r1: Show tooltip with full name and description
@@ -12162,9 +12162,9 @@ gnome-extra/gnome-shell-extension-weather-oclock 50.4 50.5 51.0: Display the cur
 gnome-extra/gnome-shell-extensions 48.3 50.4: JavaScript extensions for GNOME Shell
 gnome-extra/gnome-shell-frippery 49.1 50.0: Unofficial extension pack providing GNOME 2-like features
 gnome-extra/gnome-software 49.4 50.4: Gnome install & update software
-gnome-extra/gnome-system-monitor 49.1 50.0: The Gnome System Monitor
+gnome-extra/gnome-system-monitor 50.0 51.1: The Gnome System Monitor
 gnome-extra/gnome-tweaks 46.1-r1 49.0: Customize advanced GNOME options
-gnome-extra/gnome-user-docs 50.5 50.7: GNOME end user documentation
+gnome-extra/gnome-user-docs 50.5 50.7 51.2: GNOME end user documentation
 gnome-extra/gnome-user-share 47.2 48.2 48.3 48.3-r1: Personal file sharing for the GNOME desktop
 gnome-extra/gnome-weather 48.0 49.0 50.0: A weather application for GNOME
 gnome-extra/gucharmap 17.0.2 18.0.0: Unicode character map viewer and library
@@ -12181,7 +12181,7 @@ gnome-extra/office-runner 1.0.3: Lighthearted tool to temporarily inhibit GNOME'
 gnome-extra/pch-session 49.1 50.0 50.1: Unofficial gnome based session with different default settings and extensions
 gnome-extra/polkit-gnome 0.105-r2 0.105-r3: D-Bus session bus service that is used to bring up authentication dialogs
 gnome-extra/sushi 46.0 50.0: A quick previewer for Nautilus, the GNOME file manager
-gnome-extra/tecla 49.0 50.0: Tecla is a keyboard layout viewer
+gnome-extra/tecla 50.0 51.0: Tecla is a keyboard layout viewer
 gnome-extra/xenity 3.44.6: Tool to display dialogs from the commandline and shell scripts
 gnome-extra/yelp 49.1 49.2: Help browser for GNOME
 gnome-extra/yelp-xsl 42.4 49.0: XSL stylesheets for yelp
@@ -12238,7 +12238,7 @@ gnustep-libs/renaissance 0.9.0-r2: GNUstep Renaissance allows to describe user i
 gnustep-libs/sope 5.12.7 5.12.8: A set of frameworks forming a complete Web application server environment
 gnustep-libs/sqlclient 1.9.0: GNUstep lightweight database abstraction layer
 gui-apps/deskflow 1.26.0 1.27.0-r1 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
-gui-apps/gnome-console 49.2 50.0: A simple user-friendly terminal emulator for the GNOME desktop
+gui-apps/gnome-console 49.2 50.0 51.0: A simple user-friendly terminal emulator for the GNOME desktop
 gui-apps/grim 1.5.0 9999: Grab images from a Wayland compositor
 gui-apps/gtkgreet 0.8 9999: gtk based greeter for greetd
 gui-apps/kanshi 1.9.0: dynamic display configuration (autorandr for wayland)
@@ -12287,10 +12287,10 @@ gui-libs/gtksourceview 5.20.0 5.22.1: A text widget implementing syntax highligh
 gui-libs/kddockwidgets 2.4.1 2.5.1: KDAB's Dock Widget Framework for Qt
 gui-libs/libadwaita 1.8.7 1.9.3 1.9.4: Building blocks for modern GNOME applications
 gui-libs/libdecor 0.2.5 9999: A client-side decorations library for Wayland clients
-gui-libs/libgedit-amtk 5.9.0 5.9.2 5.10.0: Actions, Menus and Toolbars Kit for GTK applications
-gui-libs/libgedit-gfls 0.2.1 0.3.1 0.4.1: A module dedicated to file loading and saving
-gui-libs/libgedit-gtksourceview 299.5.0 299.7.0: Gedit Technology - Source code editing widget
-gui-libs/libgedit-tepl 6.12.0-r1 6.13.0 6.14.0: GtkSourceView-based text editors and IDE helper library
+gui-libs/libgedit-amtk 5.10.0 5.11.0: Actions, Menus and Toolbars Kit for GTK applications
+gui-libs/libgedit-gfls 0.4.1 0.5.1: A module dedicated to file loading and saving
+gui-libs/libgedit-gtksourceview 299.7.0 299.8.0: Gedit Technology - Source code editing widget
+gui-libs/libgedit-tepl 6.14.0 6.15.0: GtkSourceView-based text editors and IDE helper library
 gui-libs/libhandy 1.8.3: Building blocks for modern adaptive GNOME apps
 gui-libs/libpanel 1.10.2 1.10.3 1.10.4: A dock/panel library for GTK 4
 gui-libs/libsfdo 0.1.4: Collection of libraries which implement some freedesktop.org specifications
@@ -14394,7 +14394,7 @@ media-sound/whipper 0.10.0-r4: A Python CD-DA ripper preferring accuracy over sp
 media-sound/wildmidi 0.4.6 0.5.0: MIDI processing library and player using the GUS patch set
 media-sound/wiremix 0.7.0 0.10.0-r1 0.11.0: A TUI mixer for PipeWire
 media-sound/wmsound-data 1.0.0: A bunch of sounds for WindowMaker Sound Server
-media-sound/xfmpc 0.3.2 0.4.0: Music Player Daemon (MPD) client for the Xfce desktop environment
+media-sound/xfmpc 0.3.2 0.4.0 0.4.1: Music Player Daemon (MPD) client for the Xfce desktop environment
 media-sound/xineadump 0.1-r2: Utility for Xine decoding support in transKode
 media-sound/xmms2 0.9.7: X(cross)platform Music Multiplexing System, next generation of the XMMS player
 media-sound/xwax 1.9: Digital vinyl emulation software
@@ -17920,7 +17920,7 @@ sys-fs/fatcat 1.1.1-r2: FAT filesystems explore, extract, repair, and forensic t
 sys-fs/fatresize 1.1.0: Resize FAT partitions using libparted
 sys-fs/fatsort 1.7.1: Sorts files on FAT16/32 partitions, ideal for basic audio players
 sys-fs/fragview 0.1.1-r1 0.1.2 9999: Disk fragmentation visualizer based on FIEMAP and FIBMAP ioctls
-sys-fs/fscrypt 0.3.4 0.3.6: Tool for managing Linux filesystem encryption
+sys-fs/fscrypt 0.3.4 0.3.6 0.3.7: Tool for managing Linux filesystem encryption
 sys-fs/fswatch 1.18.0 1.18.3: cross-platform file change monitor with multiple backends
 sys-fs/fuse 2.9.9-r2 3.18.2 3.18.3: An interface for filesystems implemented in userspace
 sys-fs/fuse-common 3.10.4-r3 3.10.4-r4: Common files for multiple slots of sys-fs/fuse
@@ -17993,7 +17993,7 @@ sys-fs/udisks 2.11.2 2.12.0 2.12.1: Daemon providing interfaces to work with sto
 sys-fs/unionfs-fuse 3.8 9999: Self-syncing tree-merging file system based on FUSE
 sys-fs/vhba 20260313: Virtual (SCSI) Host Bus Adapter kernel module for the CDEmu suite
 sys-fs/vzquota 3.1: OpenVZ VPS disk quota utility
-sys-fs/xcp 0.24.8-r1: A 'cp' alternative with user-friendly feedback and performance optimisations
+sys-fs/xcp 0.24.8-r1 0.24.9: A 'cp' alternative with user-friendly feedback and performance optimisations
 sys-fs/xfsdump 3.1.12 3.2.0 3.3.0: XFS dump/restore utilities
 sys-fs/xfsprogs 7.0.1 7.2.0 7.2.1 7.2.1-r1 7.3.0: XFS filesystem utilities
 sys-fs/xwmfs 0.92: FUSE-based X11 Window-Manager file system
@@ -18913,7 +18913,7 @@ x11-misc/read-edid 3.0.2-r2: Program that can get information from a PnP monitor
 x11-misc/redshift 1.12-r13 1.12-r14 1.12-r15: A screen color temperature adjusting software
 x11-misc/rendercheck 1.6 9999: Tests for compliance with X RENDER extension
 x11-misc/revelation 0.5.5: A password manager for GNOME
-x11-misc/rofi 1.7.9.1 2.0.0 9999: A window switcher, run dialog and dmenu replacement
+x11-misc/rofi 1.7.9.1 2.0.0 2.1.2 9999: A window switcher, run dialog and dmenu replacement
 x11-misc/rofi-calc 2.5.0 2.5.1: Do live calculations in rofi!
 x11-misc/rofi-file-browser-extended 1.3.1-r2: A file browser for rofi
 x11-misc/rss-glx 0.9.1-r4: Really Slick OpenGL Screensavers for XScreenSaver
@@ -19416,15 +19416,15 @@ xfce-extra/thunar-media-tags-plugin 0.6.0: Adds special features for media files
 xfce-extra/thunar-shares-plugin 0.5.0: Thunar plugin to share files using Samba
 xfce-extra/thunar-vcs-plugin 0.4.0: Adds Subversion and GIT actions to the context menu of thunar
 xfce-extra/xfce4-alsa-plugin 0.4.0: Simple ALSA volume control for xfce4-panel
-xfce-extra/xfce4-battery-plugin 1.2.0: A battery monitor panel plugin for the Xfce desktop environment
-xfce-extra/xfce4-calculator-plugin 0.8.0: A calculator plugin for the Xfce4 panel
-xfce-extra/xfce4-clipman-plugin 1.7.0: A clipboard manager plug-in for the Xfce panel
-xfce-extra/xfce4-cpufreq-plugin 1.3.0: A panel plugin for showing information about cpufreq settings
-xfce-extra/xfce4-cpugraph-plugin 1.3.0: A system load plug-in for the Xfce panel
+xfce-extra/xfce4-battery-plugin 1.2.0 1.2.1: A battery monitor panel plugin for the Xfce desktop environment
+xfce-extra/xfce4-calculator-plugin 0.8.0 0.8.1: A calculator plugin for the Xfce4 panel
+xfce-extra/xfce4-clipman-plugin 1.7.0 1.7.1: A clipboard manager plug-in for the Xfce panel
+xfce-extra/xfce4-cpufreq-plugin 1.3.0 1.3.1: A panel plugin for showing information about cpufreq settings
+xfce-extra/xfce4-cpugraph-plugin 1.3.0 1.3.1: A system load plug-in for the Xfce panel
 xfce-extra/xfce4-datetime-plugin 0.8.3: A panel plug-in with date, time and embedded calendar
 xfce-extra/xfce4-dict 0.8.10: A dict.org querying application and panel plug-in for the Xfce desktop
-xfce-extra/xfce4-diskperf-plugin 2.8.0: A panel plug-in for disk usage and performance statistics
-xfce-extra/xfce4-docklike-plugin 0.5.1: A modern, minimalist docklike taskbar for Xfce
+xfce-extra/xfce4-diskperf-plugin 2.8.0 2.8.1: A panel plug-in for disk usage and performance statistics
+xfce-extra/xfce4-docklike-plugin 0.5.1 0.5.2: A modern, minimalist docklike taskbar for Xfce
 xfce-extra/xfce4-eyes-plugin 4.7.0: A panel plug-in which adds classic eyes to your every step
 xfce-extra/xfce4-fsguard-plugin 1.2.0: A filesystem guard plug-in for the Xfce panel
 xfce-extra/xfce4-generic-slider 1.1.0: A visual slider widget to control user-configurable variables
