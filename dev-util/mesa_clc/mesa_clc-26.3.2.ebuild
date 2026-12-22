@@ -3,7 +3,7 @@
 
 EAPI=8
 
-LLVM_COMPAT=( {18..22} )
+LLVM_COMPAT=( {18..23} )
 PYTHON_COMPAT=( python3_{12..15} )
 MESON_MIN_VER="1.4.0"
 
