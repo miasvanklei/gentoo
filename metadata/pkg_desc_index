@@ -3030,7 +3030,7 @@ app-mobilephone/gammu 1.45.1 1.45.2 1.45.3: A tool to handle your cellular phone
 app-mobilephone/gnokii 0.6.31-r5: User space driver and tools for use with mobile phones
 app-mobilephone/heimdall 2.2.2: Tool suite used to flash firmware onto Samsung devices
 app-mobilephone/scmxx 0.9.0-r1: Exchange data with Siemens phones
-app-mobilephone/scrcpy 4.1 5.0.1: Display and control your Android device
+app-mobilephone/scrcpy 4.1 5.0.1 5.2: Display and control your Android device
 app-mobilephone/smstools 3.1.21-r2: Send and receive short messages through GSM modems
 app-mobilephone/sobexsrv 1.0.1-r3: Scripting/Secure OBEX Server (for BlueZ Linux)
 app-mobilephone/vmoconv 1.0-r1: A tool that converts Siemens phones VMO and VMI audio files to gsm and wav
@@ -3292,7 +3292,7 @@ app-text/enchant 1.6.1-r2 2.8.16 2.8.21 2.8.22: Spellchecker wrapping library
 app-text/enscript 1.6.6-r1 1.6.6-r2: Powerful text-to-postscript converter
 app-text/epspdf 0.6.5.1 0.6.5.2: GUI and command-line converter for [e]ps and pdf
 app-text/epstool 3.09: Creates or extracts preview images in EPS files, fixes bounding boxes
-app-text/evince 48.5 48.6: Simple document viewer for GNOME
+app-text/evince 48.5 48.6 48.7: Simple document viewer for GNOME
 app-text/expander 2.05-r3: Expander is a utility that acts as a filter for text editors
 app-text/extract_url 1.6.2: extracts URLs from correctly-encoded MIME email messages or plain text
 app-text/fblog 4.10.0-r1: Small command-line JSON Log viewer
@@ -9626,7 +9626,7 @@ dev-python/shapely 2.2.0: Geometric objects, predicates, and operations
 dev-python/shellingham 1.5.4: Tool to Detect Surrounding Shell
 dev-python/shtab 1.12.1 1.13.0 1.14.1 1.14.2: Automagic shell tab completion for Python CLI applications
 dev-python/signedjson 1.1.4: Signs JSON objects with ED25519 signatures
-dev-python/signxml 5.3.0 5.3.1 5.4.0 5.4.1 5.5.0 5.5.2 9999: Python XML Signature and XAdES library
+dev-python/signxml 5.3.0 5.3.1 5.4.0 5.4.1 5.5.0 5.5.2 5.6.1 9999: Python XML Signature and XAdES library
 dev-python/sigstore 4.5.1 4.6.0: A tool for signing Python package distributions
 dev-python/sigstore-models 0.0.6 0.0.7 0.0.8: Pydantic based models for Sigstore's protobuf specifications
 dev-python/sigstore-rekor-types 0.0.18: Python models for Rekor's API types
@@ -9798,6 +9798,7 @@ dev-python/trio-websocket 0.12.2: WebSocket client and server implementation for
 dev-python/trove-classifiers 2026.9.21.13: Canonical source for classifiers on PyPI (pypi.org)
 dev-python/trustme 1.2.1-r1 1.2.1-r2: #1 quality TLS certs while you wait, for the discerning tester
 dev-python/truststore 0.10.5: Verify certificates using native system trust stores
+dev-python/tsp-client 1.3.0: An IETF Time-Stamp Protocol (TSP) (RFC 3161) client
 dev-python/tubes 0.2.1: Flow control and backpressure for event-driven applications
 dev-python/tuf 7.0.1: A secure updater framework for Python
 dev-python/turbohtml 1.17.5: A fast, fully typed HTML toolkit for Python, powered by a C-accelerated core
@@ -11036,7 +11037,7 @@ dev-util/gnome-devel-docs 40.3: Documentation for developing for the GNOME deskt
 dev-util/gob 2.0.20-r1: Preprocessor for making GTK+ objects with inline C code
 dev-util/godcc 1.0: Full-fledged command-line interface to Compiler Explorer instances
 dev-util/goland 2024.3.5 2025.1.4 2025.2.5 2025.3.4 2026.1.1 2026.1.4 2026.1.5.1 2026.2.0.1 2026.2.5.1 2026.3.0.1: Golang IDE by JetBrains
-dev-util/google-perftools 2.15 2.16 2.17.2 2.19.2: Fast, multi-threaded malloc() and nifty performance analysis tools
+dev-util/google-perftools 2.15 2.19.2 2.19.3: Fast, multi-threaded malloc() and nifty performance analysis tools
 dev-util/gource 0.55: A software version control visualization tool
 dev-util/gperf 3.1-r2 3.2.1 3.3: A perfect hash function generator
 dev-util/gpp 2.28: A generic preprocessor
@@ -12119,7 +12120,7 @@ gnome-base/libglade 2.6.4-r5: Library to construct graphical interfaces at runti
 gnome-base/libgnomecanvas 2.30.3-r1: The Gnome 2 Canvas library
 gnome-base/libgnomekbd 3.28.1: Gnome keyboard configuration library
 gnome-base/libgtop 2.41.3 2.41.5: A library that provides top functionality to applications
-gnome-base/librsvg 2.40.21-r1 2.58.5-r1 2.62.3 2.62.4: Scalable Vector Graphics (SVG) rendering library
+gnome-base/librsvg 2.40.21-r1 2.58.5-r1 2.62.3 2.62.4 2.63.5: Scalable Vector Graphics (SVG) rendering library
 gnome-base/nautilus 49.6-r2 50.4-r1 50.5: Default file manager for the GNOME desktop
 gnome-extra/cinnamon 6.6.9 6.8.7: A fork of GNOME Shell with layout similar to GNOME 2
 gnome-extra/cinnamon-control-center 6.6.0 6.8.1: Cinnamons's main interface to configure various aspects of the desktop
@@ -12213,7 +12214,7 @@ gnustep-apps/preview 0.9-r1: Simple image viewer
 gnustep-apps/price 1.3.0-r1: Precision Raster Image Convolution Engine
 gnustep-apps/projectcenter 0.7.0: An IDE for GNUstep
 gnustep-apps/simpleagenda 0.47 0.50-r1 0.51: Simple calendar and agenda application
-gnustep-apps/sogo 5.12.7 5.12.8: Groupware server built around OpenGroupware.org and the SOPE application server
+gnustep-apps/sogo 5.12.8 5.12.14: Groupware server built around OpenGroupware.org and the SOPE application server
 gnustep-apps/systempreferences 1.2.1: System Preferences is a clone of Apple OS X' System Preferences
 gnustep-apps/talksoup 1.1: IRC client for GNUstep
 gnustep-apps/terminal 0.9.9-r1: A terminal emulator for GNUstep
@@ -12236,7 +12237,7 @@ gnustep-libs/netclasses 1.1.0-r1: Asynchronous networking library for GNUstep
 gnustep-libs/pantomime 1.4.0: Set of Objective-C classes that model a mail system
 gnustep-libs/performance 0.6.0: Help improve the performance of GNUstep applications
 gnustep-libs/renaissance 0.9.0-r2: GNUstep Renaissance allows to describe user interfaces XML files
-gnustep-libs/sope 5.12.7 5.12.8: A set of frameworks forming a complete Web application server environment
+gnustep-libs/sope 5.12.8 5.12.14: A set of frameworks forming a complete Web application server environment
 gnustep-libs/sqlclient 1.9.0: GNUstep lightweight database abstraction layer
 gui-apps/deskflow 1.26.0 1.27.0-r1 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
 gui-apps/gnome-console 49.2 50.0 51.0: A simple user-friendly terminal emulator for the GNOME desktop
@@ -12881,7 +12882,7 @@ mate-extra/mate-user-guide 1.28.0: User documentation for MATE Desktop
 mate-extra/mate-user-share 1.28.0-r2: Personal file sharing for the MATE desktop
 mate-extra/mate-utils 1.28.0-r1: Utilities for the MATE desktop
 media-fonts/Humor-Sans 1.0-r1: Sans-serif typeface in the style of xkcd
-media-fonts/adwaita-fonts 49.0 50.0: The typefaces for GNOME
+media-fonts/adwaita-fonts 50.0 51.0: The typefaces for GNOME
 media-fonts/ahem 1.0: Font to help test writers develop predictable tests
 media-fonts/alee-fonts 13-r1: Lee's Hangul truetype fonts
 media-fonts/alef 1: Hebrew open source multiscript font
@@ -12899,7 +12900,7 @@ media-fonts/artwiz-latin1 1.1: A set of improved Artwiz fonts with bold and full
 media-fonts/baekmuk-fonts 2.2-r2: Korean Baekmuk Font
 media-fonts/bdf2sfd 1.2.0: BDF to SFD converter, allowing to vectorize bitmap fonts
 media-fonts/bitstream-cyberbit 2.0-r2: Cyberbit Unicode (including CJK) font
-media-fonts/cantarell 0.303.1: Default fontset for GNOME Shell
+media-fonts/cantarell 0.303.1 0.311: Default fontset for GNOME Shell
 media-fonts/cardo 1.04: Unicode font for classicists, medievalists and linguists
 media-fonts/cascadia-code 2111.01 2404.23: A monospaced font developed for Windows Terminal
 media-fonts/cheapskatefonts 1.0: Dustismo's decorative font collection
@@ -13310,8 +13311,8 @@ media-gfx/tif22pnm 0.14-r1: tif22pnm and png22pnm command-line converters
 media-gfx/tintii 2.10.0-r3: Photo editor for selective color, saturation, and hue shift adjustments
 media-gfx/ttfautohint 1.8.4-r4: Application and libary for hinting TrueType fonts
 media-gfx/ttygif 1.6.0: Convert terminal recordings to animated gifs
-media-gfx/tuxpaint 0.9.31-r2 0.9.35 0.9.35-r1: Drawing program designed for young children
-media-gfx/tuxpaint-stamps 20230402 20241025: Set of 'Rubber Stamp' images which can be used within Tux Paint
+media-gfx/tuxpaint 0.9.31-r2 0.9.35 0.9.35-r1 0.9.35-r2: Drawing program designed for young children
+media-gfx/tuxpaint-stamps 20230402 20241025 20250526: Set of 'Rubber Stamp' images which can be used within Tux Paint
 media-gfx/ueberzug 18.3.2: Command line util to draw images on terminals by using child windows
 media-gfx/ueberzugpp 2.9.10 2.9.11: Drop in replacement for ueberzug written in C++
 media-gfx/valentina 1.0.5 1.1.1: Cloth patternmaking software
@@ -13406,7 +13407,7 @@ media-libs/glfw 3.3.8 3.3.9 3.4: Portable OpenGL FrameWork
 media-libs/glm 1.0.3: OpenGL Mathematics
 media-libs/glpng 1.47: OpenGL PNG image library
 media-libs/glu 9.0.3 9999: The OpenGL Utility Library
-media-libs/glycin 2.1.1-r1 2.1.5: Sandboxed and extendable image loading library
+media-libs/glycin 2.1.5 2.2.6: Sandboxed and extendable image loading library
 media-libs/glycin-loaders 1.2.4-r1 2.2.4 2.2.6: Loaders for glycin clients (glycin crate or libglycin)
 media-libs/glyr 1.0.10-r1: Music related metadata searchengine, both with commandline interface and C API
 media-libs/gmmlib 22.10.0 22.10.1 22.10.2 22.11.0 9999: Intel Graphics Memory Management Library
@@ -13588,7 +13589,7 @@ media-libs/libsdl2 2.30.7-r1 2.30.11 2.32.0 2.32.2 2.32.4 2.32.6 2.32.8 2.32.10 
 media-libs/libsdl3 3.4.18 3.4.20 3.4.22: Simple Direct Media Layer
 media-libs/libsfml 2.6.2 3.0.1 3.1.0-r1: Simple and Fast Multimedia Library (SFML)
 media-libs/libshout 2.4.6-r1 2.4.6-r2: library for connecting and sending data to icecast servers
-media-libs/libshumate 1.6.3 1.6.4: Shumate is a GTK toolkit providing widgets for embedded maps
+media-libs/libshumate 1.6.3 1.6.4 1.7.1: Shumate is a GTK toolkit providing widgets for embedded maps
 media-libs/libsidplay 1.36.59-r3 2.1.1-r7: C64 SID player library
 media-libs/libsidplayfp 2.11.0 2.14.0 3.0.0 3.0.2: Library for the sidplay2 fork with resid-fp
 media-libs/libsixel 1.10.5: A lightweight, fast implementation of DEC SIXEL graphics codec
@@ -13755,7 +13756,7 @@ media-libs/vulkan-layers 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Vulkan Va
 media-libs/vulkan-loader 1.4.350.0 1.4.357.0 1.4.363.0 1.4.370.0 9999: Vulkan Installable Client Driver (ICD) Loader
 media-libs/waffle 1.8.3 9999: Library that allows selection of GL API and of window system at runtime
 media-libs/webrtc-audio-processing 0.3.1-r1 1.3-r3 1.3-r4 1.3-r5 2.1: AudioProcessing library from the webrtc.org codebase
-media-libs/woff2 1.0.2-r7: Encode/decode WOFF2 font format
+media-libs/woff2 1.0.2-r7 1.0.3: Encode/decode WOFF2 font format
 media-libs/wxsvg 1.5.24-r1: C++ library to create, manipulate and render SVG files
 media-libs/x264 0.0.20240513 0.0.20240513-r1 9999: Free library for encoding X264/AVC streams
 media-libs/x265 4.1 4.3 9999: Library for encoding video streams into the H.265/HEVC format
@@ -14221,7 +14222,7 @@ media-sound/meterbridge 0.9.3: Software meterbridge for the UNIX based JACK audi
 media-sound/mhwaveedit 1.4.24-r1: GTK+ Sound file editor (wav, and a few others.)
 media-sound/mikmod 3.2.8-r1 3.2.9: Console MOD-Player based on libmikmod
 media-sound/milkytracker 1.05.01-r1 1.05.01-r2: FastTracker 2 inspired music tracker
-media-sound/mixxx 2.5.4 2.5.6 9999: Advanced Digital DJ tool based on Qt
+media-sound/mixxx 2.5.6 2.5.7 2.6.1 9999: Advanced Digital DJ tool based on Qt
 media-sound/mmix 0.3-r1: Soundcard mixer for the OSS driver
 media-sound/moc 2.6_alpha3-r8: Music On Console - ncurses interface for playing audio files
 media-sound/modplugtools 0.5.3: libmodplug based module players modplug123 and modplugplay
@@ -18012,7 +18013,7 @@ sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic
 sys-kernel/gentoo-kernel 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.69 6.18.70 7.3.9 7.3.10: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.70 7.3.9 7.3.10 7.4.0: Full sources including the Gentoo patchset for the 7.4 kernel tree
+sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.122 6.12.123 6.18.68 6.18.70 6.18.71 7.3.9 7.3.10 7.3.11 7.4.0: Full sources including the Gentoo patchset for the 7.4 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6 7.4_rc7: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
@@ -18035,7 +18036,7 @@ sys-kernel/scx-loader 1.1.0 1.1.1 1.1.2 1.1.3-r1 1.2.0: DBUS on-demand loader of
 sys-kernel/udev-hid-bpf 2.2.0_p20251121 2.3.0_p20260703: Automatic HID-BPF loader based on udev events for device workarounds
 sys-kernel/ugrd 1.27.2 1.28.2 1.29.0-r1 1.31.2 2.0.2 2.2.0 9999: Python based POSIX initramfs generator with TOML definitions
 sys-kernel/vanilla-kernel 6.1.195 6.1.196 6.1.9999 6.6.165 6.6.166 6.6.9999 6.12.122 6.12.123 6.12.9999 6.18.68 6.18.69 6.18.70 6.18.9999 7.3.9 7.3.10: Linux kernel built from vanilla upstream sources
-sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.70 7.3.10 7.4.0: Full sources for the Linux kernel
+sys-kernel/vanilla-sources 6.1.196 6.6.166 6.12.123 6.18.71 7.3.11 7.4.0: Full sources for the Linux kernel
 sys-kernel/virtme-ng 1.41 1.42: Quickly build and run kernels inside a virtualized snapshot of your live system
 sys-kernel/zen-sources 7.3.10: The Zen Kernel Live Sources
 sys-libs/argp-standalone 1.5.0: Standalone argp library for use with musl
@@ -19426,14 +19427,14 @@ xfce-extra/xfce4-datetime-plugin 0.8.3: A panel plug-in with date, time and embe
 xfce-extra/xfce4-dict 0.8.10: A dict.org querying application and panel plug-in for the Xfce desktop
 xfce-extra/xfce4-diskperf-plugin 2.8.0 2.8.1: A panel plug-in for disk usage and performance statistics
 xfce-extra/xfce4-docklike-plugin 0.5.1 0.5.2: A modern, minimalist docklike taskbar for Xfce
-xfce-extra/xfce4-eyes-plugin 4.7.0: A panel plug-in which adds classic eyes to your every step
-xfce-extra/xfce4-fsguard-plugin 1.2.0: A filesystem guard plug-in for the Xfce panel
-xfce-extra/xfce4-generic-slider 1.1.0: A visual slider widget to control user-configurable variables
+xfce-extra/xfce4-eyes-plugin 4.7.0 4.7.1: A panel plug-in which adds classic eyes to your every step
+xfce-extra/xfce4-fsguard-plugin 1.2.0 1.2.1: A filesystem guard plug-in for the Xfce panel
+xfce-extra/xfce4-generic-slider 1.1.0 1.1.1: A visual slider widget to control user-configurable variables
 xfce-extra/xfce4-genmon-plugin 4.3.0: Cyclically spawned executable output on the panel
 xfce-extra/xfce4-hdaps 1.0.3-r1: Show the status of the IBM Hard Drive Active Protection System
-xfce-extra/xfce4-indicator-plugin 2.5.0: A panel plugin that uses indicator-applet to show new messages
+xfce-extra/xfce4-indicator-plugin 2.5.0 2.5.1: A panel plugin that uses indicator-applet to show new messages
 xfce-extra/xfce4-kbdleds-plugin 0.3.0: A panel plug-in to show state of Caps, Num and Scroll Lock keys
-xfce-extra/xfce4-mailwatch-plugin 1.4.0: An mail notification panel plug-in for the Xfce desktop environment
+xfce-extra/xfce4-mailwatch-plugin 1.4.0 1.4.1: An mail notification panel plug-in for the Xfce desktop environment
 xfce-extra/xfce4-mixer 4.20.0 4.20.1: A volume control application and panel plugin for Xfce
 xfce-extra/xfce4-mount-plugin 1.2.0: An mount plug-in for the Xfce panel
 xfce-extra/xfce4-mpc-plugin 0.6.0: Music Player Daemon (mpd) panel plugin
