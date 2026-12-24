@@ -3,6 +3,8 @@
 
 EAPI=9
 
+inherit libtool
+
 DESCRIPTION="Microsoft Works file word processor format import filter library"
 HOMEPAGE="https://sourceforge.net/p/libwps/wiki/Home/"
 SRC_URI="https://downloads.sourceforge.net/${PN}/${P}.tar.xz"
@@ -18,6 +20,12 @@ BDEPEND="
 	virtual/pkgconfig
 	doc? ( app-text/doxygen )
 "
+
+src_prepare() {
+    default
+
+    elibtoolize
+}
 
 src_configure() {
 	local myeconfargs=(
