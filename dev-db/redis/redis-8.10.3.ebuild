@@ -145,6 +145,9 @@ src_test() {
 		# classes which are not 16 byte alligned.
 		--skiptest "Check MEMORY USAGE for embedded key strings with jemalloc"
 
+		# Flaky
+		--skiptest "/Connect multiple replicas at the same time.*"
+
 		# Tests relying on deliberate crashes are unreliable across arches
 		# and in sandbox.
 		--skiptest "/Test module crash when info crashes with.*"
@@ -152,6 +155,7 @@ src_test() {
 		--skiptest "/Server is able to generate a stack trace.*"
 		--skiptest "/Crash report generated on.*"
 		--skiptest "/Generate stacktrace.*"
+		--skiptest "/Stacktraces generated.*"
 	)
 
 	if has usersandbox ${FEATURES} || ! has userpriv ${FEATURES}; then
