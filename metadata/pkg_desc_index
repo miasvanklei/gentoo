@@ -188,6 +188,7 @@ acct-group/kube-controller-manager 0-r3: System group: kube-controller-manager
 acct-group/kube-scheduler 0-r3: System group: kube-scheduler
 acct-group/kvm 0-r3: System group: kvm
 acct-group/languagetool 0: Group for Languagetool server
+acct-group/lcagent 0: System group: lcagent
 acct-group/ldap 0-r2: System group: ldap
 acct-group/libreoffice 0-r1: System group: libreoffice
 acct-group/libvirt 0-r3: System group: libvirt
@@ -634,6 +635,7 @@ acct-user/kube-apiserver 0-r3: user for kube-apiserver
 acct-user/kube-controller-manager 0-r3: user for kube-controller-manager
 acct-user/kube-scheduler 0-r3: user for kube-scheduler
 acct-user/languagetool 0: User for Languagetool server
+acct-user/lcagent 0: User for lcagent
 acct-user/ldap 0-r2: A user for ldap
 acct-user/libreoffice 0-r1: A user for the headless LibreOffice server
 acct-user/lidarr 0-r1: User for lidarr
@@ -5530,7 +5532,7 @@ dev-libs/c-stdaux 1.6.0: Auxiliary macros and functions for the C standard libra
 dev-libs/cJSON 1.7.19: Ultralightweight JSON parser in ANSI C
 dev-libs/capnproto 1.0.2 1.1.0 1.4.0 1.5.0: RPC/Serialization system with capabilities support
 dev-libs/capstone 5.0.6-r1 5.0.7 5.0.9 6.0.0_alpha4-r1 6.0.0_alpha10 6.0.0_alpha11 9999: disassembly/disassembler framework + bindings
-dev-libs/castxml 0.8.0 0.9.0: C-family abstract syntax tree XML output tool
+dev-libs/castxml 0.8.0 0.9.0 0.9.1: C-family abstract syntax tree XML output tool
 dev-libs/cdk 5.0.20230201 5.0.20230201-r2 5.0.20240331-r1 5.0.20240619-r2 5.0.20250116-r1 5.0.20251014 5.0.20260119: A library of curses widgets
 dev-libs/cereal 1.3.2-r4: Header-only C++11 serialization library
 dev-libs/cgilib 0.7-r2: Simple and lightweight interface to the CGI for C and C++ programs
@@ -5659,6 +5661,7 @@ dev-libs/kpublictransport 26.08.3 26.12.0: Library for accessing public transpor
 dev-libs/ktextaddons 2.1.2: Various text handling addons
 dev-libs/kweathercore 26.08.3 26.12.0: Library for retrieval of weather information including forecasts and alerts
 dev-libs/lager 0.1.1-r1 0.1.2: Library to assist value-oriented design
+dev-libs/lcrq 0.5.0: RaptorQ, RLNC, and BATS network coding library for Librecast
 dev-libs/leancrypto 1.7.2-r3 1.8.0 1.9.1-r1 9999: Lean cryptographic library usable for bare-metal environments
 dev-libs/level-zero 1.30.0-r1 1.32.0-r1 1.34.0 1.35.0 1.36.0 1.37.0: oneAPI Level Zero headers, loader and validation layer
 dev-libs/leveldb 1.23-r6: A fast key-value storage library written at Google
@@ -5758,7 +5761,7 @@ dev-libs/libjcat 0.2.3 0.2.5 0.2.6: Library and tool for reading and writing Jca
 dev-libs/libjodycode 3.1.2 4.1.2 4.3.1: Shared code used by several utilities written by Jody Bruchon
 dev-libs/libkdumpfile 0.5.5-r2 0.5.6: Kernel coredump file access
 dev-libs/libkpass 6-r2: Libkpass is a C implementation to access KeePass 1.x format password databases
-dev-libs/libksba 1.8.1 1.9.1 1.9.2: X.509 and CMS (PKCS#7) library
+dev-libs/libksba 1.8.1 1.9.1 1.9.2 1.9.3: X.509 and CMS (PKCS#7) library
 dev-libs/libliftoff 0.5.0: Lightweight KMS plane library
 dev-libs/liblinear 243 246: A Library for Large Linear Classification
 dev-libs/liblogging 1.0.6-r1 1.0.7: Easy to use, portable, open source library for system logging
@@ -8508,7 +8511,7 @@ dev-python/cssselect 1.6.0: Parse CSS3 Selectors and translate them to XPath 1.0
 dev-python/cssselect2 0.10.1: Parses CSS3 Selectors and translates them to XPath 1.0
 dev-python/cstruct 6.2: C-style structs for Python
 dev-python/csvkit 2.2.0: A suite of utilities for converting to and working with CSV
-dev-python/cucumber-expressions 20.2.0: Human friendly alternative to Regular Expressions
+dev-python/cucumber-expressions 20.2.0 20.3.0: Human friendly alternative to Regular Expressions
 dev-python/cucumber-tag-expressions 11.2.0: Cucumber tag expression parser
 dev-python/curtsies 0.4.3: Curses-like terminal wrapper, with colored strings
 dev-python/cvxopt 1.3.2 1.3.3: Python package for convex optimization
@@ -8624,8 +8627,8 @@ dev-python/extras 1.0.0-r2: Useful extra bits for Python that should be in the s
 dev-python/eyed3 0.9.9 0.9.10 0.9.11: Module for manipulating ID3 (v1 + v2) tags in Python
 dev-python/ezgb 0.2.2: A standalone Python library for working with git-bug repositories
 dev-python/faker 40.38.0 40.63.0 40.69.0 40.83.0: A Python package that generates fake data for you
-dev-python/fakeredis 2.41.0 2.42.0: Fake implementation of redis API for testing purposes
-dev-python/fastapi 0.168.5 0.169.1: High performance framework, easy to learn, fast to code, ready for production
+dev-python/fakeredis 2.41.0 2.42.0 2.42.1: Fake implementation of redis API for testing purposes
+dev-python/fastapi 0.168.5 0.169.1 0.170.1: High performance framework, easy to learn, fast to code, ready for production
 dev-python/fastbencode 0.3.12: Implementation of bencode with Rust implementation
 dev-python/fasteners 0.20: Python package that provides useful locks
 dev-python/fastexcel 0.22.0: A fast excel file reader for Python, written in Rust
@@ -8752,7 +8755,7 @@ dev-python/httptools 0.9.0: A collection of framework independent HTTP protocol 
 dev-python/httpx 0.28.1-r1 0.29.0: Fully-featured HTTP client which provides sync and async APIs
 dev-python/httpx-aiohttp 0.3.0: Aiohttp transport for HTTPX
 dev-python/httpx-socks 0.13.1: Proxy (HTTP, SOCKS) transports for httpx
-dev-python/httpx2 2.16.2 2.17.0 2.17.1 2.18.0 2.18.1 2.18.2: The next generation HTTP client (Pydantic fork)
+dev-python/httpx2 2.16.2 2.17.0 2.17.1 2.18.0 2.18.1 2.18.2 2.18.4: The next generation HTTP client (Pydantic fork)
 dev-python/httpx2-pytest 2.0.0: Send responses to HTTPX2 using pytest
 dev-python/huawei-lte-api 3.3.0 3.5.1: API For huawei LAN/WAN LTE Modems
 dev-python/humanfriendly 10.0-r2 10.1: Human friendly output for text interfaces using Python
@@ -8772,7 +8775,7 @@ dev-python/ijson 3.6.0: Iterative JSON parser with a Pythonic interface
 dev-python/imageio 2.39.0: Python library for reading and writing image data
 dev-python/imageio-ffmpeg 0.8.2: FFMPEG wrapper for Python
 dev-python/imagesize 2.0.1 2.0.2: Pure Python module for getting image size from png/jpeg/jpeg2000/gif files
-dev-python/imapclient 4.3.0: easy-to-use, pythonic, and complete IMAP client library
+dev-python/imapclient 4.3.0 5.0.0: easy-to-use, pythonic, and complete IMAP client library
 dev-python/imaplib2 3.6 9999: Threaded Python IMAP4 client
 dev-python/iminuit 2.34.0: Minuit numerical function minimization in Python
 dev-python/immutabledict 4.3.1: An immutable wrapper around dictionaries
@@ -8901,7 +8904,7 @@ dev-python/ldap3 2.9.1: A strictly RFC 4511 conforming LDAP V3 pure Python clien
 dev-python/leather 0.4.1: Python charting for 80% of humans
 dev-python/leechcorepyc 2.22.3: Python binding for LeechCore Physical Memory Acquisition Library
 dev-python/legacy-cgi 2.6.4: Fork of the standard library cgi and cgitb modules (deprecated)
-dev-python/lesscpy 0.15.2: A compiler written in Python for the LESS language
+dev-python/lesscpy 0.15.2 0.16.1: A compiler written in Python for the LESS language
 dev-python/levenshtein 0.27.5 0.27.6 0.28.0: Functions for fast computation of Levenshtein distance, and edit operations
 dev-python/lhafile 0.4.1: LHA archive support for Python
 dev-python/libarchive-c 5.3: A Python interface to libarchive
@@ -9047,7 +9050,7 @@ dev-python/nox 2026.12.24: Flexible test automation for Python
 dev-python/ntplib 0.4.0-r1: Python NTP library
 dev-python/nuitka 4.4.4: Python to native compiler
 dev-python/numexpr 2.14.2: Fast numerical array expression evaluator for Python and NumPy
-dev-python/numpy 2.4.6 2.5.1 2.5.5: Fast array and numerical python library
+dev-python/numpy 2.4.6 2.5.1 2.5.5 2.6.0: Fast array and numerical python library
 dev-python/numpydoc 1.11.0: Sphinx extension to support docstrings in Numpy format
 dev-python/nvidia-ml-py 12.575.51 13.590.44: Python bindings to the NVIDIA Management Library
 dev-python/oauthlib 4.0.1: Spec-compliant and thorough implementation of the OAuth request-signing logic
@@ -9156,7 +9159,7 @@ dev-python/pmw 2.1.1: Toolkit for building high-level compound Python widgets us
 dev-python/pocketlint 0.26: Shared code for running pylint against rhinstaller projects
 dev-python/podcastparser 0.6.11: Podcast parser for the gpodder client
 dev-python/podman 5.8.0: A library to interact with a Podman server
-dev-python/poetry 2.5.2 2.5.3: A frontend for poetry - a python dependency management and packaging tool
+dev-python/poetry 2.5.2 2.5.3 2.5.4: A frontend for poetry - a python dependency management and packaging tool
 dev-python/poetry-core 2.5.0: Poetry PEP 517 Build Backend
 dev-python/poetry-plugin-export 1.10.2: A plugin that allows the export of locked packages to various formats
 dev-python/polars 2.0.0: Extremely fast Query Engine for DataFrames, written in Rust
@@ -9228,7 +9231,7 @@ dev-python/pycurl-requests 0.5.2: Requests-compatible interface for PycURL
 dev-python/pycxx 7.1.8-r3 7.2.1: Set of facilities to extend Python with C++
 dev-python/pydantic 2.14.4: Data parsing and validation using Python type hints
 dev-python/pydantic-settings 2.16.3 2.16.4: Settings management using Pydantic
-dev-python/pydata-sphinx-theme 0.24.0 0.25.0: Bootstrap-based Sphinx theme from the PyData community
+dev-python/pydata-sphinx-theme 0.24.0 0.25.0 0.26.0: Bootstrap-based Sphinx theme from the PyData community
 dev-python/pydbus 0.6.0-r1: Pythonic DBus library
 dev-python/pydecomp 0.3-r3 9999: A python library of common (de)compression and contents handling
 dev-python/pydes 2.0.1-r3: Python implementation of DES and TRIPLE DES
@@ -9269,7 +9272,7 @@ dev-python/pykka 4.5.0 4.6.0: A Python implementation of the actor model
 dev-python/pykwalify 1.8.0-r4: Python lib/cli for JSON/YAML schema validation
 dev-python/pylast 7.3.0: Python interface to last.fm and other api-compatible websites
 dev-python/pylatex 1.4.2: A Python library for creating LaTeX files and snippets
-dev-python/pylatexenc 2.11: Simple LaTeX parser providing latex-to-unicode and unicode-to-latex conversion
+dev-python/pylatexenc 2.11 2.12: Simple LaTeX parser providing latex-to-unicode and unicode-to-latex conversion
 dev-python/pylev 1.4.0-r1: Python Levenshtein implementation
 dev-python/pylibacl 0.7.3 0.8.0: POSIX ACLs (Access Control Lists) for Python
 dev-python/pylibmc 1.6.3-r3 1.8.0: Libmemcached wrapper written as a Python extension
@@ -9280,7 +9283,7 @@ dev-python/pyls-spyder 0.4.0-r4: Spyder extensions for the python language serve
 dev-python/pylsqpack 0.3.24 1.1.3 1.2.0 1.2.1: Python wrapper for the ls-qpack QPACK library
 dev-python/pymacaroons 0.13.0-r1: A Python implementation of Macaroons
 dev-python/pymad 0.11.3: Python wrapper for libmad MP3 decoding in python
-dev-python/pymdown-extensions 13.1.2 14.0 14.0.1: Extensions for Python Markdown
+dev-python/pymdown-extensions 13.1.2 14.0 14.0.1 14.1: Extensions for Python Markdown
 dev-python/pymdown-lexers 0_pre20210902: Additional lexers for use in Pygments
 dev-python/pymdstat 0.5.1: Python library to parse Linux /proc/mdstat
 dev-python/pymediainfo 7.0.1 8.0.0-r1: A Python wrapper for the MediaInfo library
@@ -9700,13 +9703,13 @@ dev-python/sphinxcontrib-plantuml 0.31: Sphinx extensions for PlantUML
 dev-python/sphinxcontrib-programoutput 0.20: Extension to sphinx to include program output
 dev-python/sphinxcontrib-qthelp 2.0.0-r1: Sphinx extension which outputs QtHelp documents
 dev-python/sphinxcontrib-serializinghtml 2.0.0-r1: Sphinx extension which outputs outputs serialized HTML files
-dev-python/sphinxcontrib-spelling 8.0.2 8.1.0 9.1.0 9.2.0: Sphinx spelling extension
+dev-python/sphinxcontrib-spelling 8.0.2 8.1.0 9.1.0 9.2.0 9.3.0: Sphinx spelling extension
 dev-python/sphinxcontrib-trio 1.2.0: Make Sphinx better at documenting Python functions and methods
 dev-python/sphinxcontrib-websupport 2.0.0: Sphinx websupport extension
 dev-python/sphinxemoji 0.3.2: Extension to use emoji codes in your Sphinx documentation
 dev-python/sphinxygen 1.0.12: Python module/script that generates Sphinx markup to describe a C API
 dev-python/sphobjinv 2.4: Sphinx objects.inv Inspection/Manipulation Tool
-dev-python/spotipy 2.26.0: A lightweight Python library for the Spotify Web API
+dev-python/spotipy 2.26.0 2.26.1: A lightweight Python library for the Spotify Web API
 dev-python/spyder 6.1.9: The Scientific Python Development Environment
 dev-python/spyder-kernels 3.1.7: Kernels used by spyder on its ipython console
 dev-python/spyder-line-profiler 0.4.2: Plugin to run the python line profiler from within the spyder editor
@@ -9744,7 +9747,7 @@ dev-python/sybil 10.1.0: Automated testing for the examples in your documentatio
 dev-python/symengine 0.14.1-r3 0.15.0 0.16.0: Python wrappers to the symengine C++ library
 dev-python/sympy 1.14.0-r2: Computer Algebra System in pure Python
 dev-python/syrupy 7.0.3 7.0.4 8.0.1: The sweeter pytest snapshot plugin
-dev-python/tables 3.11.1 3.11.1-r1: Hierarchical datasets for Python
+dev-python/tables 3.11.1 3.11.1-r1 3.12.0: Hierarchical datasets for Python
 dev-python/tabulate 0.10.0: Pretty-print tabular data
 dev-python/tagpy 2025.1-r1: Python Bindings for TagLib
 dev-python/tap-py 3.2.1: Test Anything Protocol (TAP) tools
@@ -9768,8 +9771,8 @@ dev-python/testscenarios 0.7.0: A pyunit extension for dependency injection
 dev-python/testtools 2.9.2: Extensions to the Python standard library unit testing framework
 dev-python/text-unidecode 1.3-r1: The most basic port of the Text::Unidecode Perl library
 dev-python/textdistance 4.6.3: Compute distance between the two texts
-dev-python/textile 4.0.5 4.0.6 4.0.7 4.0.8: A Python port of Textile, A humane web text generator
-dev-python/texttable 1.7.4 1.7.5 1.7.6: Module to create simple ASCII tables
+dev-python/textile 4.0.5 4.0.6 4.0.7 4.0.8 5.0.0_alpha2: A Python port of Textile, A humane web text generator
+dev-python/texttable 1.7.4 1.7.5 1.7.6 1.7.7: Module to create simple ASCII tables
 dev-python/textx 4.4.0: Meta-language for DSL implementation inspired by Xtext
 dev-python/threadpoolctl 3.8.0: Limit the number of threads used in native libs that have their own threadpool
 dev-python/three-merge 0.1.1-r1: Simple Python library to perform a 3-way merge between strings
@@ -9817,7 +9820,7 @@ dev-python/txrequests 0.9.6-r1: Asynchronous Python HTTP for Humans
 dev-python/txtorcon 26.6.0: Twisted-based Tor controller client, with state-tracking abstractions
 dev-python/type-lens 0.2.6: A library that allows for utilizing Python types at runtime
 dev-python/typeguard 4.6.1 4.7.0: Run-time type checker for Python
-dev-python/typer 0.29.3 0.29.4 0.29.5 0.30.1: Build great CLIs. Easy to code. Based on Python type hints
+dev-python/typer 0.29.3 0.29.4 0.29.5 0.30.1 0.30.3: Build great CLIs. Easy to code. Based on Python type hints
 dev-python/types-docutils 0.23.0.20261122 0.23.1.20261212 0.23.1.20261215 0.23.2.20261219: Typing stubs for docutils
 dev-python/types-gdb 16.3.0.20261122: Typing stubs for gdb
 dev-python/types-psutil 7.2.2.20261122 7.2.2.20261206 7.2.2.20261216 7.2.2.20261217 7.2.2.20261223: Typing stubs for psutil
@@ -9886,7 +9889,7 @@ dev-python/wcag-contrast-ratio 0.9-r1: A library for computing contrast ratios, 
 dev-python/wcmatch 12.0.4 13.0 13.0.1 13.0.2: Wildcard/glob file name matcher
 dev-python/wcwidth 0.9.5 0.9.6: Measures number of Terminal column cells of wide-character codes
 dev-python/weasyprint 70.0: Visual rendering engine for HTML and CSS that can export to PDF
-dev-python/webcolors 25.10.0 26.12.0: Color names and value formats defined by the HTML and CSS specifications
+dev-python/webcolors 25.10.0 26.12.0 26.12.1: Color names and value formats defined by the HTML and CSS specifications
 dev-python/webencodings 0.6.1: Character encoding aliases for legacy web content
 dev-python/webob 1.8.11: WSGI request and response object
 dev-python/websocket-client 1.9.2: WebSocket client for python with hybi13 support
@@ -9933,7 +9936,7 @@ dev-python/yt-dlp-ejs 0.8.0 0.9.0: External JavaScript for yt-dlp supporting man
 dev-python/ytmusicapi 1.12.4 1.12.5: Unofficial API for YouTube Music
 dev-python/zc-lockfile 4.1: Basic inter-process locks
 dev-python/zconfig 4.3: Configuration library supporting a hierarchical schema-driven model
-dev-python/zeep 4.3.3 5.0.0: A modern/fast Python SOAP client based on lxml / requests
+dev-python/zeep 4.3.3 5.0.0 5.0.1: A modern/fast Python SOAP client based on lxml / requests
 dev-python/zenlib 3.3.0 9999: Useful python decorators and utilities
 dev-python/zeroconf 0.154.0 0.154.1: Pure Python Multicast DNS Service Discovery Library (Bonjour/Avahi compatible)
 dev-python/zipp 4.1.2: Backport of pathlib-compatible object wrapper for zip files
@@ -14485,7 +14488,7 @@ media-video/imagination 3.6: Simple DVD slideshow maker
 media-video/isight-firmware-tools 1.6-r2: Extract, load or export firmware for the iSight webcams
 media-video/jellyfin-web-bin 10.8.9 10.8.10: Web Client for Jellyfin
 media-video/jellyfin-web-jmp-bin 10.8.0 10.8.1 10.8.9: Modified Jellyfin Web Client for use inside Jellyfin Media Player
-media-video/kaffeine 2.1.0_pre20241125-r1 2.1.0_pre20260210 2.1.0_pre20261209: Media player with digital TV support by KDE
+media-video/kaffeine 2.1.0_pre20241125-r1 2.1.0_pre20260210 2.1.0_pre20261227: Media player with digital TV support by KDE
 media-video/kooha 2.3.1 2.3.2: Elegant screen recorder for Wayland
 media-video/libva-utils 2.23.0 2.24.0 9999: Collection of utilities and tests for VA-API
 media-video/lossless-cut-bin 3.68.0: The swiss army knife of lossless video/audio editing
@@ -14976,7 +14979,7 @@ net-im/mattermost-desktop-bin 6.2.6 6.3.2 6.4.1: Mattermost Desktop application
 net-im/neochat 26.08.3 26.12.0: Client for Matrix, the decentralized communication protocol
 net-im/openmittsu 0.10.3.0: Open source chat client for Threema-style end-to-end encrypted chat networks
 net-im/pidgin 2.14.14-r2 2.14.14-r3: GTK Instant Messenger client
-net-im/poezio 0.15.1-r1 0.17 9999: Console XMPP client that looks like most famous IRC clients
+net-im/poezio 0.17 0.18 9999: Console XMPP client that looks like most famous IRC clients
 net-im/profanity 0.15.0 0.15.1 0.18.1: A console based XMPP client inspired by Irssi
 net-im/prosody 13.0.9: Prosody is a modern XMPP communication server
 net-im/prosody-modules 0_pre20241231 9999: A collection of community-maintained modules for Prosody
@@ -15030,7 +15033,7 @@ net-irc/onis 0.8.2-r2: onis not irc stats
 net-irc/pisg 0.73-r1: Perl IRC Statistics Generator
 net-irc/polari 46.0 50.0: An IRC client for GNOME
 net-irc/psybnc 2.4.3-r1: A multi-user and multi-server gateway to IRC networks
-net-irc/quassel 0.14.50_pre20260525-r1 9999: Qt/KDE IRC client supporting a remote daemon for 24/7 connectivity
+net-irc/quassel 0.14.50_pre20260525-r1 0.14.50_pre20261228 9999: Qt/KDE IRC client supporting a remote daemon for 24/7 connectivity
 net-irc/rbot 0.9.15_p20210609-r1: A ruby IRC bot
 net-irc/rhapsody 0.28b-r1: IRC client intended to be displayed on a text console
 net-irc/scrollz 2.3.1: Advanced IRC client based on ircII
@@ -15149,6 +15152,7 @@ net-libs/libqmi 1.32.4-r1 1.36.0 9999: Qualcomm MSM (Mobile Station Modem) Inter
 net-libs/libqrtr-glib 1.2.2 1.4.0: Qualcomm IPC Router protocol helper library
 net-libs/libquotient 0.9.6.1: Qt-based SDK to develop applications for Matrix
 net-libs/libre-graph-api-cpp-qt-client 1.0.4: API for cloud collaboration inspired by the MS Graph API
+net-libs/librecast 0.12.0: IPv6 multicast networking library
 net-libs/librist 0.2.11: Library for Reliable Internet Stream Transport (RIST) protocol
 net-libs/librouteros 1.1.3: Library for accessing MikroTik's RouterOS via its API
 net-libs/librsync 2.3.2 2.3.4: Remote delta-compression library
@@ -15436,6 +15440,8 @@ net-misc/ktls-utils 1.3.0: Kernel TLS helper utilities
 net-misc/l7-filter-userspace 0.12_beta1-r1: Userspace utilities for layer 7 iptables QoS
 net-misc/l7-protocols 2009.05.28-r1: Protocol definitions of l7-filter kernel modules
 net-misc/lambdamoo 1.8.1-r4: networked mud that can be used for different types of collaborative software
+net-misc/lcagent 0.2.0: Librecast Multicast Agent
+net-misc/lcsync 0.4.0: Librecast Multicast File Sync Tool
 net-misc/libteam 1.32-r1 9999: Library and tools set for controlling team network device
 net-misc/linux-eoip 0.5: Linux support for proprietary MIkrotik EoIP protocol
 net-misc/linuxptp 4.2 4.4-r1: The Linux Precision Time Protocol (PTP) implementation
@@ -16835,6 +16841,7 @@ sec-keys/openpgp-keys-libidn 20261103: OpenPGP keys used to sign libidn releases
 sec-keys/openpgp-keys-libjpeg-turbo 20260124: OpenPGP key used by media-libs/libjpeg-turbo
 sec-keys/openpgp-keys-libmicrohttpd 201906 999999: OpenPGP keys used to sign GNU libmicrohttpd releases
 sec-keys/openpgp-keys-libntlm 20260127 20261103: OpenPGP keys used by net-libs/libntlm
+sec-keys/openpgp-keys-librecast 20261224: Librecast releases signing key
 sec-keys/openpgp-keys-libseccomp 20260210 20261103: OpenPGP key used for sys-libs/libseccomp
 sec-keys/openpgp-keys-libssh 20260121: OpenPGP key used by net-libs/libssh
 sec-keys/openpgp-keys-libtasn1 20260210-r1 20261103: OpenPGP keys used by GNU Libtasn1
@@ -18207,7 +18214,7 @@ sys-process/procenv 0.51-r1 0.60 0.60-r1: command-line utility to show process e
 sys-process/procps 4.0.5-r4 4.0.5-r6 4.0.6 4.0.8: Standard informational utilities and process-handling tools
 sys-process/procs 0.14.6-r1 0.14.9: Modern replacement for ps
 sys-process/psinfo 0.12-r1 0.12-r2: Process information and statistics using the kernel /proc interface
-sys-process/psmisc 23.6 23.7: A set of tools that use the proc filesystem
+sys-process/psmisc 23.7: A set of tools that use the proc filesystem
 sys-process/rtirq 20240220 20240905: Modify realtime scheduling policy and priority of IRQ handlers
 sys-process/runit 2.2.0-r2 2.2.0-r3 2.3.1: A UNIX init scheme with service supervision
 sys-process/rust-parallel 1.24.0 1.25.0: Fast command line app to run commands in parallel
