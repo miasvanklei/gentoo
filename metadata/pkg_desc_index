@@ -933,7 +933,7 @@ app-admin/apachetop 0.23.2: A realtime Apache log analyzer
 app-admin/apg 2.3.0b_p20240821: Another Password Generator
 app-admin/augeas 1.14.1-r1: A library for changing configuration files
 app-admin/authbind 2.1.3: Bind sockets to privileged ports without root
-app-admin/aws-session-manager-plugin 1.2.814.0 1.2.835.0 1.2.896.0: AWS Session Manager Plugin for aws-cli
+app-admin/aws-session-manager-plugin 1.2.814.0 1.2.835.0 1.2.896.0 1.2.936.0: AWS Session Manager Plugin for aws-cli
 app-admin/awscli 1.46.3 1.46.4 2.39.3 2.39.6 2.40.3 2.42.1 2.42.5 2.43.3 2.43.7 2.44.5 2.44.8: Universal Command Line Environment for AWS
 app-admin/bitwarden-cli-bin 2026.8.0 2026.9.1 2026.11.2: CLI client for Bitwarden compatible servers
 app-admin/bitwarden-desktop-bin 2026.10.4 2026.11.0 2026.11.1: Bitwarden password manager desktop client
@@ -1037,7 +1037,7 @@ app-admin/mtail 3.0.0_rc36: A tool for extracting metrics from application logs
 app-admin/multilog-watch 1.12-r1: Watches a multilog file for irregularities
 app-admin/needrestart 3.11 3.11.1 9999: Restart daemons after library updates
 app-admin/ngxtop 0.0.3_pre141201-r3: real-time metrics for nginx server (and others)
-app-admin/ocsinventory-agent 2.10.0: Hardware and software inventory tool (client)
+app-admin/ocsinventory-agent 2.10.0 2.10.6: Hardware and software inventory tool (client)
 app-admin/op-cli-bin 2.23.0: command line interface for the 1password password manager
 app-admin/openrc-settingsd 1.4.0-r1 1.5.0: System settings D-Bus service for OpenRC
 app-admin/opentofu 1.8.8 1.9.0 1.9.1 1.10.6: The open source infrastructure as code tool
@@ -1375,7 +1375,7 @@ app-containers/catatonit 0.2.0 0.2.1 9999: A container init that is so simple it
 app-containers/cni-plugins 1.3.0 1.5.1 1.6.1 1.6.2 1.9.1: Standard networking plugins for container networking
 app-containers/conmon 2.1.11 2.1.13 2.2.1 9999: An OCI container runtime monitor
 app-containers/container-libs 0.70.0: Several utilities from the containers project
-app-containers/containerd 2.4.1 2.4.2 2.4.3: A daemon to control runC
+app-containers/containerd 2.4.1 2.4.2 2.4.3 2.4.4: A daemon to control runC
 app-containers/containers-common 0.63.0 0.64.2 9999: Common config files and docs for Containers stack
 app-containers/containers-image 5.34.2 5.35.0 5.36.2 9999: Default config and docs related to Containers' images
 app-containers/containers-shortnames 2023.02.20 2025.03.19 2025.03.19_p20260615 9999: Configures default shortnames (aliases) for Containers
@@ -1414,7 +1414,7 @@ app-containers/podman 6.1.4 6.2.0 9999: A tool for managing OCI containers and p
 app-containers/podman-compose 1.5.0 1.6.0: A script to run docker-compose.yml using Podman
 app-containers/podman-tui 2.0.0 9999: Terminal UI frontend for Podman
 app-containers/reg 0.16.1-r1: Docker registry v2 command line client
-app-containers/runc 1.3.6 1.4.2 1.4.3 1.5.2 1.5.3 1.6.0: CLI tool for spawning and running containers
+app-containers/runc 1.3.6 1.4.2 1.4.3 1.5.2 1.5.3 1.6.0 1.6.1: CLI tool for spawning and running containers
 app-containers/s6-overlay 2.1.0.2-r1: an s6-based init system for containers
 app-containers/sen 0.8.0 0.8.1: Terminal User Interface for docker engine
 app-containers/skopeo 1.24.1 1.25.1 1.25.2 9999: Work with remote container images registries
@@ -1522,7 +1522,7 @@ app-crypt/ophcrack-tables 1.0-r2: Tables available for ophcrack
 app-crypt/osslsigncode 2.13 2.14: Platform-independent tool for Authenticode signing of EXE/CAB files
 app-crypt/p11-kit 0.26.5 0.26.6: Provides a standard configuration setup for installing PKCS#11
 app-crypt/paperkey 1.6: OpenPGP key archiver
-app-crypt/pdfcrack 0.20-r1 0.21: Tool for recovering passwords and content from PDF-files
+app-crypt/pdfcrack 0.20-r1 0.21 0.23: Tool for recovering passwords and content from PDF-files
 app-crypt/pesign 116: Tools for manipulating signed PE-COFF binaries
 app-crypt/pgpdump 0.36 0.38: A PGP packet visualizer
 app-crypt/pinentry 1.3.2-r1 1.3.3: Simple passphrase entry dialogs which utilize the Assuan protocol
@@ -1839,7 +1839,7 @@ app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
 app-editors/gnome-text-editor 50.1 51.0: A simple text editor for the GNOME desktop
 app-editors/gummi 0.8.3: Simple LaTeX editor for GTK+ users
-app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: GUI version of the Vim text editor
+app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: GUI version of the Vim text editor
 app-editors/gvim-classic 8.3.0 8.3.1 9999: GUI version of the Vim text editor
 app-editors/helix 25.07.1: A post-modern text editor
 app-editors/hexcurse 1.60.0: ncurses based hex editor
@@ -1886,10 +1886,10 @@ app-editors/ted 2.23-r3: X-based rich text editor
 app-editors/texworks 0.6.10 0.6.11: Simple interface for working with TeX documents
 app-editors/uemacs-pk 4.0.15_p20210330 4.0.15_p20260806: uEmacs/PK is an enhanced version of MicroEMACS
 app-editors/vile 9.8z 9.8z-r1: VI Like Emacs -- yet another full-featured vi clone
-app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: Vim, an improved vi-style text editor
+app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: Vim, an improved vi-style text editor
 app-editors/vim-classic 8.3.0 8.3.1-r1 9999: Long term support Vim text editor
 app-editors/vim-classic-core 8.3.0 8.3.1-r1 9999: vim-classic and gvim-classic shared files
-app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9999: vim and gvim shared files
+app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: vim and gvim shared files
 app-editors/vis 0.9-r2 9999: Modern, legacy free, simple yet efficient vim-like editor
 app-editors/vscode 1.150.0 1.151.0: Multiplatform Visual Studio Code from Microsoft
 app-editors/vscodium 1.140.06880-r1: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
@@ -2693,7 +2693,7 @@ app-metrics/fusioninventory-agent 2.5.2: The FusionInventory agent is a generic 
 app-metrics/github-exporter 1.0.3 1.3.1: Github statistics exporter for prometheus
 app-metrics/go-carbon 0.17.3 0.18.0: Golang implementation of Graphite/Carbon server
 app-metrics/grok_exporter 1.0.0_rc5: Unstructured log data exporter for Prometheus
-app-metrics/ipmi_exporter 1.7.0 1.10.1: Remote IPMI exporter for Prometheus
+app-metrics/ipmi_exporter 1.7.0 1.10.1 1.11.1: Remote IPMI exporter for Prometheus
 app-metrics/memcached_exporter 0.10.0 0.15.0 0.18.0: Prometheus exporter for memcached
 app-metrics/mongodb_exporter 0.43.1 0.47.1 0.51.0 0.54.0: Prometheus exporter for MongoDB
 app-metrics/mysqld_exporter 0.14.0 0.14.0_p20221209 0.14.0_p20230328 0.18.0 0.20.0: Prometheus exporter for MySQL server metrics
@@ -3079,7 +3079,7 @@ app-office/texmaker 6.0.1 6.0.2: Powerful LaTeX-IDE
 app-office/texstudio 4.9.5 4.9.6 4.9.9: Free cross-platform LaTeX editor (fork from texmakerX)
 app-office/unoconv 0.9.0-r1: Convert between document formats supported by LibreOffice
 app-office/worklog-assistant-bin 2.3.3900: Hassle-free time tracking for JIRA self-hosted and OnDemand
-app-office/wps-office 11.1.0.11723-r2: WPS Office is an office productivity suite
+app-office/wps-office 11.1.0.11723-r2 12.1.2.29183: WPS Office is an office productivity suite
 app-officeext/barcode 2.4.0: Extension for reading barcodes
 app-officeext/ct2n 1.5.0: Extension for converting text to numbers
 app-officeext/dmaths 3.4.9.0-r1: Mathematics Formula Editor Extension
@@ -3167,7 +3167,7 @@ app-shells/dash 0.5.12-r1 0.5.13.6-r1 9999: Debian Almquist Shell
 app-shells/dsh 0.25.10-r2: Distributed Shell
 app-shells/fish 4.5.0-r2 4.6.0 4.7.1 4.8.1 4.9.3 9999: Friendly Interactive SHell
 app-shells/fsh 1.0.0_p20220816-r2: F# Shell with integrated F# scripting
-app-shells/fzf 0.74.1 0.74.3 0.74.4 0.75.0 0.76.0: General-purpose command-line fuzzy finder, written in Golang
+app-shells/fzf 0.74.1 0.74.3 0.74.4 0.75.0 0.76.0 0.77.0: General-purpose command-line fuzzy finder, written in Golang
 app-shells/gash 0.3.0-r100: POSIX-compatible shell written in Guile Scheme
 app-shells/gentoo-bashcomp 20240625 20250620 20260905: Gentoo-specific bash command-line completions (emerge, ebuild, equery, etc)
 app-shells/gentoo-zsh-completions 20220112 20230117 20260628.1 99999999: Gentoo specific zsh completion support (includes emerge and ebuild commands)
@@ -3207,7 +3207,7 @@ app-shells/shish 0.7_pre3-r1: The diet shell
 app-shells/smrsh 8.18.1-r1 8.18.2: Sendmail restricted shell, for use with MTAs other than Sendmail
 app-shells/soapbox 0.3.1-r2: A preload (sandbox) library to restrict filesystem writes
 app-shells/squirrelsh 1.2.7-r1: Cross-platform object-oriented scripting shell using the squirrel language
-app-shells/starship 1.26.0 1.27.0 1.28.0: The minimal, blazing-fast, and infinitely customizable prompt for any shell
+app-shells/starship 1.26.0 1.27.0 1.28.0 1.28.1: The minimal, blazing-fast, and infinitely customizable prompt for any shell
 app-shells/tcsh 6.24.15 6.24.16: Enhanced version of the Berkeley C shell (csh)
 app-shells/thefuck 3.32-r2: Magnificent app which corrects your previous console command
 app-shells/ugit 0.4.5.1: PowerShell wrapper for git, automate repos and output git as objects
@@ -3330,7 +3330,7 @@ app-text/hyperestraier 1.4.13-r2: a full-text search system for communities
 app-text/idnits 2.17.1: A tool to check internet-drafts (IDs) for submission nits
 app-text/iso-codes 4.18.0 4.19.0 4.20.1: ISO language, territory, currency, script codes and their translations
 app-text/itex2mml 1.6.1: LaTeX to XHTML/MathML converter
-app-text/jabref 5.15-r1 6.0: Graphical Java application for managing BibTeX and biblatex (.bib) databases
+app-text/jabref 5.15-r1 6.0-r1: Graphical Java application for managing BibTeX and biblatex (.bib) databases
 app-text/jabref-bin 3.8.2-r1: Java GUI for managing BibTeX and other bibliographies
 app-text/jo 1.6 9999: JSON output from a shell
 app-text/katarakt 0.3: A simple PDF viewer designed to use as much available screen space as possible
@@ -4287,7 +4287,7 @@ dev-games/ode 0.14-r1: Open Dynamics Engine SDK
 dev-games/ogre 14.6.3 14.6.4: Object-oriented Graphics Rendering Engine
 dev-games/ois 1.5.1: Object-oriented Input System - A cross-platform C++ input handling library
 dev-games/openscenegraph 3.6.5-r118: Open source high performance 3D graphics toolkit
-dev-games/openscenegraph-openmw 3.6_p20260130: OpenMW-specific fork of OpenSceneGraph
+dev-games/openscenegraph-openmw 3.6_p20260130 3.6_p20261222: OpenMW-specific fork of OpenSceneGraph
 dev-games/paklib 0.3: library for accessing Quake pak files
 dev-games/physfs 3.2.0 9999: Abstraction layer for filesystem and archive access
 dev-games/ps2-packer 0.4.4-r1: Another ELF packer for the PS2
@@ -4358,7 +4358,7 @@ dev-gap/toric 1.9.6: GAP package for computing with toric varieties
 dev-gap/transgrp 3.6.5: GAP transitive groups library
 dev-gap/utils 1.01 1.02: Utility functions in GAP
 dev-go/act 1.6.0: Automated Component Toolkit code generator
-dev-go/delve 1.26.3 1.27.2: A source-level debugger for the Go programming language
+dev-go/delve 1.26.3 1.27.2 1.28.0: A source-level debugger for the Go programming language
 dev-go/enumer 1.5.10 1.5.11: A Go tool to auto generate methods for your enums
 dev-go/go-bindata 3.1.3: A small utility which generates Go code from any file
 dev-go/go-critic 0.6.4: The most opinionated Go source code linter for code audit
@@ -5470,7 +5470,7 @@ dev-lang/tcl 8.6.16 8.6.17 9.0.3-r2: Tool Command Language
 dev-lang/teyjus 2.1-r2: Higher-order logic programming language Lambda Prolog
 dev-lang/tk 8.6.16 8.6.17 9.0.3-r2: Tk Widget Set
 dev-lang/typescript 6.0.3: Superset of JavaScript with optional static typing, classes and interfaces
-dev-lang/uasm 2.57 2.60 2.62: UASM is a free MASM-compatible assembler
+dev-lang/uasm 2.57 2.60 2.62 2.63: UASM is a free MASM-compatible assembler
 dev-lang/unison-lang-bin 1.4.0 2.0.2: A friendly programming language from the future
 dev-lang/vala 0.56.18 0.56.19: Compiler for the GObject type system
 dev-lang/whitespace 0.4: Whitespace, an esoteric programming language
@@ -5670,7 +5670,7 @@ dev-libs/libassuan 2.5.7 3.0.0-r1 3.0.1-r1: IPC library used by GnuPG and GPGME
 dev-libs/libatasmart 0.19_p5 0.19_p6: Small and lightweight parser library for ATA S.M.A.R.T. hard disks
 dev-libs/libatomic_ops 7.8.4 7.10.0: Implementation for atomic memory update operations
 dev-libs/libax25 0.0.12_rc5-r1: AX.25 library for hamradio applications
-dev-libs/libayatana-appindicator 0.5.94 0.6.0: Ayatana Application Indicators (Shared Library)
+dev-libs/libayatana-appindicator 0.6.0 0.6.1: Ayatana Application Indicators (Shared Library)
 dev-libs/libayatana-indicator 0.9.4 0.9.5: Ayatana Application Indicators (Shared Library)
 dev-libs/libb64 2.0.0.1-r1: Fast Base64 encoding/decoding routines
 dev-libs/libbase58 0.1.4-r2: C implementation of Bitcoin's base58 encoding
@@ -11030,9 +11030,9 @@ dev-util/git-bug 0.12.0: Distributed, offline-first bug tracker embedded in git
 dev-util/git-delta 0.19.2 0.21.2: Syntax-highlighting pager for git
 dev-util/git-fixup 1.6.1: Fighting the copy-paste element of your rebase workflow
 dev-util/gitchangelog 3.2.0: Creates a nicely formatted changelog from git log history
-dev-util/github-cli 2.102.0 2.103.3 2.106.0 9999: GitHub CLI
+dev-util/github-cli 2.102.0 2.103.3 2.106.0 2.108.0 9999: GitHub CLI
 dev-util/gitlab-ci-linter 2.4.0: linter for .gitlab-ci.yml files
-dev-util/gitlab-cli 1.119.0 1.123.0 1.128.0 1.133.0: the official gitlab command line interface
+dev-util/gitlab-cli 1.119.0 1.123.0 1.128.0 1.133.0 1.141.0: the official gitlab command line interface
 dev-util/gitlab-runner 18.6.6 18.7.2 18.8.0: The official GitLab Runner, written in Go
 dev-util/glade 3.40.0-r3: A user interface designer for GTK+ and GNOME
 dev-util/glib-utils 2.88.4 2.90.3: Build utilities for GLib using projects
@@ -11236,7 +11236,7 @@ dev-util/txt2regex 0.9: A Regular Expression wizard that converts human sentence
 dev-util/ty 1.1.0 1.4.0: An extremely fast Python type checker and language server, written in Rust
 dev-util/uftrace 0.19 0.20: Function (graph) tracer for user-space
 dev-util/uglifyjs 3.19.3: JavaScript parser, minifier, compressor and beautifier toolkit
-dev-util/umockdev 0.19.7-r1 0.19.9 0.20.0 9999: Mock hardware devices for creating unit tests
+dev-util/umockdev 0.19.9 0.20.0 0.21.0 9999: Mock hardware devices for creating unit tests
 dev-util/uncrustify 0.81.0 9999: C/C++/C#/D/Java/Pawn code indenter and beautifier
 dev-util/unicorn 2.1.3-r1 2.1.4 9999: A lightweight multi-platform, multi-architecture CPU emulator framework
 dev-util/unifdef 2.12-r2: remove #ifdef'ed lines from a file while otherwise leaving the file alone
@@ -11511,7 +11511,7 @@ games-arcade/primateplunge 1.1-r2: Help poor Monkey navigate his way down throug
 games-arcade/retrobattle 1.0.0-r1: A NES-like platform arcade game
 games-arcade/ri-li 2.0.1-r2: Drive a toy wood engine and collect all the coaches
 games-arcade/rockdodger 1.1.4: Dodge the rocks for as long as possible until you die
-games-arcade/rocksndiamonds 4.4.1.3 4.4.2.1: A Boulderdash clone
+games-arcade/rocksndiamonds 4.4.2.1 4.4.3.0: A Boulderdash clone
 games-arcade/sable 1.0-r1: A frantic 3D space shooter
 games-arcade/savagewheels 1.6.1-r2 1.6.1-r3: 2D car crashing game similar to the old classic Destruction Derby
 games-arcade/sdb 1.0.2-r2: A 2D top-down action game; escape a facility full of walking death machines
@@ -11678,7 +11678,7 @@ games-engines/gargoyle 2019.1.1: An Interactive Fiction (IF) player supporting a
 games-engines/love 0.7.2-r100 0.8.0-r100 11.4 11.5-r1 9999: A framework for 2D games in Lua
 games-engines/minetest 5.9.1 5.11.0: A free open-source voxel game engine with easy modding and game creation
 games-engines/odamex 12.3.0: Online multiplayer free software engine for DOOM
-games-engines/openmw 0.51.0 9999: Open source reimplementation of TES III: Morrowind
+games-engines/openmw 0.51.0 0.52.0 9999: Open source reimplementation of TES III: Morrowind
 games-engines/openxcom 1.0.0_p20250905 9999: Open-source reimplementation of the popular UFO: Enemy Unknown
 games-engines/scummvm 2026.4.0 9999: Reimplementation of various game engines for adventures and role-playing games
 games-engines/scummvm-tools 2.7.0_p1-r1: Utilities for working with game files supported by the ScummVM project
@@ -12311,7 +12311,7 @@ gui-libs/vte 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
 gui-libs/vte-common 0.84.1 0.84.3: Library providing a virtual terminal emulator widget
 gui-libs/wayfire-plugins-extra 0.11.2 9999: extra plugins for wayfire
 gui-libs/wf-config 0.11.0 9999: library for managing wayfire configuration files
-gui-libs/wlroots 0.17.4-r1 0.18.2 0.19.0 0.19.1 0.19.2 0.20.0 0.20.1 0.20.2 9999: Pluggable, composable, unopinionated modules for building a Wayland compositor
+gui-libs/wlroots 0.17.4-r1 0.18.2 0.19.0 0.19.1 0.19.2 0.20.0 0.20.1 0.20.2 0.20.3 9999: Pluggable, composable, unopinionated modules for building a Wayland compositor
 gui-libs/wpebackend-fdo 1.16.0 1.16.1: WPE backend designed for Linux desktop systems
 gui-libs/xdg-desktop-portal-lxqt 1.4.0 1.5.0: Backend implementation for xdg-desktop-portal using Qt/KF5/libfm-qt
 gui-libs/xdg-desktop-portal-wlr 0.8.1-r1 0.8.5 9999: xdg-desktop-portal backend for wlroots
@@ -13697,7 +13697,7 @@ media-libs/roc-toolkit 0.4.0-r1: Real-time audio streaming over the network
 media-libs/rtaudio 6.0.1: A set of cross-platform C++ classes for realtime audio I/O
 media-libs/rtmidi 6.1.0: A set of C++ classes that provide a common API for realtime MIDI input/output
 media-libs/rubberband 4.0.0-r1: An audio time-stretching and pitch-shifting library and utility program
-media-libs/sbc 2.0 2.1: Audio codec to connect bluetooth HQ audio devices as headphones or loudspeakers
+media-libs/sbc 2.1 2.2: Audio codec to connect bluetooth HQ audio devices as headphones or loudspeakers
 media-libs/sdl-gfx 2.0.26-r1 2.0.26-r2: Graphics drawing primitives library for SDL
 media-libs/sdl-image 1.2.12_p20220527-r1: Image file loading library
 media-libs/sdl-mixer 1.2.12_p20260511: Simple Direct Media Layer Mixer Library
@@ -14486,7 +14486,7 @@ media-video/isight-firmware-tools 1.6-r2: Extract, load or export firmware for t
 media-video/jellyfin-web-bin 10.8.9 10.8.10: Web Client for Jellyfin
 media-video/jellyfin-web-jmp-bin 10.8.0 10.8.1 10.8.9: Modified Jellyfin Web Client for use inside Jellyfin Media Player
 media-video/kaffeine 2.1.0_pre20241125-r1 2.1.0_pre20260210 2.1.0_pre20261209: Media player with digital TV support by KDE
-media-video/kooha 2.3.1: Elegant screen recorder for Wayland
+media-video/kooha 2.3.1 2.3.2: Elegant screen recorder for Wayland
 media-video/libva-utils 2.23.0 2.24.0 9999: Collection of utilities and tests for VA-API
 media-video/lossless-cut-bin 3.68.0: The swiss army knife of lossless video/audio editing
 media-video/lsdvd 0.17: Utility for getting info out of DVDs
@@ -14519,7 +14519,7 @@ media-video/pipewire 1.6.9 1.6.9-r1 1.6.11 1.6.12 1.6.9999 9999: Multimedia proc
 media-video/pitivi 2023.03-r2 2023.03-r3: A non-linear video editor using the GStreamer multimedia framework
 media-video/popcorntime-bin 0.5.1-r4: BitTorrent client that includes an integrated media player
 media-video/projectx 0.91.0.10-r6: Converts, splits and demuxes DVB and other MPEG recordings
-media-video/qmplay2 26.08.02 9999: A Qt-based video player, which can play most formats and codecs
+media-video/qmplay2 26.08.02 26.12.21 9999: A Qt-based video player, which can play most formats and codecs
 media-video/rage 0.4.0-r1: Video and audio player written using EFL
 media-video/rav1e 0.6.6-r1 0.7.1-r1 0.8.1 9999: The fastest and safest AV1 encoder
 media-video/recmpeg 1.0.5: Simple libfame-based video encoder, compresses raw video sequences to MPEG video
@@ -15362,7 +15362,7 @@ net-misc/dhcping 1.2-r1: Utility to send DHCP requests to DHCP servers to see if
 net-misc/dibbler 1.0.1-r4: Portable DHCPv6 implementation (server, client and relay)
 net-misc/downloader-cli 0.3.4-r2 0.4.1: Simple downloader with an customizable progressbar
 net-misc/dropbear 2026.94 2026.95-r1: Small SSH 2 client/server designed for small memory environments
-net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723 281.4.5455 282.4.9012: Dropbox daemon (pretends to be GUI-less)
+net-misc/dropbox 275.4.3565 277.4.4974 279.4.5723 281.4.5455 282.4.9012 283.4.6250: Dropbox daemon (pretends to be GUI-less)
 net-misc/dropbox-cli 2026.03.20: Cli interface for dropbox (python), part of nautilus-dropbox
 net-misc/efax 0.9a_p19_p1: A simple fax program for single-user systems
 net-misc/electrum 4.8.4: User friendly Bitcoin client
@@ -18380,7 +18380,7 @@ www-apache/mod_log_rotate 1.02: Log rotation support for mod_log_config based on
 www-apache/mod_maxminddb 1.2.0-r1 1.3.0: MaxMind DB Apache Module
 www-apache/mod_musicindex 1.4.1-r4: mod_musicindex allows nice displaying of directories containing music files
 www-apache/mod_nss 1.0.18-r1: SSL/TLS module for the Apache HTTP server
-www-apache/mod_perl 2.0.13-r1 2.0.13-r2 2.0.14: An embedded Perl interpreter for Apache2
+www-apache/mod_perl 2.0.13-r1 2.0.13-r2 2.0.14 2.0.15: An embedded Perl interpreter for Apache2
 www-apache/mod_qos 11.79 11.81: A QOS module for the apache webserver
 www-apache/mod_rpaf 0.8.4: Reverse proxy add forward module
 www-apache/mod_security 2.9.12 2.9.14 2.9.15: Application firewall and intrusion detection for Apache
@@ -19250,7 +19250,7 @@ x11-themes/e16-themes 1.0.3: All the official E16 themes
 x11-themes/elementary-xfce-icon-theme 0.23: Elementary icons forked from upstream, extended and maintained for Xfce
 x11-themes/experience 3.04-r1 3.04-r2: GTK+2 themes which copy and improve the look of XP Luna
 x11-themes/faenza-icon-theme 1.3.1-r1: A scalable icon theme called Faenza
-x11-themes/fedora-backgrounds 27.0.1 28.1.5 29.1.3 30.1.2 31.0.4 32.2.2 33.0.8 34.0.1 36.1.2 37.0.6 38.1.1-r1 39.0.5 40.2.0 41.0.2 42.0.0 43.0.4 45.0.3: A set of default and supplemental wallpapers for Fedora
+x11-themes/fedora-backgrounds 27.0.1 28.1.5 29.1.3 30.1.2 31.0.4 32.2.2 33.0.8 34.0.1 36.1.2 37.0.6 38.1.1-r1 39.0.5 40.2.0 41.0.2 42.0.0 43.0.4 45.0.3 45.0.4: A set of default and supplemental wallpapers for Fedora
 x11-themes/flatsvg 1.0: Flat SVG icon set
 x11-themes/fluent-icon-theme 2024.02.25 2025.08.21 2026.06.19: Fluent icon theme for Linux desktops
 x11-themes/fluxbox-styles-fluxmod 20050128-r1: A collection of FluxBox themes from FluxMod
@@ -19333,7 +19333,7 @@ x11-themes/tangerine-icon-theme 0.27: a derivative of the standard Tango theme, 
 x11-themes/tango-icon-theme 0.8.90-r1: SVG and PNG icon theme from the Tango project
 x11-themes/tango-icon-theme-extras 0.1.0-r2: Tango icons for iPod Digital Audio Player devices and the Dell Pocket DJ DAP
 x11-themes/tela-icon-theme 20240419 20250210 99999999: A flat colorful Design icon theme
-x11-themes/ubuntu-wallpapers 25.10.2: Ubuntu wallpapers
+x11-themes/ubuntu-wallpapers 25.10.2 26.10.1: Ubuntu wallpapers
 x11-themes/vanilla-dmz-aa-xcursors 0.4.5-r2: Style neutral scalable cursor theme (black version)
 x11-themes/vanilla-dmz-xcursors 0.4.5-r2: Style neutral scalable cursor theme (white version)
 x11-themes/vdr-channel-logos 0.2-r3: Logos for vdr-skin*
