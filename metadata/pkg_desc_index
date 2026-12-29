@@ -13397,7 +13397,7 @@ media-libs/flac 1.4.3 1.5.0: Free lossless audio encoder and decoder
 media-libs/flac-compat 1.3.4 1.4.3: Free lossless audio encoder and decoder
 media-libs/flickcurl 1.26-r2: C library for the Flickr API
 media-libs/fluidsynth-dssi 1.0.0-r2: DSSI Soft Synth Interface
-media-libs/fontconfig 2.18.1 2.18.3 2.18.4: A library for configuring and customizing font access
+media-libs/fontconfig 2.18.1 2.18.3 2.18.4 2.19.0: A library for configuring and customizing font access
 media-libs/freealut 1.1.0-r5: The OpenAL Utility Toolkit
 media-libs/freeglut 3.8.0: A free OpenGL utility toolkit, the open-sourced alternative to the GLUT library
 media-libs/freeimage 3.18.0-r10 3.18.0-r11: Image library supporting many formats
@@ -14887,9 +14887,9 @@ net-dns/openresolv 3.17.4: A framework for managing DNS information
 net-dns/pdns 5.1.7: The PowerDNS Daemon
 net-dns/pdns-recursor 5.4.9: The PowerDNS Recursor
 net-dns/pdnsd 1.2.9a-r2: Proxy DNS server with permanent caching
-net-dns/pihole 6.6-r2 6.7: A black hole for Internet advertisements
-net-dns/pihole-ftl 6.9-r3 6.9.1: The Pi-hole FTL engine
-net-dns/pihole-web 6.6.1 6.6.2: Pi-hole Dashboard for stats and more
+net-dns/pihole 6.7: A black hole for Internet advertisements
+net-dns/pihole-ftl 6.9.1: The Pi-hole FTL engine
+net-dns/pihole-web 6.6.2: Pi-hole Dashboard for stats and more
 net-dns/rbldnsd 0.998b-r4: DNS server designed to serve blacklist zones
 net-dns/redis-knot 3.5.10 3.6.2 3.6.3: Redis module for Knot DNS
 net-dns/resolv_wrapper 1.1.8: Wrapper for DNS name resolving or DNS faking
@@ -19475,4 +19475,4 @@ xfce-extra/xfce4-weather-plugin 0.12.0: A weather plug-in for the Xfce desktop e
 xfce-extra/xfce4-whiskermenu-plugin 2.10.1-r1: Alternate application launcher for Xfce
 xfce-extra/xfce4-windowck-plugin 0.6.2: Panel plugin to put the maximized window title and window buttons on the panel
 xfce-extra/xfce4-xkb-plugin 0.9.0 0.9.1: XKB layout switching panel plug-in for the Xfce desktop environment
-xfce-extra/xfdashboard 1.1.0 1.89.0 1.89.1 1.89.2: Maybe a GNOME shell like dashboard for the Xfce desktop environment
+xfce-extra/xfdashboard 1.1.0 1.89.2 1.89.3: Maybe a GNOME shell like dashboard for the Xfce desktop environment
