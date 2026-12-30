@@ -5,7 +5,7 @@ EAPI="8"
 
 ETYPE="sources"
 K_WANT_GENPATCHES="base extras"
-K_GENPATCHES_VER="81"
+K_GENPATCHES_VER="82"
 
 inherit check-reqs kernel-2
 detect_version
