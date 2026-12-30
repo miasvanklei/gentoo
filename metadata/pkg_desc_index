@@ -5925,7 +5925,7 @@ dev-libs/newt 0.52.25-r2: Redhat's Newt windowing toolkit development files
 dev-libs/nmeap 0.3-r2: Extensible NMEA-0183 (GPS) data parser in standard C
 dev-libs/nng 1.10.1 1.11: Light-weight brokerless messaging
 dev-libs/npth 1.8: New GNU Portable Threads Library
-dev-libs/nsgenbind 0.9 9999: Generate Javascript-to-DOM bindings from w3c webidl files
+dev-libs/nsgenbind 0.9 0.10 9999: Generate Javascript-to-DOM bindings from w3c webidl files
 dev-libs/nspr 4.38.2 4.39 4.40 4.41: Netscape Portable Runtime
 dev-libs/nss 3.125.1 3.133 3.134 3.135: Mozilla's Network Security Services library that implements PKI support
 dev-libs/nss-pem 1.1.1: PEM file reader for Network Security Services (NSS)
@@ -6045,6 +6045,7 @@ dev-libs/tree-sitter-erlang 0.21.0 0.22.0 0.23.0: Erlang programming language gr
 dev-libs/tree-sitter-gleam 1.0.0 1.1.0-r1: Gleam grammar for Tree-sitter
 dev-libs/tree-sitter-go 0.23.1 0.23.4 0.25.0-r1: Go grammar for Tree-sitter
 dev-libs/tree-sitter-haskell 0.23.0 0.23.1-r1: Haskell grammar for Tree-sitter
+dev-libs/tree-sitter-hcl 1.2.0: HCL grammar for tree-sitter
 dev-libs/tree-sitter-html 0.23.0 0.23.2: HTML grammar for Tree-sitter
 dev-libs/tree-sitter-java 0.23.2 0.23.5-r1: Java grammar for Tree-sitter
 dev-libs/tree-sitter-javascript 0.23.0 0.23.1 0.25.0: JavaScript grammar for Tree-sitter
@@ -13564,9 +13565,9 @@ media-libs/libmygpo-qt 1.2.0: Qt/C++ library wrapping the gpodder.net webservice
 media-libs/libmypaint 1.6.1-r3: Library for making brushstrokes
 media-libs/libmysofa 1.3.5: Library for reading AES SOFA (Spatially Oriented Format for Acoustics) files
 media-libs/libnjb 2.2.7-r2: Library for communicating with the Creative Nomad JukeBox digital audio player
-media-libs/libnsbmp 0.1.7 9999: Decoding library for BMP and ICO image file formats, written in C
-media-libs/libnsgif 1.0.0-r1 9999: Decoding library for the GIF image file format, written in C
-media-libs/libnspsl 0.1.7 9999: Public Suffix List (PSL) for the NetSurf browser
+media-libs/libnsbmp 0.1.7 0.1.8 9999: Decoding library for BMP and ICO image file formats, written in C
+media-libs/libnsgif 1.0.0-r1 1.0.1 9999: Decoding library for the GIF image file format, written in C
+media-libs/libnspsl 0.1.7 0.1.8 9999: Public Suffix List (PSL) for the NetSurf browser
 media-libs/libogg 1.3.5-r1 1.3.5-r2 1.3.6: The Ogg media file format library
 media-libs/liboggz 1.1.1-r1 1.1.3: A simple programming interface for reading and writing Ogg files and streams
 media-libs/libopenaptx 0.2.0-r1 0.2.1-r1 9999: Reverse-engineered aptX and aptX HD library
@@ -13590,7 +13591,7 @@ media-libs/libquvi-scripts 0.9.20131130-r100 0.9.20131130-r101: Embedded lua scr
 media-libs/libraw 0.22.1-r1 0.22.3: LibRaw is a library for reading RAW files obtained from digital photo cameras
 media-libs/libreplaygain 483-r1: Replay Gain library from Musepack
 media-libs/libresidfp 1.0.2 1.1.1: Library to software emulation of the MOS 6581/8580 SID chip
-media-libs/librosprite 0.1.3-r2 9999: Framebuffer abstraction library, written in C
+media-libs/librosprite 0.1.3-r2 0.1.4 9999: Framebuffer abstraction library, written in C
 media-libs/librtprocess 0.12.0-r1: Algorithms for RAW processing from RawTherapee
 media-libs/libsamplerate 0.2.2 9999: Secret Rabbit Code (aka libsamplerate) is a Sample Rate Converter for audio
 media-libs/libsbsms 2.3.0: A library for high quality time and pitch scale modification
@@ -15169,7 +15170,7 @@ net-libs/libssh2 1.11.1-r2 9999: Library implementing the SSH2 protocol
 net-libs/libtelnet 0.23-r2: Simple RFC-compliant TELNET implementation as a C library
 net-libs/libtirpc 1.3.7-r2 1.3.8: Transport Independent RPC library (SunRPC replacement)
 net-libs/libtlsrpt 0.5.0 0.5.1 9999: library to implement TLSRPT
-net-libs/libtorrent 0.15.7 0.16.28-r1 0.16.29 9999: BitTorrent library written in C++ for *nix
+net-libs/libtorrent 0.15.7 0.16.28-r1 0.16.33 9999: BitTorrent library written in C++ for *nix
 net-libs/libtorrent-rasterbar 2.0.10 2.0.15 2.0.16 2.1.2 2.1.3: C++ BitTorrent implementation focusing on efficiency and scalability
 net-libs/libtrace 4.0.21 4.0.22 4.0.26 4.0.28: A library and tools for trace processing
 net-libs/libupnp 22.1.8 22.1.10 22.4.1: An Portable Open Source UPnP Development Kit
@@ -15694,7 +15695,7 @@ net-p2p/ncdc 1.25: Lightweight direct connect client with a friendly ncurses int
 net-p2p/nicotine+ 3.3.10 3.3.11: Graphical client for the Soulseek peer to peer network written in Python
 net-p2p/qbittorrent 5.1.4-r2 5.2.4-r1 5.3.0 5.3.1 9999: BitTorrent client in C++ and Qt
 net-p2p/resilio-sync 2.8.1.1390 3.1.1.1075 9999: Resilient, fast and scalable file synchronization tool
-net-p2p/rtorrent 0.15.7 0.16.28-r1 0.16.29 9999: BitTorrent Client using libtorrent
+net-p2p/rtorrent 0.15.7 0.16.28-r1 0.16.33 9999: BitTorrent Client using libtorrent
 net-p2p/stig 0.14.0a_p0 0.14.2a_p0: TUI and CLI for the BitTorrent client Transmission
 net-p2p/syncthing 2.0.10 2.0.16 2.1.2 2.1.3 2.1.7 2.2.0: Open Source Continuous File Synchronization
 net-p2p/torrentinfo 1.8.7: A torrent file parser
@@ -15739,7 +15740,7 @@ net-print/pnm2ppa 1.13-r2: Print driver for Hp Deskjet 710, 712, 720, 722, 820, 
 net-print/poster 20060221-r4: Small utility for making a poster from an EPS file or a one-page PS document
 net-print/splix 2.0.1 2.0.2: A set of CUPS printer drivers for SPL (Samsung Printer Language) printers
 net-print/sshlpr 1-r2: ssh-lpr backend for cups -- print to remote systems over ssh
-net-proxy/3proxy 0.9.9.0 0.9.9.3 0.9.9.4 0.9.9.6 1.0.3 1.0.4 1.0.6: Really tiny cross-platform proxy servers set
+net-proxy/3proxy 0.9.9.6 1.0.6: Really tiny cross-platform proxy servers set
 net-proxy/adzapper 20110915-r2: Redirector for squid to intercept advertising, page counters and web bugs
 net-proxy/cntlm 0.93_beta5-r4: Cntlm is an NTLM/NTLMv2 authenticating HTTP proxy
 net-proxy/dante 1.4.1-r6 1.4.3 1.4.4: A free socks4,5 and msproxy implementation
@@ -16079,8 +16080,8 @@ sci-calculators/hexcalc 1.11-r4: Simple hex calculator for X
 sci-calculators/keurocalc 1.3.0_p20241225: Universal currency converter and calculator
 sci-calculators/orpie 1.6.1-r1: A fullscreen RPN calculator for the console
 sci-calculators/pcalc 4 5: the programmers calculator
-sci-calculators/qalculate-gtk 5.8.2 5.9.0 5.10.0 5.12.0: Modern multi-purpose calculator
-sci-calculators/qalculate-qt 5.8.2 5.9.0 5.10.0 5.12.0: Qt-based UI for libqalculate
+sci-calculators/qalculate-gtk 5.8.2 5.9.0 5.10.0 5.12.0 5.13.0: Modern multi-purpose calculator
+sci-calculators/qalculate-qt 5.8.2 5.9.0 5.10.0 5.12.0 5.13.0: Qt-based UI for libqalculate
 sci-calculators/speedcrunch 0.12.0_p20241202: Fast and usable calculator for power users
 sci-calculators/tiemu 3.03-r2: Texas Instruments hand-helds emulator
 sci-calculators/tilp2 1.18-r1: Communication program for Texas Instruments calculators
@@ -16357,7 +16358,7 @@ sci-libs/libnova 0.16.0: Celestial Mechanics and Astronomical Calculation Librar
 sci-libs/liborigin 3.0.1_p20210828-r1 3.0.4: Library for reading OriginLab OPJ project files
 sci-libs/libpdb 991112-r2: PDB Record I/O Libraries -- c version
 sci-libs/libpdb++ 040728-r2: PDB Record I/O Libraries -- c++ version
-sci-libs/libqalculate 5.8.2 5.9.0 5.10.0 5.12.0: A modern multi-purpose calculator library
+sci-libs/libqalculate 5.8.2 5.9.0 5.10.0 5.12.0 5.13.1: A modern multi-purpose calculator library
 sci-libs/libsc 2.8.6 2.8.7: Support for parallel scientific applications
 sci-libs/libsemigroups 3.7.0: C++ library for semigroups and monoids
 sci-libs/libsigrok 0.6.0_pre20241020 9999: Basic hardware drivers for logic analyzers and input/output file format support
@@ -17392,7 +17393,7 @@ sys-apps/gptfdisk 1.0.10-r1: GPT partition table manipulator for Linux
 sys-apps/gradm 3.1.201903191516: Administrative interface for the grsecurity Role Based Access Control system
 sys-apps/grep 3.11-r1 3.12: GNU regular expression matcher
 sys-apps/grepcidr 2.0: Filter IPv4 and IPv6 addresses matching CIDR patterns
-sys-apps/groff 1.23.0-r1 1.23.0-r2 1.24.2 1.25.0: Text formatter used for man pages
+sys-apps/groff 1.23.0-r1 1.23.0-r2 1.24.2 1.25.0-r1: Text formatter used for man pages
 sys-apps/gsmartcontrol 2.0.1: Hard Disk Drive and SSD Health Inspection Tool
 sys-apps/haveged 1.9.21 1.9.26: A simple entropy daemon using the HAVEGE algorithm
 sys-apps/hd-idle 1.05-r2 1.05-r3 1.05-r4 1.05-r5: Utility for spinning down hard disks after a period of idle time
@@ -18028,7 +18029,7 @@ sys-kernel/genkernel 4.3.17-r4 4.3.18 4.3.18-r1 4.3.18-r2 9999: Gentoo automatic
 sys-kernel/gentoo-kernel 6.1.196 6.6.166 6.12.123 6.18.71_p1 7.3.11: Linux kernel built with Gentoo patches
 sys-kernel/gentoo-kernel-bin 6.1.196 6.6.166 6.12.123 6.18.71_p1 7.3.11: Pre-built Linux kernel with Gentoo patches
 sys-kernel/gentoo-kernel-modprep 6.1.196 6.6.166 6.12.123 6.18.71_p1 7.3.11: Minimal subset of gentoo-kernel-bin for building modules, for containers
-sys-kernel/gentoo-sources 6.1.195 6.1.196 6.6.165 6.6.166 6.12.123 6.18.71 7.3.11 7.4.0: Full sources including the Gentoo patchset for the 7.4 kernel tree
+sys-kernel/gentoo-sources 6.1.196-r1 6.6.166-r1 6.12.123-r1 6.18.71 7.3.11 7.4.0: Full sources including the Gentoo patchset for the 7.4 kernel tree
 sys-kernel/git-sources 7.4_rc1 7.4_rc2 7.4_rc3 7.4_rc4 7.4_rc5 7.4_rc6 7.4_rc7: The very latest -git version of the Linux kernel
 sys-kernel/gnumach 1.8_p20260224 1.8_p20260330 1.8_p20260630 9999: GNU Mach microkernel, for the Hurd
 sys-kernel/hurd 0.9_p20251029 0.9_p20260331 0.9_p20260630 9999: GNU Hurd is the GNU project's replacement for UNIX
