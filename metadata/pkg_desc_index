@@ -11605,7 +11605,7 @@ games-board/xscrabble 2.10-r5: An X11 clone of the well-known Scrabble
 games-board/xskat 4.0-r2: Famous german card game
 games-emulation/advancemame 5.0: GNU/Linux port of the MAME emulator with GUI menu
 games-emulation/advancescan 1.16-r1: A command line rom manager for MAME, MESS, AdvanceMAME, AdvanceMESS and Raine
-games-emulation/atari800 7.3.1 7.3.2: Emulator of Atari 8-bit computer systems and 5200 game console
+games-emulation/atari800 7.3.1 7.3.2 7.3.3: Emulator of Atari 8-bit computer systems and 5200 game console
 games-emulation/bsnes-jg 2.1.0-r1 2.1.1 9999: Jolly Good Fork of bsnes
 games-emulation/cega-jg 0.6.1-r1 0.6.2 0.6.3 9999: Jolly Good SG-1000, SMS, and Game Gear Emulator
 games-emulation/cen64-jg 0.4.1 9999: Jolly Good fork of CEN64
@@ -12107,7 +12107,7 @@ games-util/xpadneo 0.10.5 0.10.6 9999: Advanced Linux Driver for Xbox One Wirele
 games-util/xqf 1.0.6.2: A server browser for many FPS games (frontend for qstat)
 gnome-base/dconf 0.49.0 51.0: Simple low-level configuration system
 gnome-base/dconf-editor 45.0.1 49.0: Graphical tool for editing the dconf configuration database
-gnome-base/gdm 48.0-r2 50.3-r2 51.2: GNOME Display Manager for managing graphical display servers and user logins
+gnome-base/gdm 48.0-r2 50.3-r2 51.2 51.2-r1: GNOME Display Manager for managing graphical display servers and user logins
 gnome-base/gnome 45.2 48.0 49.10 50.5: Meta package for GNOME, merge this package to install
 gnome-base/gnome-applets 3.54.0-r1 3.56.0 3.58.0: Applets for the GNOME Flashback Panel
 gnome-base/gnome-common 3.18.0-r2: Common files for development of Gnome packages
@@ -12225,7 +12225,7 @@ gnustep-apps/preview 0.9-r1: Simple image viewer
 gnustep-apps/price 1.3.0-r1: Precision Raster Image Convolution Engine
 gnustep-apps/projectcenter 0.7.0: An IDE for GNUstep
 gnustep-apps/simpleagenda 0.47 0.50-r1 0.51: Simple calendar and agenda application
-gnustep-apps/sogo 5.12.8 5.12.14: Groupware server built around OpenGroupware.org and the SOPE application server
+gnustep-apps/sogo 5.12.15: Groupware server built around OpenGroupware.org and the SOPE application server
 gnustep-apps/systempreferences 1.2.1: System Preferences is a clone of Apple OS X' System Preferences
 gnustep-apps/talksoup 1.1: IRC client for GNUstep
 gnustep-apps/terminal 0.9.9-r1: A terminal emulator for GNUstep
@@ -12248,7 +12248,7 @@ gnustep-libs/netclasses 1.1.0-r1: Asynchronous networking library for GNUstep
 gnustep-libs/pantomime 1.4.0: Set of Objective-C classes that model a mail system
 gnustep-libs/performance 0.6.0: Help improve the performance of GNUstep applications
 gnustep-libs/renaissance 0.9.0-r2: GNUstep Renaissance allows to describe user interfaces XML files
-gnustep-libs/sope 5.12.8 5.12.14: A set of frameworks forming a complete Web application server environment
+gnustep-libs/sope 5.12.15: A set of frameworks forming a complete Web application server environment
 gnustep-libs/sqlclient 1.9.0: GNUstep lightweight database abstraction layer
 gui-apps/deskflow 1.26.0 1.27.0-r1 9999: Share a mouse and keyboard between computers (FOSS version of Synergy)
 gui-apps/gnome-console 49.2 50.0 51.0: A simple user-friendly terminal emulator for the GNOME desktop
@@ -18436,7 +18436,7 @@ www-apps/klaus 3.0.1: A simple, easy-to-set-up Git web viewer
 www-apps/lidarr-bin 3.1.3.4975-r1: Looks and smells like Sonarr but made for music
 www-apps/liquid_feedback_core 4.2.2: Internet platforms for proposition development and decision making
 www-apps/liquid_feedback_frontend 4.0.0: Internet platforms for proposition development and decision making
-www-apps/mediawiki 1.43.15 1.45.10 1.46.6 1.47.2: The MediaWiki wiki web application (as used on wikipedia.org)
+www-apps/mediawiki 1.43.15 1.46.6 1.47.2: The MediaWiki wiki web application (as used on wikipedia.org)
 www-apps/miniflux 2.3.5 2.3.6: Minimalist and opinionated feed reader
 www-apps/mirmon 2.11-r2: Simple webapp to monitor the status of mirrors
 www-apps/moodle 4.5.17 5.2.6 5.3.2: The Moodle Course Management System
