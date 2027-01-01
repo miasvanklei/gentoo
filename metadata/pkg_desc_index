@@ -1841,7 +1841,7 @@ app-editors/ghex 48.3 50.3 50.4 9999: GNOME hexadecimal editor
 app-editors/ghostwriter 26.08.3 26.12.0: Cross-platform, aesthetic, distraction-free markdown editor
 app-editors/gnome-text-editor 50.1 51.0: A simple text editor for the GNOME desktop
 app-editors/gummi 0.8.3: Simple LaTeX editor for GTK+ users
-app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: GUI version of the Vim text editor
+app-editors/gvim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: GUI version of the Vim text editor
 app-editors/gvim-classic 8.3.0 8.3.1 9999: GUI version of the Vim text editor
 app-editors/helix 25.07.1: A post-modern text editor
 app-editors/hexcurse 1.60.0: ncurses based hex editor
@@ -1888,10 +1888,10 @@ app-editors/ted 2.23-r3: X-based rich text editor
 app-editors/texworks 0.6.10 0.6.11: Simple interface for working with TeX documents
 app-editors/uemacs-pk 4.0.15_p20210330 4.0.15_p20260806: uEmacs/PK is an enhanced version of MicroEMACS
 app-editors/vile 9.8z 9.8z-r1: VI Like Emacs -- yet another full-featured vi clone
-app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: Vim, an improved vi-style text editor
+app-editors/vim 9.1.1652-r2 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: Vim, an improved vi-style text editor
 app-editors/vim-classic 8.3.0 8.3.1-r1 9999: Long term support Vim text editor
 app-editors/vim-classic-core 8.3.0 8.3.1-r1 9999: vim-classic and gvim-classic shared files
-app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9999: vim and gvim shared files
+app-editors/vim-core 9.1.1652-r3 9.2.1125 9.2.1202 9.2.1229 9.2.1275 9.2.1302 9.2.1321 9.2.1342 9.2.1373 9.2.1421 9.2.1514 9.2.1616 9.2.1653 9999: vim and gvim shared files
 app-editors/vis 0.9-r2 9999: Modern, legacy free, simple yet efficient vim-like editor
 app-editors/vscode 1.150.0 1.151.0: Multiplatform Visual Studio Code from Microsoft
 app-editors/vscodium 1.140.06880-r1 1.143.17232: A community-driven, freely-licensed binary distribution of Microsoft's VSCode
@@ -5385,7 +5385,7 @@ dev-lang/ghc 9.0.2-r4 9.2.8 9.8.4-r1: The Glasgow Haskell Compiler
 dev-lang/gleam 1.13.0 1.14.0: A friendly language for building type-safe, scalable systems!
 dev-lang/gnucobol 3.2-r2: A free/libre COBOL compiler
 dev-lang/gnuprologjava 0.2.6-r2: GNU Prolog for Java is an implementation of ISO Prolog as a Java library
-dev-lang/go 1.25.14 1.26.10 1.26.11 1.26.12 1.27.3 1.27.4 1.27.5 9999: A concurrent garbage collected and typesafe programming language
+dev-lang/go 1.25.14 1.26.12 1.27.5 9999: A concurrent garbage collected and typesafe programming language
 dev-lang/go-bootstrap 1.20.14 1.22.12 1.24.6: Binary bootstrap package for dev-lang/go
 dev-lang/gprolog 1.5.0-r1: Native Prolog compiler with constraint solving over finite domains (FD)
 dev-lang/grass 0.13.4: A Sass compiler written purely in Rust
@@ -6058,11 +6058,12 @@ dev-libs/tree-sitter-kotlin 0.3.8_p20250428: Kotlin grammar for Tree-sitter
 dev-libs/tree-sitter-lua 0.3.0 0.4.0 0.4.1 0.5.0: Lua grammar for Tree-sitter
 dev-libs/tree-sitter-markdown 0.4.1 0.5.0 0.5.1 0.5.2 0.5.3 0.5.3-r1: Markdown grammar for Tree-sitter
 dev-libs/tree-sitter-markdown-inline 0.2.3 0.2.3-r1 0.3.2 0.3.2-r1 0.5.3: Markdown-inline grammar for Tree-sitter
-dev-libs/tree-sitter-meta 1-r5 1-r6: Metapackage for Tree Sitter packages
+dev-libs/tree-sitter-meta 1-r5 1-r6 1-r7: Metapackage for Tree Sitter packages
 dev-libs/tree-sitter-ocaml 0.20.4 0.23.2 0.24.0 0.24.2 0.25.0 0.25.0-r1: OCaml grammar for Tree-sitter
 dev-libs/tree-sitter-php 0.23.2 0.23.12 0.24.2 0.24.2-r1: PHP grammar for Tree-sitter
 dev-libs/tree-sitter-phpdoc 0.1.8: PHPDoc grammar for Tree-sitter
 dev-libs/tree-sitter-powershell 0.26.5: PowerShell programming language grammar for Tree-sitter
+dev-libs/tree-sitter-properties 0.3.0: Java properties grammar for tree-sitter
 dev-libs/tree-sitter-python 0.23.6 0.25.0: Python grammar for Tree-sitter
 dev-libs/tree-sitter-ql 0.19.0 0.23.1: Semmle QL grammar for Tree-sitter
 dev-libs/tree-sitter-query 0.4.0 0.5.0 0.6.2 0.7.0 0.8.0: Tree-sitter query grammar for Tree-sitter
@@ -12860,7 +12861,7 @@ mail-mta/msmtp 1.8.34: An SMTP client and SMTP plugin for mail user agents such 
 mail-mta/netqmail 1.06-r14 1.06-r16 1.06-r17 1.06-r18: qmail -- a secure, reliable, efficient, simple message transfer agent
 mail-mta/notqmail 1.08-r6 9999: Collaborative open-source successor to qmail
 mail-mta/nullmailer 2.2-r2: Simple relay-only local mail transport agent
-mail-mta/opensmtpd 7.5.0_p0 7.6.0_p1 7.7.0_p0 7.8.0_p1 7.9.0_p0: Lightweight but featured SMTP daemon from OpenBSD
+mail-mta/opensmtpd 7.8.0_p1 7.9.0_p0 8.0.0_p0: Lightweight but featured SMTP daemon from OpenBSD
 mail-mta/postfix 3.11.8 3.12_pre20261223: A fast and secure drop-in replacement for sendmail
 mail-mta/proton-mail-bridge 3.21.2: Serves Proton Mail to IMAP/SMTP clients
 mail-mta/qpsmtpd 0.95-r1 9999: qpsmtpd is a flexible smtpd daemon written in Perl
@@ -16082,8 +16083,8 @@ sci-calculators/hexcalc 1.11-r4: Simple hex calculator for X
 sci-calculators/keurocalc 1.3.0_p20241225: Universal currency converter and calculator
 sci-calculators/orpie 1.6.1-r1: A fullscreen RPN calculator for the console
 sci-calculators/pcalc 4 5: the programmers calculator
-sci-calculators/qalculate-gtk 5.8.2 5.9.0 5.10.0 5.12.0 5.13.0: Modern multi-purpose calculator
-sci-calculators/qalculate-qt 5.8.2 5.9.0 5.10.0 5.12.0 5.13.0: Qt-based UI for libqalculate
+sci-calculators/qalculate-gtk 5.12.0 5.13.0: Modern multi-purpose calculator
+sci-calculators/qalculate-qt 5.12.0 5.13.0: Qt-based UI for libqalculate
 sci-calculators/speedcrunch 0.12.0_p20241202: Fast and usable calculator for power users
 sci-calculators/tiemu 3.03-r2: Texas Instruments hand-helds emulator
 sci-calculators/tilp2 1.18-r1: Communication program for Texas Instruments calculators
@@ -16360,7 +16361,7 @@ sci-libs/libnova 0.16.0: Celestial Mechanics and Astronomical Calculation Librar
 sci-libs/liborigin 3.0.1_p20210828-r1 3.0.4: Library for reading OriginLab OPJ project files
 sci-libs/libpdb 991112-r2: PDB Record I/O Libraries -- c version
 sci-libs/libpdb++ 040728-r2: PDB Record I/O Libraries -- c++ version
-sci-libs/libqalculate 5.8.2 5.9.0 5.10.0 5.12.0 5.13.1: A modern multi-purpose calculator library
+sci-libs/libqalculate 5.12.0 5.13.1: A modern multi-purpose calculator library
 sci-libs/libsc 2.8.6 2.8.7: Support for parallel scientific applications
 sci-libs/libsemigroups 3.7.0: C++ library for semigroups and monoids
 sci-libs/libsigrok 0.6.0_pre20241020 9999: Basic hardware drivers for logic analyzers and input/output file format support
@@ -17454,7 +17455,7 @@ sys-apps/man-pages-posix 2013a 2017a-r1: POSIX man-pages (0p, 1p, 3p)
 sys-apps/man2html 1.6g-r2: Standard commands to read man pages
 sys-apps/mawk 1.3.4_p20260302: An (often faster than gawk) awk-interpreter
 sys-apps/mcstrans 3.11 3.12 9999: SELinux context translation to human readable names
-sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10: Memory tester based on PCMemTest
+sys-apps/memtest86+ 6.20-r1 7.00 7.20 8.00 8.10 8.10-r1 9.00 9.10 9.20: Memory tester based on PCMemTest
 sys-apps/memtest86-bin 12: Stand alone memory testing software for x86 EFI hardware
 sys-apps/memtester 4.7.1: Userspace utility for testing the memory subsystem for faults
 sys-apps/merge-usr 6 7: Script to migrate from split-usr to merged-usr
@@ -17481,7 +17482,7 @@ sys-apps/nvme-cli 2.16: NVM-Express user space tooling for Linux
 sys-apps/onerng 3.7-r1: Software for the Open Hardware Random Number Generator called OneRNG
 sys-apps/opal-utils 7.0 7.1: OPAL firmware utilities
 sys-apps/openrazer 3.12.4 3.12.5: Drivers and user-space daemon to control Razer devices on GNU/Linux
-sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.4 9999: OpenRC manages the services, startup and shutdown of a host
+sys-apps/openrc 0.63.3 0.64 0.64.1 0.64.1-r1 0.64.4 0.64.5 9999: OpenRC manages the services, startup and shutdown of a host
 sys-apps/osinfo-db 20251212 20260812: Osinfo database for virtualization provisioning tools
 sys-apps/osinfo-db-tools 1.11.0-r1 1.12.0-r1: Tools for managing the osinfo database
 sys-apps/pandora_box 0.22.0 0.24.0: Syd's log inspector & profile writer
@@ -17500,7 +17501,7 @@ sys-apps/pmount 0.9.99_alpha-r7 0.9.99_alpha-r8: Policy based mounter that gives
 sys-apps/pnputils 0.1-r1: Plug and Play BIOS utilities
 sys-apps/policycoreutils 3.11 3.12 9999: SELinux core utilities
 sys-apps/polychromatic 0.9.7 0.9.8 9999: RGB lighting management software for GNU/Linux powered by OpenRazer
-sys-apps/portage 3.0.82.2-r2 3.0.83-r3 3.0.84-r2 9999: The package management and distribution system for Gentoo
+sys-apps/portage 3.0.82.2-r2 3.0.83-r3 3.0.84-r2 3.0.85 9999: The package management and distribution system for Gentoo
 sys-apps/powerpc-utils 1.1.3.18-r4: PowerPC utilities and additional OldWorld apps
 sys-apps/ppc64-diag 2.7.9: Diagnostic tools for PowerLinux
 sys-apps/prctl 1.6-r1: Tool to query and modify process behavior
